@@ -1,0 +1,396 @@
+version: "3.1"
+
+nlu:
+
+- intent: ask_specific_activity
+  examples: |
+    - attività macellazione
+    - attività macellazione piano [A1](piano_id)
+    - controlli per allevamenti
+    - controlli allevamenti piano [A1](piano_id)
+    - dettagli sui mangimi
+    - info trasporto animali
+    - attività laboratorio
+    - macellazione piano [A1](piano_id)
+    - stabilimenti bovini piano [A32](piano_id)
+
+- intent: ask_related_regulations
+  examples: |
+    - normative del piano [A1](piano_id)
+    - quali leggi si applicano?
+    - regolamenti correlati
+    - riferimenti normativi
+    - normativa per [A32](piano_id)
+
+- intent: greet
+  examples: |
+    - ciao
+    - salve
+    - buongiorno
+    - buonasera
+    - buon pomeriggio
+    - ehi
+    - hey
+    - ciao come va?
+    - saluti
+    - buondì
+    - salve, come sta?
+    - buongiorno, come va?
+    - ciao come stai?
+
+- intent: goodbye
+  examples: |
+    - arrivederci
+    - addio
+    - ciao ciao
+    - buonanotte
+    - ci sentiamo
+    - a dopo
+    - a presto
+    - buona giornata
+    - ci sentiamo presto
+    - ci vediamo
+    - alla prossima
+    - buona serata
+
+- intent: affirm
+  examples: |
+    - sì
+    - si
+    - esatto
+    - certamente
+    - certo
+    - d'accordo
+    - giusto
+    - corretto
+    - confermato
+    - va bene
+    - ok
+    - bene
+
+- intent: deny
+  examples: |
+    - no
+    - non penso
+    - mai
+    - non credo
+    - non mi piace
+    - assolutamente no
+    - per niente
+    - neanche per idea
+    - non è così
+    - sbagliato
+    - non sono d'accordo
+    - niente affatto
+
+- intent: mood_great
+  examples: |
+    - perfetto
+    - ottimo
+    - fantastico
+    - meraviglioso
+    - eccellente
+    - sto molto bene
+    - sto benissimo
+    - sono felice
+    - tutto perfetto
+    - alla grande
+    - super bene
+    - magnifico
+    - straordinario
+    - mi sento benissimo
+
+- intent: mood_unhappy
+  examples: |
+    - la mia giornata è stata terribile
+    - sono triste
+    - non mi sento bene
+    - sono deluso
+    - molto triste
+    - sono così triste
+    - triste
+    - tristissimo
+    - infelice
+    - non va bene
+    - non molto bene
+    - estremamente triste
+    - così triste
+    - sto male
+
+- intent: bot_challenge
+  examples: |
+    - sei un bot?
+    - sei un robot?
+    - sei umano?
+    - sto parlando con un bot?
+    - sto parlando con un robot?
+    - sei una persona vera?
+    - cosa sei?
+    - sei artificiale?
+
+- intent: ask_piano_attivita
+  examples: |
+    - trovami le attività controllabili in base al piano [A1](piano_id)
+    - quali attività sono controllabili per il piano [A1](piano_id)?
+    - attività del piano [A1](piano_id)
+    - mostrami le attività per il piano [A1](piano_id)
+    - attività controllabili piano [A1](piano_id)
+    - dammi le attività del piano [A1](piano_id)
+    - elenco attività piano [A1](piano_id)
+    - che attività ha il piano [A1](piano_id)?
+    - attività associate al piano [A1](piano_id)
+    - piano [A2](piano_id) quali attività?
+    - per il piano [A3](piano_id) che attività ci sono?
+    - trovami attività piano [A2](piano_id)
+    - controlli del piano [A1](piano_id)
+    - cosa controlla il piano [A2](piano_id)?
+    - attività semanticamente collegate al piano [A1](piano_id)
+
+- intent: ask_piano_stabilimenti
+  examples: |
+    - a quali stabilimenti si applica il piano [A32](piano_id)?
+    - stabilimenti interessati dal piano [A1](piano_id)
+    - su quali strutture interviene il piano [A2](piano_id)?
+    - tipologie di stabilimenti coinvolti nel piano [A1](piano_id)
+    - mostrami le strutture che rientrano nel piano [A3](piano_id)
+    - che tipo di stabilimenti controlla il piano [A32](piano_id)?
+    - strutture sottoposte al piano [A1](piano_id)
+    - dove viene applicato il piano [A2](piano_id)?
+    - categorie di stabilimenti per il piano [A1](piano_id)
+    - piano [A32](piano_id) su quali stabilimenti interviene?
+    - per il piano [A1](piano_id) che tipo di strutture?
+    - trova le strutture del piano [A2](piano_id)
+    - su che stabilimenti agisce il piano [A32](piano_id)?
+    - strutture coinvolte nel controllo del piano [A1](piano_id)
+    - settori produttivi del piano [A2](piano_id)
+    - ambiti di controllo del piano [A3](piano_id)
+
+- intent: ask_piano_generic
+  examples: |
+    - a chi si applica il piano [A32](piano_id)?
+    - chi riguarda il piano [A1](piano_id)?
+    - a cosa serve il piano [A2](piano_id)?
+    - cosa copre il piano [A3](piano_id)?
+    - cosa include il piano [A1](piano_id)?
+    - che cosa controlla il piano [A32](piano_id)?
+    - a chi è destinato il piano [A2](piano_id)?
+    - cosa fa il piano [A1](piano_id)?
+    - dimmi del piano [A3](piano_id)
+    - informazioni sul piano [A32](piano_id)
+
+- intent: choose_semantica
+  examples: |
+    - semantica
+    - basata sulla semantica
+    - voglio l'analisi semantica
+    - scegli semantica
+    - prima opzione
+    - semantica per favore
+    - uso la semantica
+    - corrispondenza semantica
+
+- intent: choose_statistica
+  examples: |
+    - statistica
+    - basata sulla statistica
+    - voglio l'analisi statistica
+    - scegli statistica
+    - seconda opzione
+    - statistica per favore
+    - uso la statistica
+
+- intent: ask_help
+  examples: |
+    - aiutami
+    - aiuto
+    - che cosa puoi fare?
+    - cosa sai fare?
+    - come funzioni?
+    - help
+    - guida
+    - istruzioni
+    - cosa puoi dirmi?
+    - di cosa possiamo parlare?
+    - che domande posso farti?
+    - che domande posso fare?
+    - che domande posso fare
+    - quali sono le tue funzioni?
+    - come posso usarti?
+    - dammi una mano
+    - ho bisogno di aiuto
+    - non so cosa chiederti
+    - cosa posso chiederti?
+    - che servizi offri?
+    - quali informazioni hai?
+    - collegamento statistico
+
+
+# nlu.yml - nuovi intent essenziali
+
+- intent: ask_more_details
+  examples: |
+    - dimmi di più
+    - puoi approfondire?
+    - voglio maggiori dettagli
+    - approfondisci questo
+    - dettagli su questo
+    - più informazioni
+    - espandi questa parte
+    - cosa significa esattamente?
+
+- intent: ask_comparison
+  examples: |
+    - confronta con il piano A32
+    - confronta piano [A1](piano_id) con [A32](piano_id)
+    - confronta il piano [A1](piano_id) con [A32](piano_id)
+    - confronta [A1](piano_id) con [A32](piano_id)
+    - quali sono le differenze?
+    - paragona questi due piani
+    - paragona piano [A1](piano_id) con piano [A32](piano_id)
+    - qual è il migliore?
+    - sono simili?
+    - cosa cambia rispetto a [A32](piano_id)?
+
+- intent: ask_trend
+  examples: |
+    - come sono i trend?
+    - c'è un aumento?
+    - mostrami l'evoluzione
+    - confronta con l'anno scorso
+    - andamento temporale
+    - statistiche nel tempo
+    - confronta con anno precedente
+    - dati anno precedente
+    - confronto temporale
+    - evoluzione nel tempo
+    - trend annuali
+
+- intent: ask_related
+  examples: |
+    - ci sono piani correlati?
+    - cosa è collegato a questo?
+    - altri piani simili?
+    - mostrami piani affini
+    - collegamenti con altri controlli
+
+- intent: refine_query
+  examples: |
+    - solo per bovini
+    - filtra per [tubercolosi](malattie_patologie)
+    - limita ai macelli
+    - voglio vedere solo [2024](anno)
+    - concentrati su [latte](prodotti_alimentari)
+    - escludi gli allevamenti
+
+- intent: export_data
+  examples: |
+    - esporta questi dati
+    - salvami il report
+    - voglio un file
+    - dammi il csv
+    - download report
+    - report dettagliato
+    - report dettagliato esportabile
+    - ti serve un report dettagliato
+    - voglio un report completo
+    - genera report pdf
+    - esporta in excel
+    - salva i risultati
+    - report esportabile
+    
+    
+- intent: unclear_response
+  examples: |
+    - non ho capito
+    - cosa intendi?
+    - puoi ripetere?
+    - non è chiaro
+    - spiegami meglio
+    - non capisco
+
+- intent: ask_piano_details
+  examples: |
+    - dettagli piano [A1](piano_id)
+    - approfondimenti piano [A32](piano_id)
+    - maggiori informazioni piano [A1](piano_id)
+    - più dettagli su piano [A2](piano_id)
+    - dettagli del piano [A32](piano_id)
+    - approfondisci piano [A1](piano_id)
+    - voglio saperne di più sul piano [A32](piano_id)
+    - dammi dettagli completi piano [A1](piano_id)
+
+- intent: ask_projections
+  examples: |
+    - proiezioni piano [A1](piano_id)
+    - stime future piano [A32](piano_id)
+    - previsioni controlli
+    - trend futuro piano [A1](piano_id)
+    - proiezioni per il piano [A32](piano_id)
+    - stime per il prossimo anno
+    - previsioni future controlli
+    - andamento futuro piano [A1](piano_id)
+    - proiezioni [A32](piano_id)
+    - come sarà il trend futuro
+
+- intent: ask_regulatory_details
+  examples: |
+    - dettagli normativi [A1](piano_id)
+    - normativa approfondita piano [A32](piano_id)
+    - riferimenti legislativi completi
+    - dettagli normativi piano [A1](piano_id)
+    - approfondimenti normativi
+    - normative dettagliate
+    - legislazione completa piano [A32](piano_id)
+    - riferimenti normativi approfonditi
+
+- intent: correct_bot
+  examples: |
+    - no, intendevo [A32](piano_id)
+    - sbagliato, volevo [bovini](animali_target)
+    - non quello
+    - hai frainteso
+    - non è corretto
+    
+- synonym: tubercolosi
+  examples: |
+    - tbc
+    - tb
+    - tubercolosi bovina
+
+- synonym: brucellosi
+  examples: |
+    - brc
+    - brucella
+
+- synonym: leucosi
+  examples: |
+    - leb
+    - leucosi enzootica bovina
+
+- synonym: bovini
+  examples: |
+    - bovino
+    - vacche
+    - tori
+    - vitelli
+
+- synonym: ovicaprini
+  examples: |
+    - ovini
+    - caprini
+    - pecore
+    - capre
+
+- synonym: eradicazione
+  examples: |
+    - eliminazione
+    - controllo
+    - profilassi
+    - abbattimento
+
+- synonym: monitoraggio
+  examples: |
+    - sorveglianza
+    - controllo
+    - verifica
+    - vigilanza

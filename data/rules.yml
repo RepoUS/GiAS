@@ -1,0 +1,37 @@
+version: "3.1"
+
+rules:
+
+- rule: Saluta quando l'utente dice addio
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Rispondi quando l'utente chiede se sei un bot
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: Fallback per messaggi non compresi in italiano
+  steps:
+  - intent: nlu_fallback
+  - action: utter_default
+
+- rule: Gestisci richieste di aiuto in italiano
+  condition:
+  - active_loop: null
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Gestisci richiesta dettagli sempre
+  steps:
+  - intent: ask_more_details
+  - action: action_provide_details
+
+- rule: Gestisci richieste di help
+  steps:
+  - intent: ask_help
+  - action: utter_help
+
+# ❌ NON aggiungere regole per ask_comparison - usa solo stories!

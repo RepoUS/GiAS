@@ -1,0 +1,95 @@
+version: "3.1"
+
+nlu:
+# Animali e specie target (basato su analisi dataset)
+- lookup: animali_target
+  examples: |
+    - animali
+    - bovini
+    - bufalini
+    - ovicaprini
+    - ovini
+    - caprini
+    - suini
+    - equini
+    - avicoli
+    - avicunicoli
+    - pesci
+    - acquacoltura
+    - bestiame
+    - allevamenti
+
+# Malattie e patologie (arricchito)
+- lookup: malattie_patologie
+  examples: |
+    - tubercolosi
+    - tbc
+    - brucellosi
+    - brc
+    - leucosi
+    - leb
+    - leucosi enzootica bovina
+    - malattia
+    - eradicazione
+    - patogeno
+    - infezione
+    - focolaio
+
+# Attività di controllo e monitoraggio (dai dati reali)
+- lookup: attivita_controllo
+  examples: |
+    - monitoraggio
+    - controllo
+    - vigilanza
+    - farmacosorveglianza
+    - sorveglianza
+    - piano di monitoraggio
+    - piano di eradicazione
+ 
+# Settori produttivi (aggiornato)
+- lookup: settori_produttivi
+  examples: |
+    - allevamento
+    - stabilimento
+    - ristorazione
+    - produzione primaria
+    - azienda
+    - macello
+    - caseificio
+    - mangimificio
+    - laboratorio
+    - stalla
+    - deposito
+    - vendita
+    - trasporto
+    - stoccaggio
+    - somministrazione
+    - commercio
+
+# Tipologie di controllo (migliorato)
+- lookup: tipologie_controllo
+  examples: |
+    - verifica
+    - campionamento
+    - ispezioni
+    - area a rischio
+    - test diagnostici
+    - analisi
+    - audit
+    - controllo ufficiale
+    - sorveglianza
+    - farmacosorveglianza
+
+# Prodotti alimentari (dai dataset)
+- lookup: prodotti_alimentari
+  examples: |
+    - prodotti
+    - alimenti
+    - mangimi
+    - mangimistica
+    - carne
+    - latte
+    - formaggi
+    - derivati
+    - prodotti di origine animale
+    - prodotti vegetali

@@ -1,0 +1,731 @@
+"sezione","alias","descrizione","alias_indicatore","descrizione-2","campionamento"
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_A","Prestazioni in stabilimenti bovini/bufalini INDENNI da malattia (controllo secondo normativa vigente)",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_C","Prestazioni in stabilimenti bovini/bufalini NON INDENNI da malattia (controllo secondo normativa vigente)",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_L","Bufalini di età superiore ai 42 giorni presenti in aziende UI Tubercolosi ricadenti in aree a rischio Tubercolosi Bufalina",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_M","stima prestazioni (somministrazioni di vaccino) per campagna vaccinale in provincia di Caserta secondo DGRC 104/2022",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_p","Ispezioni nelle Stalle di transito con test diagnostici",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_Q","indagini epidemiologiche in corso di focolaio",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_r","Attività di disinfezione in corso di focolaio",False
+"SEZIONE A","A1","PIANO DI ERADICAZIONE DELLA TBC,BRC E LEB   NEI BOVINI E BUFALINI","A1_S","capi bovini/bufalini di età superiore all'anno presenti in aziende UI Brucellosi ricadenti in aree cluster Brucellosi ",False
+"SEZIONE A","A2","PIANO DI MONITORAGGIO FINALIZZATO ALL'ERADICAZIONE DELLA BRC NEGLI OVICAPRINI","A2_A","Ovicaprini da controllare in stabilimenti INDENNI da malattia (controllo secondo normativa vigente)",False
+"SEZIONE A","A2","PIANO DI MONITORAGGIO FINALIZZATO ALL'ERADICAZIONE DELLA BRC NEGLI OVICAPRINI","A2_C","Ovicaprini da controllare in stabilimenti NON INDENNI da malattia (controllo secondo normativa vigente)",False
+"SEZIONE A","A2","PIANO DI MONITORAGGIO FINALIZZATO ALL'ERADICAZIONE DELLA BRC NEGLI OVICAPRINI","A2_f","Stima prestazioni per pre-moving in stabilimenti da ingrasso che movimentano",False
+"SEZIONE A","A2","PIANO DI MONITORAGGIO FINALIZZATO ALL'ERADICAZIONE DELLA BRC NEGLI OVICAPRINI","A2_g","Ispezioni nelle Stalle di  transito con test diagnostici",False
+"SEZIONE A","A2","PIANO DI MONITORAGGIO FINALIZZATO ALL'ERADICAZIONE DELLA BRC NEGLI OVICAPRINI","A2_h","STIMA PRESTAZIONI NEGLI STABILIMENTI DA INGRASSO FAMILARI (CAMPIONE RAPPRESENTATIVO AL FINE DELL'INDIVIDUAZIONE DI ALMENO UN CAPO POSITIVO)",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_A","N. ISPEZIONI DA EFFETTUARE NELLE AZIENDE CON RIPRODUTTORI (CONTROLLO DEL 100% DEGLI AZIENDE CON RIPRODUTTORI)",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_B","N. ISPEZIONI DA EFFETTUARE NELLE AZIENDE CON OVAIOLE (CONTROLLO DI ALMENO UN GRUPPO NEL 100% DELLE AZIENDE CON CAPACITA  UGUALE O SUPERIORE A 1000 CAPI)",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_C","N. ISPEZIONI DA EFFETTUARE NELLE AZIENDE CON POLLI DA CARNE (CONTROLLO DI ALMENO UN GRUPPO NEL 10% DELLE AZIENDE CON CAPACITA  UGUALE O SUPERIORE A 5000 CAPI)",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_D","N. ISPEZIONI DA EFFETTUARE NELLE AZIENDE CON TACCHINI DA INGRASSO (CONTROLLO DI ALMENO UN GRUPPO NEL 10% DELLE AZIENDE CON CAPACITA  UGUALE O SUPERIORE A 500 CAPI)",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_E","N. ISPEZIONI DA EFFETTUARE NEGLI AZIENDE CON TACCHINI DA RIPRODUZIONE (CONTROLLO DI TUTTI I GRUPPI DI ANIMALI DI ETA  COMPRESA TRA LA 40ima E 45ima SETTIMANA NEL 100% DELLE AZIENDE CON ALMENO 250 TACCHINI ADULTI DA RIPRODUZIONE E NEL 100% DI TUTTE LE AZIENDE CON TACCHINI DA RIPRODUZIONE ELITE, GREAT GRAND PARENTS E GRAND PARENTS)",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_f","Ispezioni per verifica applicazione Piani di autocontrollo semplificati   in allevamenti di ovaiole < 250",False
+"SEZIONE A","A3","PIANO DI MONITORAGGIO DELLA SALMONELLA","A3_g","Ispezioni per verifica applicazione Piani di autocontrollo i   in allevamenti di ovaiole  250-1000",False
+"SEZIONE A","A4","PIANO DI MONITORAGGIO  BSE","A4","N.ISPEZIONI",False
+"SEZIONE A","A5","PIANO DI MONITORAGGIO SCRAPIE - ERADICAZIONE","A5_A","N.PRELIEVI EFFETTUATI SU OVINI DI ETa  SUPERIORE AI 18 MESI REGOLARMENTE MACELLATI",False
+"SEZIONE A","A5","PIANO DI MONITORAGGIO SCRAPIE - ERADICAZIONE","A5_B","N. PRELIEVI EFFETTUATI SU CAPRINI DI ETa  SUPERIORE AI 18 MESI REGOLARMENTE MACELLATI",False
+"SEZIONE A","A5","PIANO DI MONITORAGGIO SCRAPIE - ERADICAZIONE","A5_C","N.ISPEZIONI DA EFFETTUARE NELLE AZIENDE PER IL PRELIEVO ENCEFALICO O DI TESTE SU OVINI DI ETa' SUPERIORE AI 18 MESI MORTI IN AZIENDA.",False
+"SEZIONE A","A5","PIANO DI MONITORAGGIO SCRAPIE - ERADICAZIONE","A5_D","N.ISPEZIONI DA EFFETTUARE NELLE AZIENDE PER IL PRELIEVO ENCEFALICO O DI TESTE SU CAPRINI DI ETa' SUPERIORE AI 18 MESI MORTI IN AZIENDA.",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_A","Ispezioni da effettuare negli allevamenti suinicoli (effettuazione di una ispezione almeno nel 1% degli allevamenti)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_B","Ispezioni da effettuare negli allevamenti di  ovicaprini (effettuazione di una ispezione almeno nel 3% degli allevamenti)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_D","Ispezioni da effettuare negli allevamenti di bovini e bufalini  (effettuazione di una ispezione almeno nel 3% degli allevamenti)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","a8_e","n.ispezioni da effettuare presso gli apiari  (effettuazione di una ispezione almeno nel 1% degli apiari)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_f","Ispezioni da effettuare negli allevamenti di equidi (effettuazione di una ispezione almeno nel 3% degli allevamenti)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_l","Ispezioni da effettuare negli allevamenti di lagomorfi",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","a8_m","Ispezioni da effettuare negli allevamenti di camelidi e altri ungulati (cervidi)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","a8_n","Ispezioni da effettuare negli allevamenti di elicicoltura",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","a8_o","Ispezioni da effettuare negli allevamenti di acquacoltura",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_g","Ispezioni nelle Stalle di transito con  controlli documentali (almeno trimestrali)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_H","Ispezioni nei centri di raccolta con  controlli documentali (almeno trimestrali)",False
+"SEZIONE A","A8","PIANO DI MONITORAGGIO ANAGRAFE ZOOTECNICA","A8_I","Ispezioni nei macelli  con  controlli documentali (almeno trimestrali)",False
+"SEZIONE A","A9","PIANO DI MONITORAGGIO NAZIONALE RESIDUI","A9_A","Mirato produzione nazionale: CAMPIONI IN ALLEVAMENTO",True
+"SEZIONE A","A9","PIANO DI MONITORAGGIO NAZIONALE RESIDUI","A9_B","MIRATO PRODUZIONE NAZIONALE: CAMPIONI AL MACELLO",True
+"SEZIONE A","A9","PIANO DI MONITORAGGIO NAZIONALE RESIDUI","A9_D","MIRATO PRODUZIONE NAZIONALE: CAMPIONI IN STABILIMENTI",True
+"SEZIONE A","A9","PIANO DI MONITORAGGIO NAZIONALE RESIDUI","A9_e","MIRATO PRODUZIONE UE (SU DISPOSIZIONE UVAC )",True
+"SEZIONE A","A9","PIANO DI MONITORAGGIO NAZIONALE RESIDUI","A9_F","SORVEGLIANZA: Campioni in allevamento",True
+"SEZIONE A","A9","PIANO DI MONITORAGGIO NAZIONALE RESIDUI","A9_G","SORVEGLIANZA: CAMPIONI AL MACELLO",True
+"SEZIONE A","A10","PIANO DI MONITORAGGIO NAZIONALE OGM NEGLI ALIMENTI","A10_A","N. CAMPIONI DI MATERIE PRIME E INTERMEDI DI PRODUZIONE",True
+"SEZIONE A","A10","PIANO DI MONITORAGGIO NAZIONALE OGM NEGLI ALIMENTI","A10_B","N. CAMPIONI DI PRODOTTI FINITI",True
+"SEZIONE A","A10","PIANO DI MONITORAGGIO NAZIONALE OGM NEGLI ALIMENTI","A10_C","N. ISPEZIONI SENZA CAMPIONAMENTO",False
+"SEZIONE A","A11","Piano nazionale e comunitario dei residui di fitosanitari nei prodotti alimentari","A11_A","Monitoraggio Nazionale: Campioni di vegetali",True
+"SEZIONE A","A11","Piano nazionale e comunitario dei residui di fitosanitari nei prodotti alimentari","A11_C","Monitoraggio Nazionale: Campioni di alimenti di origine animale",True
+"SEZIONE A","A11","Piano nazionale e comunitario dei residui di fitosanitari nei prodotti alimentari","A11_E","Monitoraggio Comunitario: Campioni di vegetali ",True
+"SEZIONE A","A11","Piano nazionale e comunitario dei residui di fitosanitari nei prodotti alimentari","A11_F","Monitoraggio Comunitario:Campioni di alimenti di origine animale",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_A","CAMPIONI DELLA TAB. 1.1 (MONITORAGGIO BSE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_B","CAMPIONI DELLA TAB. 2.1.1. (RUMINANTI SORV. BSE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_C","CAMPIONI DELLA TAB. 2.1.2. (NON RUMINANTI SORV. BSE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_D","CAMPIONI DELLA TAB. 2.1.3. (ACQUACOLTURA SORV. BSE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_E","CAMPIONI DELLA TAB. 2.1.4   (FILIERA SORV. BSE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_F","CAMPIONI DELLA TAB. 1-2 (MONIT. OLIGOELEMENTI)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_G","Campioni della tab. 3.2 finalità 1 (sorv. sostanze farmacologiche)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_w","Campioni della tab. 3.2 finalità 2 (sorv. sostanze farmacologiche)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","a12_x","Campioni della tab. 3.2 finalità 3 (sorv. sostanze farmacologiche)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_H","Campioni della tab. 3.2 finalità 4 (SORV. sostanze farmacologiche-carry over)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_I","CAMPIONI DELLA TAB. 3.1. (MONIT. DIOSSINE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_J","CAMPIONI DELLA TAB. 3.2. (SORV. DIOSSINE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_K","CAMPIONI DELLA TAB. 1-4 (MONIT. MICOTOSSINE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_L","CAMPIONI DELLA TAB. 2.4 (SORV. MICOTOSSINE)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_M","Campioni della tab.2-5 (sorv. contaminanti)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_N","CAMPIONI DELLA TAB. 1.6. (MONIT. SALMONELLA)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_O","CAMPIONI DELLA TAB. 2.6  (SORV. SALMONELLA)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_P","CAMPIONI DELLA TAB. 2.6. PET (SORV. SALMONELLA)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_Q","CAMPIONI DELLA TAB. 1.7.1.  (MONIT. OGM AUTORIZZATI E NON AUTORIZZATI)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_S","CAMPIONI DELLA TAB. 2.7.  (SORV. OGM AUTORIZZATI E NON AUTORIZZATI)",True
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","A12_T","ISPEZIONI SENZA CAMPIONAMENTI",False
+"SEZIONE A","A12","PIANO DI MONITORAGGIO NAZIONALE ALIMENTAZIONE ANIMALE","a12_u","Campioni tab.1-5b (monitoraggio per residui di Packaging, impurità botaniche, pesticidi,fluoro e radionuclidi )",True
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_A","ALLEVAMENTI  SUINI  aventi  > di 40 capi o/ e 6  scrofe (Controllo del 60% degli allevamenti selezionati  come a Rischio)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_B","ALLEVAMENTI  SUINI aventi > di 40 capi o/ e 6  scrofe (Controllo del 35% degli allevamenti principio discrezionale)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BA","Allevamenti suini aventi > di 40 capi e/o 6 scrofe (Controllo del  5% degli allevamenti principio casuale)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_C","allevamenti suini < 40 capi e/o 6 scrofe (senza caratteristiche) - controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_D","Allevamenti bovini con consistenza > 50 capi e con almeno 6 vitelli (controllo su vitelli) (Controllo del 60% degli allevamenti a rischio)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_E","Allevamenti bovini con consistenza > 50 capi e con almeno 6 vitelli (controllo su vitelli) (Controllo del 35% degli allevamenti principio discrezionale)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BB","Allevamenti bovini con consistenza > 50 capi e con almeno 6 vitelli (controllo su vitelli)(controllo del 5% degli allevamenti principio casuale)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_EE","allevamenti bovini con consistenza < 50 con almeno 3 vitelli (senza caratteristiche)/(controllo su vitelli  dello 1% degli allevamenti)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_EF","Allevamenti bovini con vitelli a carne bianca (controllo su vitelli)- Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BC","Allevamenti bovini con vitelli a carne bianca (controllo su vitelli) - controllo del 35% degli allevamenti principio discrezionale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_EG","Allevamenti bovini con vitelli a carne bianca (controllo su vitelli) - Controllo del 5% degli allevamenti selezionati principio casuale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_F","Allevamenti bovini > 50 capi (Controllo del 60% degli allevamenti a rischio)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_G","Allevamenti bovini > 50 capi (Controllo del 35% degli allevamenti principio discrezionale )",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BD","Allevamenti bovini > 50 capi - controllo del 5% degli allevamenti principio casuale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_H","Allevamenti bovini <50 capi (senza caratteristiche) - controllo dello 1% degli allevamenti",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_I","Allevamenti bufalini > 10 capi (Controllo del 60% degli allevamenti a rischio)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_J","Allevamenti bufalini > 10 capi (Controllo del 35% degli allevamentiil principio discrezionale)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BE","Allevamenti bufalini > 10 capi - controllo del 5% degli allevamenti principio casuale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_K","Allevamenti bufalini < 10 capi (senza caratteristiche) - controllo dello 1% degli allevamenti",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_IA","Allevamenti con consistenza > 10 capi e con almeno 6 annutoli (controllo sugli annutoli)- Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_JA","Allevamenti con consistenza > 10 capi e con almeno 6 annutoli (controllo sugli annutoli) - Controllo del 35% degli allevamenti principio discrezionale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BF","Allevamenti con consistenza > 10 capi e con almeno 6 annutoli (controllo sugli annutoli) - Controllo del 5% degli allevamenti principio casuale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_KA","Allevamenti con consistenza > 10 capi e con almeno 3 annutoli(senza caratteristiche)/(controllo sugli annutoli)- Controllo dello 1% degli allevamenti",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_L","Allevamenti equidi da carne > 10 capi (Controllo del 60% degli allevamenti a rischio)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_m","Allevamenti equidi da carne > 10 capi (Controllo del 35% degli allevamenti principio discrezionale)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_N","Allevamenti equidi da carne > 10 capi (senza caratteristiche)- controllo dello 5% degli allevamenti principi casuale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_o","Allevamenti caprini > 50 capi - Controllo del 60% degli allevamenti selezionati a Rischio",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_P","Allevamenti caprini > 50 capi - Controllo del 35% degli allevamenti principio discrezionale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_BG","Allevamenti caprini > 50 capi - Controllo del 5% degli allevamenti principio casuale",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_Q","Allevamenti caprini < 50 capi  (senza caratteristiche) - controllo dello 1% degli allevamenti",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_r","   ALLEVAMENTI DI OVINI >50CAPI - CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_S"," ALLEVAMENTI DI OVINI >50CAPI-CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bh","   ALLEVAMENTI OVINI > 50 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_T","N.ALLEVAMENTI DI OVINI SENZA CARATTERISTICHE-CONTROLLO DELLO 1% DEGLI ALLEVAMENTI",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_U","ALLEVAMENTI CONIGLI >250CAPI - CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_V"," ALLEVAMENTI CONIGLI >250 CAPI- CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bi","ALLEVAMENTI CONIGLI > 250 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_W","ALLEVAMENTI CONIGLI SENZA CARATTERISTICHE- CONTROLLO DELLO 1% DEGLI ALLEVAMENTI",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_x"," ALLEVAMENTI PESCI- CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_y","ALLEVAMENTI PESCI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI SECONDO IL PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_Z","ALLEVAMENTI PESCI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AB","  ALLEVAMENTI OVAIOLE > 250 CAPI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AC","ALLEVAMENTI OVAIOLE > 250 CAPI -CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bj"," ALLEVAMENTI OVAIOLE > 250 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AE","ALLEVAMENTI BROILER >500 CAPI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_AF","  ALLEVAMENTI BROILER >500 CAPI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bk","  ALLEVAMENTI BROILER> 500 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AH","ALLEVAMENTI TACCHINI O ALTRI AVICOLI >250 CAPI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AI","ALLEVAMENTI TACCHINI O ALTRI AVICOLI >250 CAPI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bl","  ALLEVAMENTI TACCHINI O ALTRI AVICOLI >250 CAPICONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AQ","ALLEVAMENTI ANIMALI DA PELLICCIA -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bm","ALLEVAMENTI ANIMALI DA PELLICCIA - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AR","  ALLEVAMENTI ANIMALI DA PELLICCIA - CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bn","ALLEVAMENTI LEPRI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bo","  ALLEVAMENTI LEPRI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bp","ALLEVAMENTI LEPRI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bq","  ALLEVAMENTI LEPRI SENZA CARATTERISTICHE- CONTROLLO DELLO 1% DEGLI ALLEVAMENTI",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_AT","ALLEVAMENTI STRUZZI >10 CAPI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_AU","  ALLEVAMENTI STRUZZI >10 CAPI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_br","ALLEVAMENTI STRUZZI >10 CAPI -  CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AV","ALLEVAMENTI STRUZZI >10 CAPI SENZA CARATTERISTICHE- CONTROLLO DELLO 1% DEGLI ALLEVAMENTI",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bs","ALLEVAMENTI DI ALTRE SPECIE -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bt","ALLEVAMENTI DI ALTRE SPECIE -CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_bu","ALLEVAMENTI DI ALTRE SPECIE -CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AW","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare durante il trasporto",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AX","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare c/o posti di controllo (5% delle partite di animali in arrivo nei posti di controllo calcolato sul numero di trasporti superiore alle 8 ore effettuati nell'anno precedente)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AY","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare presso luoghi di destinazione diversi dai macelli",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AZ","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare c/o il macello di destinazione (10% degli automezzi calcolati sul numero di trasporti superiore alle 8 ore in arrivo al macello nell'anno precedente)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AAB","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare c/o il macello di destinazione (2% delle partite di animali in arrivo calcolato sul numero dei trasporti inferiori alle 8 ore in arrivo al macello nell'anno precedente)",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_AAC","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare presso il luogo di partenza per viaggi > 8 ore",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_AAD","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Mezzi di trasporto da controllare presso il luogo di partenza per viaggi < 8 ore",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","a13_AAE","Mezzi di trasporto da controllare - n. presunto stabilito in base ai dati storici - Controlli documentali",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_aaf","Ispezioni nei macelli ai fini della verifica corretta applicazione reg. 1099/ 2009 nel corso delle quali è stata utiilzzata l'apposita check list - almeno 1 check list per macello",False
+"SEZIONE A","A13","Piano Nazionale  Benessere Animale","A13_AAG","Ispezioni nei macelli ai fini della verifica corretta applicazione reg. 1099/ 2009 nel corso delle quali NON è stata utiilzzata l'apposita check list - n. presunto stabilito in base ai dati storici",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_A","ALLEVAMENTI  SUINI >40 CAPI-Controllo del 60% degli allevamenti selezionati come a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_B","ALLEVAMENTI  SUINI >40 capi Controllo del 35% degli allevamenti principio  Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_bc","ALLEVAMENTI SUINI > 40 CAPI Controllo del 5% degli allevamenti principio Casuale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_C","ALLEVAMENTI SUINI SENZA CARATTERISTICHE-controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_D","ALLEVAMENTI BOVINI DA LATTE -Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_E","ALLEVAMENTI BOVINI DA LATTE -Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BD","ALLEVAMENTI BOVINI DA LATTE -CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_F","ALLEVAMENTI BOVINI DA LATTE SENZA CARATTERISTICHE-controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_g","ALLEVAMENTI BOVINI DA CARNE > 50 CAPI BOVINI -Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_H","ALLEVAMENTI BOVINI DA CARNE > 50 CAPI-Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BE","ALLEVAMENTI BOVINI DA CARNE > 50 CAPI Controllo del 5% degli allevamenti principio Casuale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_I","ALLEVAMENTI BOVINI DA CARNE SENZA CARATTERISTICHE- controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BF","ALLEVAMENTI BOVINI MISTI > 50 CAPI BOVINI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI  A RISCHIO",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BG","ALLEVAMENTI BOVINI MISTI > 50 CAPI-CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BH","ALLEVAMENTI BOVINI MISTI > 50 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO  CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BI"," ALLEVAMENTI BOVINI MISTI SENZA CARATTERISTICHE- CONTROLLO DELLO 1% DEGLI ALLEVAMENTI",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_by","ALLEVAMENTI VITELLI CARNE BIANCA -CONTROLLO DEL 60% DEGLI ALLEVAMENTI A RISCHIO",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BZ","ALLEVAMENTI VITELLI CARNE BIANCA-CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_CA","ALLEVAMENTI VITELLI CARNE BIANCA- CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_J","ALLEVAMENTI BROILER >500 CAPI -Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_K","ALLEVAMENTI BROILER >500 CAPI - Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BJ","ALLEVAMENTI BROILER> 500 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_M","ALLEVAMENTI OVAIOLE > 250 CAPI -Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_N","ALLEVAMENTI OVAIOLE > 250 CAPI -Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BK","ALLEVAMENTI OVAIOLE > 250 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_R","ALLEVAMENTI BUFALINI >10CAPI-Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_S","ALLEVAMENTI BUFALINI >10CAPI - Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BL","ALLEVAMENTI BUFALINI > 10 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO  CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_t","ALLEVAMENTI BUFALINI SENZA CARATTERISTICHE-controllo dello 1% degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_U","ALLEVAMENTI EQUIDI DA CARNE AVENTI > 10 CAPI-Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_V","ALLEVAMENTI EQUIDI DA CARNE >10 CAPI-Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BM","ALLEVAMENTI EQUIDI DA CARNE > 10 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_X","ALLEVAMENTI CAPRINII >50CAPI - Controllo del 60% degli allevamenti selezionati a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_Y","ALLEVAMENTI CAPRINI >50CAPI-Controllo del 35% degli allevamenti selezionati dalle ASL secondo il principio  Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BN","ALLEVAMENTI CAPRINI > 50 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI SELEZIONATI DA CLASSIFARM SECONDO IL PRINCIPIO ""CASUALE""",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_Z","ALLEVAMENTI CAPRINI SENZA CARATTERISTICHE- controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AB","ALLEVAMENTI DI OVINI >50CAPI - Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AC","ALLEVAMENTI DI OVINI >50CAPI-Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BO","ALLEVAMENTI OVINI > 50 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AD","N.ALLEVAMENTI DI OVINI SENZA CARATTERISTICHE-controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AE","ALLEVAMENTI CONIGLI >250CAPI - Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AF","ALLEVAMENTI CONIGLI >250 CAPI- Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BP","ALLEVAMENTI CONIGLI > 250 CAPI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AG","ALLEVAMENTI CONIGLI SENZA CARATTERISTICHE- controllo dello 1%  degli allevamenti",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AH","ALLEVAMENTI PESCI- Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AI","ALLEVAMENTI PESCI - Controllo del 35% degli allevamenti secondo il principio  Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BQ","ALLEVAMENTI PESCI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AK","ALLEVAMENTI TACCHINI O ALTRI AVICOLI -Controllo del 60% degli allevamenti a Rischio",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AL","ALLEVAMENTI TACCHINI O ALTRI AVICOLI - Controllo del 35% degli allevamenti principio Discrezionale",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BR","ALLEVAMENTI TACCHINI O ALTRI AVICOLI CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AM","ALLEVAMENTI LEPRI -CONTROLLO DEL 60% DEGLI ALLEVAMENTI  A RISCHIO",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_Bs","ALLEVAMENTI LEPRI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_Bt","ALLEVAMENTI LEPRI CONTROLLO DEL 5% DEGLI ALLEVAMENTIPRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_Bu","ALLEVAMENTI LEPRI SENZA CARATTERISTICHE- CONTROLLO DELLO 1% DEGLI ALLEVAMENTI",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_bv","APIARI-CONTROLLO DEL 60% DEGLI ALLEVAMENTIA RISCHIO",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_at","APIARI - CONTROLLO DEL 35% DEGLI ALLEVAMENTI PRINCIPIO DISCREZIONALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_Bw","APIARI  CONTROLLO DEL 5% DEGLI ALLEVAMENTI PRINCIPIO CASUALE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_BX","ALLEVAMENTI CON SCORTA DA CONTROLLARE",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AV","Struttura sanitarie di cura degli animali (ambulatori, cliniche, ospedali) con scorta (codice SV) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAE","Struttura sanitarie di cura degli animali (ambulatori, cliniche, ospedali) con scorta (codice SV) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_BA","Stabilimenti in cui sono detenuti equidi con orientamento produttivo diverso da quello “carne”, registrati in BDN come “stabilimenti di ricovero collettivo” o come allevamenti (equestre/diporto, ippico/sportivo, latte, riproduzione), in cui possono essere presenti sia equidi DPA che NDPA (codice EQ) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAF","stabilimenti in cui sono detenuti equidi con orientamento produttivo diverso da quello “carne”, registrati in BDN come “stabilimenti di ricovero collettivo” o come allevamenti (equestre/diporto, ippico/sportivo, latte, riproduzione), in cui possono essere presenti sia equidi DPA che NDPA (codice EQ) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAG","stabilimenti autorizzati ai sensi del d.lgs. 4 marzo 2014, n. 26 (utilizzatore, allevamento e/o, fornitura) (codice STABU) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAH","stabilimenti autorizzati ai sensi del d.lgs. 4 marzo 2014, n. 26 (utilizzatore, allevamento e/o, fornitura) (codice STABU) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAI","stabilimenti autorizzati ai sensi del d.lgs. 4 marzo 2014, n. 26 (utilizzatore, allevamento e/o, fornitura) (codice STABU_ALL) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAJ","stabilimenti autorizzati ai sensi del d.lgs. 4 marzo 2014, n. 26 (utilizzatore, allevamento e/o, fornitura) (codice STABU_ALL) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_bb","stabilimenti in cui si allevano e si detengono animali non destinati alla produzione di alimenti autorizzati alla tenuta delle scorte (codice SD) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAK","stabilimenti in cui si allevano e si detengono animali non destinati alla produzione di alimenti autorizzati alla tenuta delle scorte (codice SD) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AW","Medici veterinari CON SCORTA (codice LIB) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAL","Medici veterinari CON SCORTA (codice LIB) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AX","ISPEZIONI NEGLI STABILIMENTI CHE PRODUCONO MEDICINALI VETERINARI  (CONTROLLO DEL 25% DEGLI STABILIMENTI)",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AY","ISPEZIONI NEI FABBRICANTI DI PREMISCELE VENDITA DIRETTA (ART 70, DLVO 193/2006) (CONTROLLO DEL 25% DEGLI STABILIMENTI)",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AZ","ISPEZIONI NEGLI ESERCIZI DI VENDITA DI MEDICINALI VETERINARI EX ART. 90 DLVO 193/2006 (CONTROLLO DEL 20% DEGLI STABILIMENTI/AZIENDE)",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AAA","Farmacie parafarmacie che effettuano vendita di medicinali veterinari (codice FAR) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAM","Farmacie parafarmacie  che effettuano vendita di medicinali veterinari (codice FAR) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","a14_AAC","Grossisti di medicinali veterinari (codice FARMGROS) - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAN","Grossisti di medicinali veterinari (codice FARMGROS) - Controllo random del 5%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAO","centri genetici - Controllo regionale del 10%",False
+"SEZIONE A","A14","Piano di Monitoraggio Farmacosorveglianza  ","A14_AAP","centri genetici - Controllo random del 5%",False
+"SEZIONE B","B1","Sorveglianza PSA e prevenzione MVS","b1_o","Allevamenti produttivi da sottoporre a Sorveglianza passiva per PSA",False
+"SEZIONE B","B1","Sorveglianza PSA e prevenzione MVS","b1_p","Allevamenti familiari da sottoporre a Sorveglianza passiva per PSA",False
+"SEZIONE B","B1","Sorveglianza PSA e prevenzione MVS","B1_Q","Sorveglianza passiva nei cinghiali in base al piano nazionale PSA",True
+"SEZIONE B","B1","Sorveglianza PSA e prevenzione MVS","B1_R","Controlli per PSA - GOT",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_B","N. ispezioni effettuate negli allevamenti avicoli ",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_C","N. ispezioni effettuate negli altri tipi di allevamenti",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_D","Ispezioni ai fini del rilascio del nulla osta al ripopolamento degli allevamenti dopo stamping out",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_e","Ispezioni  con campionamento ELISA su latte di massa, con cadenza bimestrale a distanza di due mesi dal controllo sierologico per brucellosi nelle aziende indenni ricadenti nelle aree cluster di infezione",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_F","Sopralluoghi congiunti Area A ed Area C nelle aziende bufaline ricadenti nella aree cluster di infezione",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_G","Verifica dei livelli di biosicurezza negli allevamenti suini stabultati a bassa capacità < 300 capi (check list classyfarm)",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_h","Verifica dei livelli di biosicurezza negli allevamenti suini stabultati  alta capacità > 300 capi (check list classyfarm)",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_I","Verifica dei livelli di biosicurezza negli allevamenti suini semibradi a bassa capacità < 300 capi (check list classyfarm)",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_L","Verifica dei livelli di biosicurezza negli allevamenti suini semibradi ad alta capacità > 300 capi (check list classyfarm)",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","B2_m","Allevamenti di suini stabulati di grandi dimensioni da controllare Quota a RISCHIO",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_n","Allevamenti di suini stabulati di grandi dimensioni da controllare Quota REGIONALE",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_o","Allevamenti di suini stabulati di grandi dimensioni da controllare Quota CASUALE",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_p","Allevamenti di suini stabulati di piccole dimensioni da controllare",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_q","Allevamenti di suini semibradi grandi dimensioni da controllare Quota a RISCHIO",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_r","ALLEVAMENTI DI SUINI SEMIBRADI DI GRANDI DIMENSIONI DA CONTROLLARE QUOTA REGIONALE",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_s","Allevamenti di suini semibradi  di grandi dimensioni da controllare Quota CASUALE",False
+"SEZIONE B","B2","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DI BIOSICUREZZA NEGLI ALLEVAMENTI ","b2_t","Allevamenti di suini semibradi di piccole dimensioni da controllare",False
+"SEZIONE B","B3","PIANO DI MONITORAGGIO NAZIONALE PER LA SORVEGLIANZA DELLA BLUETONGUE IN ANIMALI SENTINELLA","B3_A","N. Animali sentinella da controllare  ogni 3 mesi nota 17050 del 28_05_2024 DGSAF-MDS",False
+"SEZIONE B","B3","PIANO DI MONITORAGGIO NAZIONALE PER LA SORVEGLIANZA DELLA BLUETONGUE IN ANIMALI SENTINELLA","B3_C","N. AZIENDE DA ISPEZIONARE PER LA SORVEGLIANZA ENTOMOLOGICA",False
+"SEZIONE B","B4","PIANO DI MONITORAGGIO INFLUENZA AVIARIA","B4_A","Ispezioni in  svezzatori da controllare con prelievo ematico",False
+"SEZIONE B","B4","PIANO DI MONITORAGGIO INFLUENZA AVIARIA","B4_B","Ispezioni con  prelievo  PCR in svezzatori",False
+"SEZIONE A","a15","Piano di monitoraggio sugli alimenti per lattanti e per la prima infanzia in fase di PRODUZIONE","a15_a","N campioni di prodotti di origine animale",True
+"SEZIONE A","a15","Piano di monitoraggio sugli alimenti per lattanti e per la prima infanzia in fase di PRODUZIONE","a15_b","N.campioni di prodotti di origine NON animale",True
+"SEZIONE B","b5","Piano di monitoraggio west nile disease   ","B5_a","Sorveglianza su allevamenti avicoli rurali o all’aperto - Numero di allevamenti da controllare  (da marzo a novembre)",False
+"SEZIONE B","b5","Piano di monitoraggio west nile disease   ","B5_b","Sorveglianza entomologica - numero di ispezioni da effettuare da aprile a novembre",False
+"SEZIONE B","b5","Piano di monitoraggio west nile disease   ","B5_C","DIAGNOSTICA CADAVERICA EQUIDI",False
+"SEZIONE A","a16","Piano di monitoraggio sugli alimenti per lattanti e per la prima infanzia in fase di DISTRIBUZIONE","a16_a","N campioni di prodotti di origine animale",True
+"SEZIONE A","a16","Piano di monitoraggio sugli alimenti per lattanti e per la prima infanzia in fase di DISTRIBUZIONE","a16_b","N.campioni di prodotti di origine NON animale",True
+"SEZIONE A","a17","Piano di moniotoraggio sugli integratori alimentari in fase di PRODUZIONE","A17_a","campioni di prodotti di origine animale",True
+"SEZIONE A","a17","Piano di moniotoraggio sugli integratori alimentari in fase di PRODUZIONE","a17_b","campioni di prodotti di origine NON animale",True
+"SEZIONE A","a18","Piano di moniotoraggio sugli integratori alimentari  in fase di DISTRIBUZIONE","a18_a","campioni di integratori di origine animale",True
+"SEZIONE A","a18","Piano di moniotoraggio sugli integratori alimentari  in fase di DISTRIBUZIONE","a18_b","campioni di integratori di origine NON animale",True
+"SEZIONE B","B7","PIANO DI MONITORAGGIO FAUNA SELVATICA","B7_H","Soggetti controllati per influenza aviaria_SORVEGLIANZA_ATTIVA",True
+"SEZIONE B","B7","PIANO DI MONITORAGGIO FAUNA SELVATICA","B7_I","Soggetti controllati per West Nile Disease SORVEGLIANZA ATTIVA",True
+"SEZIONE B","B7","PIANO DI MONITORAGGIO FAUNA SELVATICA","B7_n","SORVEGLIANZA PASSIVA AVIFAUNA",False
+"SEZIONE B","B7","PIANO DI MONITORAGGIO FAUNA SELVATICA","b7_o","SORVEGLIANZA PASSIVA MAMMIFERI",False
+"SEZIONE A","a19","Piano di monitoraggio sugli alimenti FSG (ex Alimenti destinati ad una alimentazione particolare) in fase di PRODUZIONE","a19_a","N  campioni di prodotti di origine animale",True
+"SEZIONE A","a19","Piano di monitoraggio sugli alimenti FSG (ex Alimenti destinati ad una alimentazione particolare) in fase di PRODUZIONE","a19_b","N.campioni di prodotti di origine NON animale",True
+"SEZIONE A","a20","Piano di monitoraggio sugli alimenti FSG (ex Alimenti destinati ad una alimentazione particolare) in fase di DISTRIBUZIONE","a20_a","N campioni di prodotti di origine animale",True
+"SEZIONE A","a20","Piano di monitoraggio sugli alimenti FSG (ex Alimenti destinati ad una alimentazione particolare) in fase di DISTRIBUZIONE","a20_b","N  campioni di prodotti di origine NON animale",True
+"SEZIONE B","B14","PIANO DI MONITORAGGIO  DELL'APPLICAZIONE DELLE DISPOSIZIONI FINALIZZATE ALLA PREVENZIONE DEL GOZZO ENDEMICO E DI ALTRE PATOLOGIE DA CARENZA IODICA","B14_a","N.ISPEZIONI",False
+"SEZIONE B","B14","PIANO DI MONITORAGGIO  DELL'APPLICAZIONE DELLE DISPOSIZIONI FINALIZZATE ALLA PREVENZIONE DEL GOZZO ENDEMICO E DI ALTRE PATOLOGIE DA CARENZA IODICA","B14_B","campioni di sale iodato per la determinazione di parametri chimici",True
+"SEZIONE A","a21","Additivi e Aromi alimentari tal quali","A21_C","Ispezioni per controlli documentali e di identità degli additivi negli stabilimenti di produzione/confezionamento degli stessi",False
+"SEZIONE A","a21","Additivi e Aromi alimentari tal quali","A21_D","Ispezioni per controlli documentali e di identità degli aromi negli stabilimenti di produzione/confezionamento degli stessi",False
+"SEZIONE A","a21","Additivi e Aromi alimentari tal quali","A21_E ","Campioni di additivi tal quali per la verifica dei requisiti di purezza",True
+"SEZIONE A","a21","Additivi e Aromi alimentari tal quali","A21_F","Campioni di aromi tal quali per la verifica dei requisiti di purezza",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_A","PIANO ""AD OPERATIVITA' ASL"" - N. CAMPIONI",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","b15_b","Piano  ad operatività ASL  - N. campioni mangimi e SOA",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_c","Piano ""ad operatività ASL"" - Ispezioni senza campionamento di mangimi, prodotti e sottoprodotti di OA",False
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_d","PIANO ""AD OPERATIVITA' UVAC"" - N. CAMPIONI",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","b15_e","Piano  ad operatività UVAC  - N. campioni mangimi e SOA",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","b15_f","Piano  ad operatività UVAC  - Controlli intensificati - N. campioni alimenti di o.a.",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","b15_g","Piano  ad operatività UVAC  - Controlli conoscitivi ed intensificati - N. campioni mangimi e SOA",True
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_h","PIANO ""AD OPERATIVITA' UVAC"" - N. ISPEZIONI SENZA CAMPIONAMENTO",False
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","b15_i","Piano ""ad operatività ASL"" - Ispezioni su animali vivi con campionamento",False
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_J","Piano ""ad operatività ASL"" - Ispezioni su animali vivi senza campionamento",False
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_K","Piano ""ad operatività UVAC"" - Ispezioni su animali vivi senza campionamento",False
+"SEZIONE B","B15","PIANO DI MONITORAGGIO SUGLI SCAMBI INTRACOMUNITARI DI PRODOTTI DI ORIGINE ANIMALE, MANGIMI, SOA E ANIMALI VIVI","B15_L","Piano ""ad operatività UVAC"" - Ispezioni su animali vivi con campionamento",False
+"SEZIONE B","B16","PIANO DI MONITORAGGIO SULLA CORRISPONDENZA TRA I CANI DETENUTI NEI CANILI E QUELLI REGISTRATI IN BDR","B16_A","N. ISPEZIONI NEI CANILI",False
+"SEZIONE B","B16","PIANO DI MONITORAGGIO SULLA CORRISPONDENZA TRA I CANI DETENUTI NEI CANILI E QUELLI REGISTRATI IN BDR","B16_B","ISPEZIONI PRESSO I PROPRIETARI",False
+"SEZIONE B","B16","PIANO DI MONITORAGGIO SULLA CORRISPONDENZA TRA I CANI DETENUTI NEI CANILI E QUELLI REGISTRATI IN BDR","B16_C","Verifica requisiti strutture IUV L.3",False
+"SEZIONE A","a22","Additivi e Aromi in prodotti alimentari","a22_E","Campioni di prodotti alimentari di origine animale da effettuare negli stabilimenti di commercio all ingrosso o al dettaglio  per la verifica dell uso corretto di additivi",True
+"SEZIONE A","a22","Additivi e Aromi in prodotti alimentari","A22_G","Campioni di prodotti alimentari di origine NON animale da effettuare negli stabilimenti di commercio all ingrosso o al dettaglio per la verifica dell uso corretto di additivi",True
+"SEZIONE A","a22","Additivi e Aromi in prodotti alimentari","A22_H","Campioni di prodotti alimentari di origine NON animale da effettuare negli stabilimenti di commercio all ingrosso o al dettaglio per la verifica dell uso corretto di aromi",True
+"SEZIONE B","B18","Produzione, commercio e utilizzo dei prodotti fitosanitari","B18_A","Ispezioni presso gli stabilimenti di produzione, le rivendite all’ingrosso o dettaglio di fitofarmaci",False
+"SEZIONE B","B18","Produzione, commercio e utilizzo dei prodotti fitosanitari","B18_B","EFFETTUAZIONE DI NISPEZIONI PRESSO AZIENDE AGRICOLE",False
+"SEZIONE B","B18","Produzione, commercio e utilizzo dei prodotti fitosanitari","B18_c","EFFETTUAZIONE DI N. CAMPIONI PER CONTROLLO ANALITICO DEI FORMULATI",True
+"SEZIONE A","a23","REQUISITI MICROBIOLOGICI DEI PASTI DI ORIGINE ANIMALE DESTINATI ALLA RISTORAZIONE COLLETTIVA","a23_A","mense aziendali e catering",True
+"SEZIONE A","a23","REQUISITI MICROBIOLOGICI DEI PASTI DI ORIGINE ANIMALE DESTINATI ALLA RISTORAZIONE COLLETTIVA","a23_B","centri di preparazione pasti per la ristorazione scolastica, ospedaliera, carceri e case di cura",True
+"SEZIONE A","a24","REQUISITI MICROBIOLOGICI DEI PASTI DI ORIGINE NON ANIMALE  DESTINATI ALLA RISTORAZIONE COLLETTIVA","a24_A","mense aziendali e catering",True
+"SEZIONE A","a24","REQUISITI MICROBIOLOGICI DEI PASTI DI ORIGINE NON ANIMALE  DESTINATI ALLA RISTORAZIONE COLLETTIVA","a24_B","centri di preparazione pasti per la ristorazione scolastica, terminali di distribuzione,ospedaliera, carceri e case di cura",True
+"SEZIONE A","A25","Piano di monitoraggio sulle preparazioni alimentari e gastronomiche pronte per il consumo in fase di vendita al dettaglio e all ingrosso","A25_a","N.campioni di  preparazioni alimentari e grastronomiche pronte per il consumo di origine animale",True
+"SEZIONE A","A25","Piano di monitoraggio sulle preparazioni alimentari e gastronomiche pronte per il consumo in fase di vendita al dettaglio e all ingrosso","a25_b","N.campioni di  preparazioni alimentari e grastronomiche pronte per il consumo di origine NON animale",True
+"SEZIONE B","B22","Condizioni igienico-sanitarie degli stabilimenti per la ristorazione collettiva","B22_A","n. ispezioni",False
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_a","N. campioni di cereali e prodotti a base di cereali per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_b","N. campioni di pane, pizza ed altri impasti per la determinazione di paramentri microbiologici",True
+"SEZIONE B","b24","PIANO DI MONITORAGGIO PER LA SELEZIONE GENETICA DEGLI OVICAPRINI RESISTENTI ALLA SCRAPIE","b24_A","PIANO 1 REGIONALE - EFFETTUAZIONE DI N.CAMPIONI",True
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_c","N. campioni di pasta fresca o secca all uovo per la determinazione di paramentri microbiologici",True
+"SEZIONE B","b24","PIANO DI MONITORAGGIO PER LA SELEZIONE GENETICA DEGLI OVICAPRINI RESISTENTI ALLA SCRAPIE","B24_b","PIANO 2 NAZIONALE - EFFETTUAZIONE DI N.CAMPIONI",True
+"SEZIONE B","b24","PIANO DI MONITORAGGIO PER LA SELEZIONE GENETICA DEGLI OVICAPRINI RESISTENTI ALLA SCRAPIE","B24_C","Genotipizzazione becchi:numero di aziende da sottoporre a genotipizzazione",False
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_d","N. campioni di altri prodotti da forno per la per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_e","N.campioni di cioccolato e prodotti a base di cioccolato  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_f","N. campioni di prodotti di pasticceria freschi e secchi  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_g","N.campioni di conserve, semiconserve e R.E.P.F.E.D. (Refrigerated Processed Food with Extended Durability) vegetali per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a26","Piano di monitoraggio sui requisti microbiologici di alcuni alimenti negli stabilimenti di produzione","a26_h","N. campioni di spezie ed erbe aromatiche   per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_b","N. campioni di pane, pizza ed altri impasti per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_c","N. campioni di pasta fresca o secca  all uovo per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_d","N. campioni di prodotti da forno per la per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_e","N. campioni di cioccolato e prodotti a base di cioccolato  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_f","N.campioni di prodotti di pasticceria freschi e secchi  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_g","N.campioni di conserve, semiconserve e  R.E.P.F.E.D. (Refrigerated Processed Food with Extended Durability) vegetali per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a27","Piano di monitoraggio sui requisiti microbiologici di alcuni alimenti negli stabilimenti di commercializzazione","a27_h","N. campioni di spezie ed erbe aromatiche   per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a28","Piano di monitoraggio sui requisti microbiologici di vegetali e frutta negli stabilimenti di produzione","a28_a","N.campioni di vegetali di terza Gamma (surgelati) per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a28","Piano di monitoraggio sui requisti microbiologici di vegetali e frutta negli stabilimenti di produzione","a28_b","N. campioni di vegetali di IV gamma  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a28","Piano di monitoraggio sui requisti microbiologici di vegetali e frutta negli stabilimenti di produzione","a28_c","N. campioni di semi o semi germogliati per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a28","Piano di monitoraggio sui requisti microbiologici di vegetali e frutta negli stabilimenti di produzione","a28_d","N. campioni di frutta di III gamma per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a28","Piano di monitoraggio sui requisti microbiologici di vegetali e frutta negli stabilimenti di produzione","a28_e","N. campioni di frutta di IV Gamma per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a28","Piano di monitoraggio sui requisti microbiologici di vegetali e frutta negli stabilimenti di produzione","a28_f","N. campioni di succhi e nettari di frutta/vegetali/misti non pastorizzati  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a29","Piano di monitoraggio sui requiisti microbiologici di vegetali e frutta negli stabilimenti di commercio al dettaglio o all ingrosso","a29_b","N. campioni di vegetali di IV Gamma  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a29","Piano di monitoraggio sui requiisti microbiologici di vegetali e frutta negli stabilimenti di commercio al dettaglio o all ingrosso","a29_c","N. campioni di semi o semi germogliati per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a29","Piano di monitoraggio sui requiisti microbiologici di vegetali e frutta negli stabilimenti di commercio al dettaglio o all ingrosso","a29_e","N. campioni di frutta di IV Gamma per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a29","Piano di monitoraggio sui requiisti microbiologici di vegetali e frutta negli stabilimenti di commercio al dettaglio o all ingrosso","a29_f","N. campioni di succhi e nettari di frutta/vegetali/misti non pastorizzati  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a29","Piano di monitoraggio sui requiisti microbiologici di vegetali e frutta negli stabilimenti di commercio al dettaglio o all ingrosso","a29_G","n. campioni di pomodorini,baby leaf o rucola per la ricerca di Salmonella",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_a","N.campioni di Cereali",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_b","N.campioni di ortaggi",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_d","N. campioni di radici e tuberi amidacei  legumi e leguminose",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_e","N. campioni di frutta fresca",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_f","N.campioni di succhi e nettari di frutta/vegetali/misti",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_g","N. campioni di preparati per infusione e caffè",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_h","N. campioni di birra o  bibite analcoliche in lattina",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_i","N.campioni di bevande alcoliche",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_j","N. campioni di semi di cacao e derivati, fibra di cacao e derivati",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_k","N.campioni di Funghi",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_l","N. campioni di olii e grassi vegetali",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","A30_N","n. campioni di frutta a guscio",True
+"SEZIONE A","a30","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di produzione","a30_o","n. campioni di integratori alimentari",True
+"SEZIONE B","b26","Piano sicurezza alimentare in azienda e prevenzione e controllo TSE","b26_a","ispezioni valide anche per la condizionalità CGO4 e CGO9 (ex Atto B11)",False
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_a","N. CAMPIONI DI CEREALI",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_b","N.campioni di ortaggi",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_d","N.campioni di radici e tuberi amidacei  legumi e leguminose",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_e","N. CAMPIONI DI FRUTTA FRESCA",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_f","N.CAMPIONI DI SUCCHI E NETTARI DI FRUTTA/VEGETALI/MISTI",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_g","N.campioni di piatti pronti",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_h","N.Campioni di birra e bibite analcoliche",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_i","N. campioni di bevande alcoliche",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_j","N. campioni di semi di cacao e derivati, fibra di cacao e derivati",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_k","N.campioni di Funghi",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_l","N. campioni di olii e grassi vegetali",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","A31_M","campioni di semi e frutti oleaginosi",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","a31_n","campioni di sale o spezie",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","A31_o","campioni di tè, caffè e preparati per infusione",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","A31_P","campioni di patate fritte o prodotti a base di patate",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","A31_Q","campioni di alimenti per neonati e prima infanzia",True
+"SEZIONE A","a31","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine NON animale in fase di commercio al dettaglio e all'ingrosso","A31_R","campioni di integratori alimentari",True
+"SEZIONE A","a32","Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di produzione","a32_a","N. campioni  di carne fresca da effettuare nei macelli per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a32","Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di produzione","a32_c","N.campioni di carni macinate,preparazioni a base di carne,carni separate mecc. per la determinazione di paramentri microbiologici da effettuare negli stabilimenti riconosciuti e registrati",True
+"SEZIONE A","a32","Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di produzione","a32_g","N. campioni di in prodotti a base di carne  per la determinazione di paramentri microbiologici  da effettuare negli stabilimenti riconosciuti e registrati",True
+"SEZIONE B","b27","CELIACHIA","b27_A","N.ISPEZIONI",False
+"SEZIONE B","b27","CELIACHIA","b27_b","n. campioni alimenti senza glutine di o.a.",True
+"SEZIONE B","b27","CELIACHIA","b27_c","n. campioni alimenti senza glutine NON di o.a.",True
+"SEZIONE A","a33","Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di commercio al dettaglio","a33_a","N. campioni di carne fresca  per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a33","Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di commercio al dettaglio","a33_c","N. campioni di carni macinate,preparazioni a base di carne,carni separate mecc. per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a33","Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di commercio al dettaglio","a33_e","N. campioni di in prodotti a base di carne  per la determinazione di paramentri microbiologici",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","B29_A","N.CAMPIONI BATTERIOLOGICI DI SOA CAT 1 IN IMPIANTI DI TRASFORMAZIONE",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","b29_B","N.CAMPIONI CHIMICI DI SOA CAT 1 IN IMPIANTI DI TRASFORMAZIONE (RICERCA GHT)",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","b29_C","N.CAMPIONI BATTERIOLOGICI DI PD CAT 1 IN MAGAZZINI ANNESSI AD IMPIANTI DI TRASFORMAZIONE DI CATEGORIA 1 ED IMPIANTI DI MAGAZZINAGGIO RICONOSCIUTI ART 24 COMMA 1 LETTERA J DEL REG CE/1069/09",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","b29_D","N.CAMPIONI CHIMICI DI PD CAT 1 IN MAGAZZINI ANNESSI AD IMPIANTI DI TRASFORMAZIONE DI CATEGORIA 1 ED IMPIANTI DI MAGAZZINAGGIO RICONOSCIUTI ART 24 COMMA 1 LETTERA J DEL REG CE/1069/09",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","b29_E","N.CAMPIONI BATTERIOLOGICI DI SOA CAT 3 IN IMPIANTI DI TRASFORMAZIONE",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","b29_G","N.CAMPIONI BATTERIOLOGICI DI PD CAT 3 IN MAGAZZINI ANNESSI AD IMPIANTI DI TRASFORMAZIONE DI CATEGORIA 3 ED IMPIANTI DI MAGAZZINAGGIO RICONOSCIUTI ART 24 COMMA 1 LETTERA J DEL REG CE/1069/09",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","b29_i","N. Campioni per la determinaazione delle impurità dei grassi",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","B29_J","Campioni chimici di PD CAT 3 in impianti di trasformazione",True
+"SEZIONE B","b29","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEI PRODOTTI NEGLI STABILIMENTI DI TRASFORMAZIONE E MAGAZZINAGGIO SOA","B29_K","Campioni chimici di PD CAT 3 in magazzini annessi ad impianti di trasformazione di Categoria 3  ed Impianti di Magazzinaggio riconosciuti",True
+"SEZIONE B","b30","PIANO DI MONITORAGGIO SULLA ANAGRAFE DEI CANI PADRONALI","b30_A","N. CANI DA CONTROLLARE CONDOTTI PER STRADA",False
+"SEZIONE B","b30","PIANO DI MONITORAGGIO SULLA ANAGRAFE DEI CANI PADRONALI","b30_B","N. ISPEZIONI DA EFFETTUARE PRESSO GLI OPERATORI COMMERCIALI",False
+"SEZIONE B","b30","PIANO DI MONITORAGGIO SULLA ANAGRAFE DEI CANI PADRONALI","b30_C","N. ISPEZIONI DA EFFETTUARE PER IL CONTROLLO DEI CANI DETENUTI DA PRIVATI NELLE PROPRIE ABITAZIONI",False
+"SEZIONE B","b30","PIANO DI MONITORAGGIO SULLA ANAGRAFE DEI CANI PADRONALI","b30_D","N. ISPEZIONI DA EFFETTUARE PER IL CONTROLLO DEI CANI DETENUTI IN AZIENDE ZOOTECNICHE",False
+"SEZIONE A","a34","Piano di monitoraggio sui molluschi e sui prodotti della pesca negli stabilimenti riconosciuti","a34_a","N. campioni di  MBV, echinoderm o tunicati vivi per la determinazione di parametri microbiologici",True
+"SEZIONE A","a34","Piano di monitoraggio sui molluschi e sui prodotti della pesca negli stabilimenti riconosciuti","A34_C","Campioni di crostacei, molluschi sgusciati cotti parametri MICROBIOLOGICI",False
+"SEZIONE A","a34","Piano di monitoraggio sui molluschi e sui prodotti della pesca negli stabilimenti riconosciuti","a34_d","N. campioni di pesci e prodotti della pesca per la determinazione di paramentri microbiologici",True
+"SEZIONE A","a35","Piano di monitoraggio sui molluschi e sui prodotti della pesca negli stabilimenti di commercio al dettaglio","a35_a","N. campioni di  MBV, echinodermi o tunicati vivi per la determinazione di parametri microbiologici",True
+"SEZIONE A","a35","Piano di monitoraggio sui molluschi e sui prodotti della pesca negli stabilimenti di commercio al dettaglio","a35_d","N. campioni di pesci e prodotti della pesca per la determinazione di paramentri microbiologici",True
+"SEZIONE B","B32","Piano di monitoraggio nazionale sorveglianza e controllo anemia infettiva degli equidi (A.I.E.)","B32","Sorveglianza equidi di età superiore ai 12 mesi ai fini delle movimentazioni (escluse quelle verso stabilimenti di macellazione)",False
+"SEZIONE A","a37","Piano di monitoraggio sulle uova ed ovoprodotti negli stabilimenti riconosciuti","a37_a","N. campioni  di uova od ovoprodotti per la determinazione di parametri microbiologici",True
+"SEZIONE B","B33","VERIFICA DELLA CONFORMITA  DEGLI ALIMENTI DI ORIGINE NON ANIMALE IMPORTATI DA PAESI TERZI","B33_A","N.CAMPIONI",True
+"SEZIONE B","B33","VERIFICA DELLA CONFORMITA  DEGLI ALIMENTI DI ORIGINE NON ANIMALE IMPORTATI DA PAESI TERZI","B33_B","N. ISPEZIONI SENZA CAMPIONAMENTO",False
+"SEZIONE C","C13","PIANO DI MONITORAGGIO SULLA RADIOATTIVITA' NEI PRODOTTI ALIMENTARI","C13_A","N. CAMPIONI DI ALIMENTI DI O.A. PRELEVATI NELLA FASE DI PRODUZIONE O COMMERCIALIZZAZIONE",True
+"SEZIONE C","C13","PIANO DI MONITORAGGIO SULLA RADIOATTIVITA' NEI PRODOTTI ALIMENTARI","C13_B","N. CAMPIONI DI ALIMENTI DI O.A. PRELEVATI NELLA RISTORAZIONE COLLETTIVA",True
+"SEZIONE C","C13","PIANO DI MONITORAGGIO SULLA RADIOATTIVITA' NEI PRODOTTI ALIMENTARI","C13_C","N. CAMPIONI DI ALIMENTI DI ORIGINE NON ANIMALE PRELEVATI NELLA FASE DI PRODUZIONE O COMMERCIALIZZAZIONE",True
+"SEZIONE C","C13","PIANO DI MONITORAGGIO SULLA RADIOATTIVITA' NEI PRODOTTI ALIMENTARI","C13_D","N. CAMPIONI DI ALIMENTI DI ORIGINE NON ANIMALE PRELEVATI NELLA RISTORAZIONE COLLETTIVA",True
+"SEZIONE A","a38","Piano di monitoraggio sulle uova ed ovoprodotti negli stabilimenti di commercio al dettaglio o all ingrosso","a38_a","N. campioni  di uova od ovoprodotti per la determinazione di parametri microbiologici",True
+"SEZIONE A","a39","Piano di monitoraggio sul latte ed i prodotti lattiero-caseari negli stabilimenti di produzione","a39_a","N. campioni  di latte e prodotti lattiero-caseari per la determinazione di parametri microbiologici  da effettuare negli stabilimenti riconosciuti e registrati",True
+"SEZIONE B","B35","RABBIA","B35_D","ISPEZIONI PER IL CONTROLLO DEL RISPETTO DEL REG CE 576/13 PRESSO IL DOMICILIO DEL PROPRIETARIO",False
+"SEZIONE B","B35","RABBIA","B35_E","ISPEZIONI PER IL CONTROLLO DEL RISPETTO DEL REG CE 576/13 PRESSO GLI OPERATORI COMMERCIALI",False
+"SEZIONE B","B35","RABBIA","B35_F","CAMPIONI UFFICIALI (TITOLAZIONE SIEROLOGICA DEGLI AC NEI CONFRONTI DEL VIRUS DELLA RABBIA) PRESSO STRUTTURE DELLE ASL",True
+"SEZIONE B","B35","RABBIA","B35_G","certificazioni effettuate in ambulatorio ex Reg 576/13 o per adempimenti UVAC",False
+"SEZIONE A","a40","Piano di monitoraggio sul latte ed i prodotti lattiero-caseari negli stabilimenti di commercio al dettaglio o all ingrosso","a40_a","N. campioni  di latte e prodotti lattiero-caseari per la determinazione di parametri microbiologici",True
+"SEZIONE A","a41","Verifica dei parametri del latte crudo nelle aziende zootecniche","a41_A","Campioni per la verifica dei criteri microbiologici in aziende che effettuano la vendita di latte crudo direttamente al consumatore finale",True
+"SEZIONE A","a41","Verifica dei parametri del latte crudo nelle aziende zootecniche","A41_B","Campioni per la verifica dei criteri microbiologici su distributori che erogano latte crudo",True
+"SEZIONE A","a41","Verifica dei parametri del latte crudo nelle aziende zootecniche","A41_C","campioni per la verifica dei criteri ex Reg CE 853/04 su latte crudo",True
+"SEZIONE A","a41","Verifica dei parametri del latte crudo nelle aziende zootecniche","A41_d","Ispezioni per la verifica dei parametri del latte crudo",False
+"SEZIONE B","b36","Piano Benessere Animale EXTRA PIANO Nazionale","b36_B","Ispezioni in allevamenti/concentramenti animali (diversi dai canili) che non fanno parte della programmazione del PNBA",False
+"SEZIONE B","b36","Piano Benessere Animale EXTRA PIANO Nazionale","B36_C","Ispezioni in canili (ex Piano D6 benessere animale nei canili)",False
+"SEZIONE B","B37","PIANONAZIONALE ALIMENTAZIONE ANIMALE EXTRAPIANO","B37_A","CAMPIONI",True
+"SEZIONE B","B37","PIANONAZIONALE ALIMENTAZIONE ANIMALE EXTRAPIANO","B37_B","ISPEZIONI SENZA CAMPIONAMENTO PER ALIMENTI PER ANIMALI DPA",False
+"SEZIONE B","B37","PIANONAZIONALE ALIMENTAZIONE ANIMALE EXTRAPIANO","B37_C","ISPEZIONI SENZA CAMPIONAMENTO SU ALIMENTI PER ANIMALI NON DPA",False
+"SEZIONE A","a44","Piano di monitoraggio gelatine e collagene negli stabilimenti riconosciuti","a44","N. campioni di gelatine o collagene per la ricerca di  Salmonella spp",True
+"SEZIONE B","B38","MANGIMI PROVENIENTI DA PAESI TERZI","B38_A","CAMPIONI",True
+"SEZIONE B","B38","MANGIMI PROVENIENTI DA PAESI TERZI","B38_B","ISPEZIONI SENZA CAMPIONAMENTO",False
+"SEZIONE A","a45","Piano di monitoraggio gelatine e collagene negli stabilimenti di commercio al dettaglio o all ingrosso","a45","N. campioni di gelatine o collagene per la ricerca di  Salmonella spp",True
+"SEZIONE A","a46","Piano di monitoraggio MOCA negli stabilimenti di produzione","a46","N.campioni per la valutazione della migrazione globale o specifica",True
+"SEZIONE B","B40","Controlli in stabilimenti riconosciuti in materia di materiale germinale adibiti a scambi intracomunitari e Paesi Terzi","B40_A","ispezioni stabilimenti riconosciuti come raccolta, trasformazione e stoccaggio sperma",False
+"SEZIONE B","B40","Controlli in stabilimenti riconosciuti in materia di materiale germinale adibiti a scambi intracomunitari e Paesi Terzi","B40_B","ISPEZIONI STABILIMENTI RICONOSCIUTI COME RACCOLTA, TRASFORMAZIONE E STOCCAGGIO EMBRIONI",False
+"SEZIONE B","B40","Controlli in stabilimenti riconosciuti in materia di materiale germinale adibiti a scambi intracomunitari e Paesi Terzi","B40_C","ISPEZIONI STABILIMENTI RICONOSCIUTI COME RACCOLTA, TRASFORMAZIONE E STOCCAGGIO OVOCITI E PRODUZIONE,TRASFORMAZIONE,STOCCAGGIO EMBRIONI",False
+"SEZIONE B","B40","Controlli in stabilimenti riconosciuti in materia di materiale germinale adibiti a scambi intracomunitari e Paesi Terzi","B40_D","ISPEZIONI STABILIMENTI RICONOSCIUTI COME TRASFORMAZIONE E STOCCAGGIO SPERMA, OVOCITI, EMBRIONI FRESCHI,REFRIGERATI E CONGELATI",False
+"SEZIONE B","B40","Controlli in stabilimenti riconosciuti in materia di materiale germinale adibiti a scambi intracomunitari e Paesi Terzi","B40_E","ISPEZIONI STABILIMENTI RICONOSCIUTI COME STOCCAGGIO SPERMA, OVOCITI, EMBRIONI FRESCHI,REFRIGERATI E CONGELATI",False
+"SEZIONE A","a47","Piano di monitoraggio MOCA negli stabilimenti di commercio all ingrosso ed al dettaglio","a47","N. campioni per la valutazione della migrazione globale o specifica",True
+"SEZIONE A","a48","PIANO DI MONITORAGGIO SUGLI ALIMENTI E LORO INGREDIENTI TRATTATI CON RADIAZIONI IONIZZANTI","a48_A","N.CAMPIONI DI ALIMENTI DI O.A.",True
+"SEZIONE A","a48","PIANO DI MONITORAGGIO SUGLI ALIMENTI E LORO INGREDIENTI TRATTATI CON RADIAZIONI IONIZZANTI","a48_B","N.CAMPIONI DI ALIMENTI NON DI O.A.",True
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_B","CAMPIONI",True
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_c","ispezioni senza campionamento negli all. suini che praticano inseminazione artificiale",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_d","ispezioni senza campionamento nei centri produzione embrioni",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_e","ispezioni senza campionamento nei gruppi di raccolta embrioni",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_f","ispezioni senza campionamento nei centri produzione materiale seminale",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_g","ispezioni senza campionamento nei recapiti",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_h","ispezioni senza campionamento nelle stazioni inseminazione artificale equina",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_i","ispezioni senza campionamento nelle stazione monta naturale equina pubblica",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_j","ispezioni senza campionamento nelle stazioni monta naturale equina privata",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_k","ispezioni senza campionamento nelle stazioni monta naturale pubblica bovina",False
+"SEZIONE B","B41","STAZ. DI FECOND. PUBBLICA, DEI CENTRI DI PROD. DI MATERIALE SEM., DEI GRUPPI DI RACC. EMBRIONI, DEI GRUPPI DI PROD. EMBRIONI E DEI RECAPITI E ACCERT. SAN. DEI RIPROD. MASCHI E NEGLI ALLEV. SUINICOLI CON F.A.","B41_l","ispezioni senza campionamento nelle stazioni monta naturale pubblica bufalina",False
+"SEZIONE B","b42","PIANO DI MONITORAGGIO ACQUE DESTINATE AL CONSUMO UMANO","b42_a","N.CAMPIONI",True
+"SEZIONE B","b42","PIANO DI MONITORAGGIO ACQUE DESTINATE AL CONSUMO UMANO","b42_b","n. campioni per la ricerca della radioattività",True
+"SEZIONE B","b43","TRICHINELLOSI","B43_c","n.controlli delle trichine in suini e cinghiali macellati per uso domenstico privato",True
+"SEZIONE B","b43","TRICHINELLOSI","B43_D","INVII ALL IZSM DI CAMPIONI RILEVATI DA CARCASSE DI FAUNA SELVATICA DIVERSI DAI SUIDI",True
+"SEZIONE B","b43","TRICHINELLOSI","B43_E","ISPEZIONI IN AZIENDE CHE RICHIEDONO IL RICONOSCIMENTO O IL MANTENIMENTO DELLA QUALIFICA DI  AZIENDE SUINE ESENTI DA TRICHINELLA  (CONTROLLO DEL 100% DELLE AZIENDE CHE RICHIEDONO LA QUALIFICA)",False
+"SEZIONE B","B44","TEST ISTOLOGICO  (SOTTOSEZIONE DEL PNR)","B44","CAMPIONI",True
+"SEZIONE B","B45","PIANO DI MONITORAGGIO EXPORT RUSSIA","B45_A","CAMPIONI DI CARNI FRESCHE, CONGELATE O LARDO PER RICERCHE CHIMICO FISICHE 1.2.1",False
+"SEZIONE B","B45","PIANO DI MONITORAGGIO EXPORT RUSSIA","B45_B","CAMPIONI DI CARNI FRESCHE, CONGELATE O LARDO PER RICERCHE BATTEREOLOGICHE 1.2.2.",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AA","Campioni la ricerca di ocratossina A",True
+"SEZIONE B","B45","PIANO DI MONITORAGGIO EXPORT RUSSIA","B45_C","CAMPIONI DI PRODOTTI A BASE DI LATTE PER RICERCHE CHIMICO FISICHE 1.2.3.",False
+"SEZIONE B","B45","PIANO DI MONITORAGGIO EXPORT RUSSIA","B45_D","CAMPIONI DI PRODOTTI A BASE DI LATTE PER RICERCHE BATTEREOLOGICHE 1.2.4.",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_ag","Campioni alimenti vegetali (spezie, frutta secca a guscio e fichi secchi) per la ricerca di aflatossine",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AL","Campioni per la ricerca di zearalenone",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AN","Campioni di pasta secca ,cereali, pane e altri prodotti di pasticceria per la ricerca del deossinivalenolo (DON",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AQ","Campioni di latte bovino, bufalino e siero di latte per la ricerca di aflatossina",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AS","Campioni di formaggi per la ricerca di aflatossina",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AW","Campioni di cereali per la colazione e merende a base di granturco per la ricerca di fumonisine",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AX","Campioni di prodotti contenenti mele (ad esclusione dei prodotti per lattanti e prima infanzia)  per la ricerca di patulina",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_AY","Campioni si succhi e purea di mele  destinati ai lattanti e alla prima infanzia per la ricerca di patulina",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BA","Campioni di semi di canapa macinati e non macinati ed olio di semi di canapa per la ricerca di cannabinoidi",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BD","Campioni di semi di albicocca per la ricerca dell acido cianidrico",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BE","Campioni di integratori alimentari a base di riso fermentato con lievito rosso per la ricerca di citrinina",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BF","Campioni di orzo, frumento, spelta, avena e segale per la ricerca degli alcaloidi e sclerozi della claviceps spp",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BG","Campioni di pomodoro per la ricerca delle tossine dell Alternaria spp",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BH","Campioni di alimenti di origine NON animale per la ricerca delle tossine T2/H-T2",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BI","Campioni di alimenti di origine NON animale per la ricerca degli alcaloidi pirrolizidinici",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BJ","Campioni di alimenti NON di origine animale per la ricerca degli alcaloidi del tropano",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","a52_bk","Campioni di alimenti di origine NON animale per la ricerca degli alcaloidi dell oppio",False
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","a52_bl","Campioni di alimenti di origine NON animale  per la ricerca di nitrati",True
+"SEZIONE A","a52","Piano di monitoraggio dei contaminanti agricoli e tossine vegetali","A52_BM","Campioni di patate e prodotti derivati per la ricerca di alcaloidi glicosidici",True
+"SEZIONE A","a53","Piano di monitoraggio sulle acque potabili imbottigliate in fase di produzione","a53","n.campioni da effettuare nella fase di imbottigliamento",True
+"SEZIONE A","a54","Piano di monitoraggio sulle acque potabili imbottigliate in fase di commercializzazione all'ingrosso o al dettaglio","a54","n.campioni",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","a55_A","N.CAMPIONI batteriologici",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","A55_B","n. campioni per la ricerca di tossine algali",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","A55_C","n. campioni chimici",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","A55_d","FASE DI CLASSIFICAZIONE:Campioni battereologici",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","A55_e","FASE DI CLASSIFICAZIONE: Campioni per la ricerca di tossine algali",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","a55_F","FASE DI CLASSIFICAZIONE: Campioni chimici",True
+"SEZIONE A","a55","PIANO DI MONITORAGGIO DEI REQUISITI DEI MOLLUSCHI BIVALVI VIVI NELLE ZONE DI PRODUZIONE, STABULAZIONE E BANCHI NATURALI","A55_g","campioni acqua per la ricerca di fitoplacton ",True
+"SEZIONE A","A56","PIANO DI MONITORAGGIO SULLE MALATTIE DEI PESCI E DEI MOLLUSCHI","a56_b","rispetto della frequenza di controllo (articolo 8, comma 2 del d.lvo 4 agosto 2008  e punto 17 dell'allegato DM 8 luglio 2010) ",False
+"SEZIONE B","B47","PIANO DI MONITORAGGIO PER LA VERIFICA DEI REQUISITI DEGLI STABILIMENTI PRODUTTORI DI MSR","B47","ISPEZIONI",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_A","n. allevamenti da RIPRODUZIONE da controllare con due accertamenti a distanza non inferiore a 90 giorni e non superiore a 180 giorni (Controllo del 100% degli allevamenti)",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_B","n. allevamenti da INGRASSO da controllare con due accertamenti a distanza non inferiore a 90 giorni e non superiore a 180 giorni (Controllo del 100% degli allevamenti)",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_C","n. allevamenti da INGRASSO FINO A 30 capi che effettua il TUTTO PIENO/TUTTO VUOTO ATTRIBUZIONE QUALIFICA INDUTTIVA",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_D","N. allevamenti FAMILIARI ATTRIBUZIONE QUALIFICA INDUTTIVA",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_E","n. allevamenti SVEZZAMENTO da controllare con un accertamento sierologico con esito favorevole",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_F","n. allevamenti da RIPRODUZIONE da controllare CON CADENZA SEMESTRALE (Controllo del 100% degli allevamenti)",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_G","n. allevamenti INGRASSO CICLO CONTINUO da controllare CON CADENZA SEMESTRALE(Controllo del 100% degli allevamenti)",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_H","n. allevamenti da ingrasso TUTTO PIENO/TUTTO VUOTO da controllare ANNUALMENTE (Controllo del 100% degli allevamenti)",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_I","N. allevamenti FAMILIARI (fino a 4 capi) da controllare ANNUALMENTE RANDOM",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_J","n. allevamenti INGRASSO CON CONSISTENZA CAPI COMPRESA TRA 5 E 30 da controllare annualmente con metodo RANDOM",False
+"SEZIONE B","B48","Piano Regionale di controllo per l'eradicazione della malattia di Aujeszky","B48_K","n. allevamenti SVEZZAMENTO da controllare con un accertamento sierologico con esito favorevole ",False
+"SEZIONE A","A59","Piano di monitoraggio sulle acque minerali riconosciute in fase di produzione","A59","N.CAMPIONI",True
+"SEZIONE A","a60","Piano di monitoraggio sulle acque minerali riconosciute in fase di commercializzazione all'ingrosso o al dettaglio","A60","N.CAMPIONI",True
+"SEZIONE B","B49","LEISHMANIOSI","B49_C","PRELIEVI IN AMBULATORIO",False
+"SEZIONE B","B49","LEISHMANIOSI","b49_d","Ispezioni per verifica follow up dei soggetti positivi/sospetti",False
+"SEZIONE B","B49","LEISHMANIOSI","b49_e","Ispezioni nei canili (controllo del 100% dei canili)",False
+"SEZIONE B","b50","INCIDENZA DELLA IBR NEI BOVINI","b50_B","Ispezioni",True
+"SEZIONE B","b51","QUADRO INFETTIVO E PARASSITOLOGICO IN CANI OSPITATI NEI CANILI","B51","N.ISPEZIONI NEI CANILI",False
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_A","CAMPIONI AL MACELLO DI INTESTINO CIECO DI SUINI DA INGRASSO",False
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_B","CAMPIONI AL MACELLO DI INTESTINO CIECO DI BOVINI DI ETÀ INFERIORE AD UN ANNO",False
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_C","CAMPIONI DI CARNE REFRIGERATA DI BOVINO  NELLA FASE DI COMMERCIALIZZAZIONE AL DETTAGLIO",False
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_D","CAMPIONI DI CARNI REFRIGERATE DI SUINO NELLA FASE DI COMMERCIALIZZAZIONE AL DETTAGLIO",False
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_e","campioni al macello di intestino di polli da carne",True
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_f","campioni di carne refrigerata di pollo nella fase di commercializzazione al dettaglio",True
+"SEZIONE A","A61","Piano di monitoraggio AMR","A61_g","campioni di carni refrigerate di tacchino nella fase di commercializzazione al dettaglio",True
+"SEZIONE A","A62","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di produzione","A62_A","campioni di carne fresca compresi fegato o reni",True
+"SEZIONE A","A62","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di produzione","A62_B","Campioni di latte e derivati",True
+"SEZIONE A","A62","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di produzione","A62_C","campioni di uova fresche di gallina o altre specie",True
+"SEZIONE A","A62","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di produzione","A62_D","campioni di miele",True
+"SEZIONE A","A62","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di produzione","A62_E","campioni di grassi e olii animali e marini",True
+"SEZIONE A","A62","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di produzione","A62_F","campioni di molluschi,crostacei e prodotti della pesca",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_A","CAMPIONI DI CARNE FRESCA COMPRESI FEGATO O RENI",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_B","CAMPIONI DI LATTE E DERIVATI",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_C","CAMPIONI DI UOVA FRESCHE DI GALLINA O ALTRE SPECIE",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_D","CAMPIONI DI MIELE",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_E","CAMPIONI DI GRASSI E OLII ANIMALI E MARINI",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_F","CAMPIONI DI MOLLUSCHI,CROSTACEI E PRODOTTI DELLA PESCA",True
+"SEZIONE A","A63","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale ed industriale sugli alimenti di origine animale in fase di commercializzazione all'ingrosso e al dettaglio","A63_G","campioni di alimenti per neonati e per la prima infanzia",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_A","Campioni di alimenti di origine NON animale(prodotti finiti a base di cereali) per la ricerca della Citrinina",False
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_B","Campioni di alimenti di origine animale  per la ricerca della Ocratossina A",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_C","Campioni di alimenti di origine non animale  per la ricerca dei metaboliti DON",False
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_D","Campioni di ortaggi, polline e alimenti derivati per la ricerca degli alcaloidi del tropano",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_E","Campioni di alimenti di origine NON animale per la ricerca dei nitrati",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_F","Campioni di alimenti di origine non animale per la ricerca di acrilammide",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_G","Campioni di alghe marine per la ricerca di iodio",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","a64_h","Campioni di Lupini per la ricerca di alcaloidi chinolizidinici ",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","a64_i","Campioni di bevande vegetali per la ricerca di micotossine",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","a64_l","Campioni di matrici diverse per la ricerca di nichel",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","a64_m","Campioni di Alici e acciunghe per la ricerca di PBDE( ritardanti di fiamma)",True
+"SEZIONE A","A64","Piano di monitoraggio per la ricerca di contaminanti di origine ambientale,industriale, tossine vegetali e contaminanti agricoli NON REGOLAMENTATI","A64_n","Campioni di matrici diverse per la ricerca di PFAS (sostanze perfluoroalchiliche)",True
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_a","n. audit  negli stabilimenti riconosciuti ex sez. 0 Reg CE 853/04  (Attività generali)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_b","n. audit  negli stabilimenti riconosciuti ex sez. I Reg CE 853/04  (carni di ungulati domestici)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_c","n. audit  negli stabilimenti riconosciuti ex sez. II Reg CE 853/04  (Carni di pollame e lagomorfi)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_d","n. audit  negli stabilimenti riconosciuti ex sez. III Reg CE 853/04  (Carni di selvaggina allevata)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_e","n. audit  negli stabilimenti riconosciuti ex sez. IV Reg CE 853/04  (carni di selvaggina cacciata)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_f","n. audit  negli stabilimenti riconosciuti ex sez. V Reg CE 853/04  (Carni macinate, preparazioni di carne, carni separate meccanicamente)",False
+"SEZIONE B","B52","Esercizi di vendita, preparazione e somministrazione di cibi e prodotti tipici della cultura extra europea","B52_a","ISPEZIONI DA INTENDERE ESERCIZI DI VENDITA E PREPARAZIONE/SOMMINISTRAZIONE DI PRODOTTI TIPICI DELLA CULTURA EXTRA EUROPEA COME RISTORANTE/SUPERMERCATO PAKISTANO, CINESE, VIETNAMITA, GIAPPONESE ETC",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_g","n. audit  negli stabilimenti riconosciuti ex sez. VI Reg CE 853/04  (Prodotti a base di carne)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_h","n. audit  negli stabilimenti riconosciuti ex sez. VII Reg CE 853/04  (Molluschi bivalvi vivi)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_i","n. audit  negli stabilimenti riconosciuti ex sez. VIII Reg CE 853/04  (Prodotti della pesca)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_j","n. audit  negli stabilimenti riconosciuti ex sez. IX Reg CE 853/04  (Latte e prodotti a base di latte)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_k","n. audit  negli stabilimenti riconosciuti ex sez. X Reg CE 853/04  (Uova e ovoprodotti)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_l","n. audit  negli stabilimenti riconosciuti ex sez. XI Reg CE 853/04  (Cosce di rana e lumache)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_m","n. audit  negli stabilimenti riconosciuti ex sez. XII Reg CE 853/04  (Grassi animali fusi)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_n","n. audit  negli stabilimenti riconosciuti ex sez. XIII Reg CE 853/04  (Stomaci, vesciche, intestini trattati)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_o","n.audit  negli stabilimenti riconosciuti ex sez. XIV Reg CE 853/04  (Gelatine)",False
+"SEZIONE A","A1","AUDIT NEGLI STABILIMENTI RICONOSCIUTI  REG CE 853/04","ATT A1_p","n. audit  negli stabilimenti riconosciuti ex sez. XV Reg CE 853/04  (Collagene)",False
+"SEZIONE A","A3","SUPERVISIONI","ATT A3_A","SUPERVISIONE SU CONTROLLI UFFICIALI SVOLTI NEI 7 GIORNI PRECEDENTI DAL PERSONALE INCARICATO CON ESITO FAVOREVOLE O CON IL RILIEVO DI NON CONFORMITA' MINORI (N.2 PER OGNI STRUTTURA SEMPLICE, COMPLESSA O SEMPLICE DIPARTIMENTALE)",False
+"SEZIONE A","A3","SUPERVISIONI","ATT A3_B","SUPERVISIONE PER LA VERIFICA DEL LIVELLO DI KNOW HOW DEL PERSONALE",False
+"SEZIONE A","A3","SUPERVISIONI","ATT A3_C","SUPERVISIONE DOCUMENTALE",False
+"SEZIONE A","A3","SUPERVISIONI","ATT A3_D","SUPERVISIONE MEDIANTE SIMULAZIONE",False
+"SEZIONE A","A4","AUDIT INTERNI EFFETTUATI SULLE PROPRIE STRUTTURE","ATT A4_A","EFFETTUAZIONE DI N. AUDIT DA PARTE DEL NURECU SULLE STRUTTURE REGIONALI",False
+"SEZIONE A","A4","AUDIT INTERNI EFFETTUATI SULLE PROPRIE STRUTTURE","ATT A4_B","EFFETTUAZIONE DI N. AUDIT DA PARTE DELLE ASL SULLE PROPRIE STRUTTURE",False
+"SEZIONE B","B53","ILLECITA PRODUZIONE E PESCA DI MOLLUSCHI BIVALVI","B53","ISPEZIONI",False
+"SEZIONE A","A5","AUDIT INTERNI DI SISTEMA EFFETTUATI DALLA REGIONE","ATT A5","N. AUDIT",False
+"SEZIONE A","A6","AUDIT INTERNI DI SETTORE EFFETTUATI DALLA REGIONE","ATT A6","N. AUDIT",False
+"SEZIONE B","B55","RICERCA DEGLI ALLERGENI NEGLI ALIMENTI DI ORIGINE ANIMALE E NON ANIMALE","B55_A","CAMPIONI DI CARNI MACINATE O PREPARAZIONI DI CARNI (ricerca Ovoalbumine + lattoglobuline)",True
+"SEZIONE B","B55","RICERCA DEGLI ALLERGENI NEGLI ALIMENTI DI ORIGINE ANIMALE E NON ANIMALE","B55_D","CAMPIONI DI PRODOTTI A BASE DI PESCE CHE NON RIPORTANO IN ETICHETTA LA PRESENZA DI CROSTACEI",True
+"SEZIONE B","B55","RICERCA DEGLI ALLERGENI NEGLI ALIMENTI DI ORIGINE ANIMALE E NON ANIMALE","B55_e","campioni di cereali da colazione, biscotti, gelati, cioccolato al latte   (ricerca proteine delle arachidi)",True
+"SEZIONE B","B56","CONTROLLO PUNTI DI SBARCO","B56_a","ISPEZIONI per la verifica requisiti strutturali di igiene punti di sbarco (10% del totale)",False
+"SEZIONE B","B56","CONTROLLO PUNTI DI SBARCO","B56_B","Ispezioni per il controllo dei requisiti di igiene delle navi da pesca e del pescato allo sbarco",False
+"SEZIONE B","B57","TRACCIABILITA  SELVAGGINA CACCIATA","B57","ISPEZIONI",False
+"SEZIONE B","B58","ACQUE POTABILI SIA DA APPROVVIGIONAMENTO AUTONOMO SIA DI RETE UTILIZZATE NEGLI STABILIMENTI","B58_a","campioni negli stabilimenti di trasformazione alimenti",True
+"SEZIONE B","B58","ACQUE POTABILI SIA DA APPROVVIGIONAMENTO AUTONOMO SIA DI RETE UTILIZZATE NEGLI STABILIMENTI","B58_b","campioni di acqua trattata e somministrata negli esercizi di somministrazione di tipo a",True
+"SEZIONE B","B58","ACQUE POTABILI SIA DA APPROVVIGIONAMENTO AUTONOMO SIA DI RETE UTILIZZATE NEGLI STABILIMENTI","B58_c","n. campioni di acqua trattata erogata dai distributori da banco negli esercizi di somministrazione tipo B",True
+"SEZIONE B","B58","ACQUE POTABILI SIA DA APPROVVIGIONAMENTO AUTONOMO SIA DI RETE UTILIZZATE NEGLI STABILIMENTI","B58_d","campioni di acqua trattata erogata dalle casette d acqua",True
+"SEZIONE B","B59","REQUISITI MICROBIOLOGICI E CHIMICI DEL GHIACCIO AD USO ALIMENTARE","B59","CAMPIONI (effettuarsi anche negli esercizi con somministrazione quali bar e ristoranti etc etc)",True
+"SEZIONE B","B60","STATO SANITARIO DELLE COLONIE FELINE","B60","ISPEZIONI",False
+"SEZIONE B","B61","VERIFICA DELLA CONTAMINAZIONE SUPERFICIALE DELLE CARCASSE ANIMALI","B61_A","CAMPIONI RICERCA SALMONELLA",True
+"SEZIONE B","B61","VERIFICA DELLA CONTAMINAZIONE SUPERFICIALE DELLE CARCASSE ANIMALI","b61_B","CAMPIONI CONTEGGIO DELLE COLONIE AEROBICHE E ENTEROBATTERIACEE",True
+"SEZIONE B","B63","VENDITA AMBULANTE DI PRODOTTI ALIMENTARI","B63_A","ispezioni su ambulanti",False
+"SEZIONE B","B63","VENDITA AMBULANTE DI PRODOTTI ALIMENTARI","B63_B","Contrasto all'abusivismo nel commercio ambulante",False
+"SEZIONE B","B64","FUNGHI","B64_B","Ispezioni dei funghi d'importazione da Paesi Terzi",False
+"SEZIONE B","B64","FUNGHI","B64_E ","ISPEZIONI NEGLI STABILIMENTI",False
+"SEZIONE B","B64","FUNGHI","B64_F","CAMPIONI DI FUNGHI",True
+"SEZIONE C","c56","Piano di monitoraggio sui requisiti delle acque captate da pozzi per uso irriguo e zootecnico","c56","CAMPIONI",True
+"SEZIONE C","CEPP10","ASL CASERTA PP10 MISURE PER IL CONTRASTO DELL' ANTIMICROBICO RESISTENZA","CEPP10_A","Incontri formativi",False
+"SEZIONE C","CEPP10","ASL CASERTA PP10 MISURE PER IL CONTRASTO DELL' ANTIMICROBICO RESISTENZA","CEPP10_B","Campioni di carne di bufala al macello (E.Coli)",True
+"SEZIONE C","CEPP10","ASL CASERTA PP10 MISURE PER IL CONTRASTO DELL' ANTIMICROBICO RESISTENZA","CEPP10_C","Campioni di altri alimenti di O. A.",True
+"SEZIONE C","CEPL12","ASL CASERTA PL 12 NUTRIZIONE, SICUREZZA ALIMENTARE E PREVENZIONE DELLE MALATTIE VETTORIALI","CEPL12_A","incontri formativi implementazione autovalutazione",False
+"SEZIONE B","B65","stato sanitario degli apiari","B65_A","N. ISPEZIONI negli apiari stanziali e nomadi per la verifica della presenza dell  Aethina t.",False
+"SEZIONE B","B66","BENESSERE DEGLI  ANIMALI DURANTE LE MANIFESTAZIONI","B66","N. ISPEZIONI",False
+"SEZIONE B","B67","TRASPORTO DI ALIMENTI, SOA E MANGIMI","B67","ISPEZIONI",False
+"SEZIONE B","B68","PARATUBERCOLOSI","B68_A","Ispezioni in stabilimenti bovini da riproduzione in applicazione alle linee guida per l assegnazione della qualifica sanitaria PTO-PTC  (Accordo 30/11/2022)",False
+"SEZIONE B","B68","PARATUBERCOLOSI","B68_B","Ispezioni in stabilimenti bufalini da riproduzione in applicazione alle linee guida per l assegnazione della qualifica sanitaria PTO-PTC   (Accordo 30/11/2022)",False
+"SEZIONE B","B68","PARATUBERCOLOSI","b68_D","Ispezioni in stabilimenti ovi- caprini da riproduzione in applicazione alle linee guida per l assegnazione della qualifica sanitaria  PTO-PTC  (Accordo 30/11/2022)",False
+"SEZIONE B","B68","PARATUBERCOLOSI","B68_e","Ispezioni in stabilimenti bovini da riproduzione in applicazione alle linee guida per l'assegnazione della qualifica sanitaria successiva alla qualifica base PTO-PTC (Accordo 30/11/2022)",False
+"SEZIONE B","B68","PARATUBERCOLOSI","B68_F","Ispezioni in stabilimenti bufalini da riproduzione in applicazione alle linee guida per l'assegnazione della qualifica sanitaria successiva alla qualifica base PTO-PTC (Accordo 30/11/2022)",False
+"SEZIONE B","B68","PARATUBERCOLOSI","B68_g","Ispezioni in stabilimenti ovi-caprini da riproduzione in applicazione alle linee guida per l'assegnazione della qualifica sanitaria successiva alla qualifica base PTO-PTC (Accordo 30/11/2022)",False
+"SEZIONE B","B69","PIANO DI MONITORAGGIO DEL MANTENIMENTO DEI REQUISITI DEI LABORATORI CHE EFFETTUANO ANALISI NELLA AMBITO DELL AUTOCONTROLLO DELLE IMPRESE ALIMENTARI","B69","ISPEZIONI",False
+"SEZIONE B","B70","COMMERCIO SU WEB DI ALIMENTI, ANIMALI VIVI E MANGIMI","B70","ISPEZIONI",False
+"SEZIONE B","B71","PRESENZA DI LARVE DI ANISAKIDI IN PREPARAZIONI GASTRONOMICHE CONTENENTI PRODOTTI ITTICI CRUDI O PRATICAMENTE CRUDI","B71","CAMPIONI",True
+"SEZIONE B","B71","PRESENZA DI LARVE DI ANISAKIDI IN PREPARAZIONI GASTRONOMICHE CONTENENTI PRODOTTI ITTICI CRUDI O PRATICAMENTE CRUDI","B71_B","Ispezioni senza campionamento",False
+"SEZIONE B","B73","recupero pelli da animali morti","B73","ispezioni",False
+"SEZIONE B","B75","prodotti tipici e tradizionali (vino, formaggi, olio, salumi, ecc.)","B75_A","ispezioni in stabilimenti che producono alimenti di O.A.",False
+"SEZIONE B","B75","prodotti tipici e tradizionali (vino, formaggi, olio, salumi, ecc.)","B75_B","ispezioni in stabilimenti che producono alimenti non di O.A.",False
+"SEZIONE B","B76","Prodotti IGP, DOP, DOC (vino, formaggi, olio, salumi, ecc.)","B76_A","ispezioni in stabilimenti che producono alimenti di O.A.",False
+"SEZIONE B","B76","Prodotti IGP, DOP, DOC (vino, formaggi, olio, salumi, ecc.)","B76_B","ispezioni in stabilimenti che producono alimenti NON  di O.A.",False
+"SEZIONE B","B77","Ristorazione pubblica","B77","ispezioni in stabilimenti per la ristorazione pubblica",False
+"SEZIONE B","B80","Piano di monitoraggio sulla protezione degli animali utilizzati ai fini scientifici","B80","ISPEZIONI",False
+"SEZIONE B","B81","Piano nazionale  residui extrapiano/ sospetto","B81_a","PNR extrapiano",True
+"SEZIONE B","B81","Piano nazionale  residui extrapiano/ sospetto","B81_b","PNR sospetto ( a seguito di positività, clinico anamnestico, isto-anatomopatologico, macellazione speciale d'urgenza)",True
+"SEZIONE B","B2","ISPEZIONI EFFETTUATE PER LA VERIFICA DELLA RISOLUZIONE DI NON CONFORMITA","ATT B2","N.ISPEZIONI",False
+"SEZIONE B","B4","STERILIZZAZIONE ANIMALI SENZA PADRONE","ATT B4_A","STERILIZZAZIONI DI GATTI LIBERI",False
+"SEZIONE B","B4","STERILIZZAZIONE ANIMALI SENZA PADRONE","ATT B4_B","STERILIZZAZIONI DI CANI RANDAGI",False
+"SEZIONE B","B4","STERILIZZAZIONE ANIMALI SENZA PADRONE","ATT B4_C","Sterilizzazione dei cani ricoverati nei canili",False
+"SEZIONE B","B5","Controlli ufficiali per l'attribuzione della categoria di rischio","ATT B5_a","controlli ufficiali per l attribuzione della categoria di rischio negli stabilimenti riconosciuti",False
+"SEZIONE B","B5","Controlli ufficiali per l'attribuzione della categoria di rischio","ATT B5_B","controlli ufficiali per l attribuzione della categoria di rischio in altri stabilimenti",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO1","ISPEZIONI EFFETTUATE PER SISTEMI D ALLARME RAPIDO","ATT AO1_A","EFFETTUAZIONI DI N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO2","IDENTIFICAZIONE, REGISTRAZIONE E DESTINO DELLE SPOGLIE DI CANI,GATTI E SINANTROPI","ATT AO2","N. IDENTIFICAZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO3","ANAGRAFE CANINA","ATT AO3_A","ISCRIZIONE DI N. CANI PRESSO TUTTE LE STRUTTURE PUBBLICHE ASL",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO4","ADEMPIMENTI INERENTI I SOSPETTI AVVELENAMENTI DI ANIMALI","Att AO4","N. ispezioni",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO5","Controlli per zoonosi, malattie alimentari, malattie infettive degli animali","att AO5_a","N. ISPEZIONI PER MALATTIE INFETTIVE DEGLI ANIMALI, ZOONOSI E CONTROLLO FOCOLAI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO5","Controlli per zoonosi, malattie alimentari, malattie infettive degli animali","att AO5_b","N. Ispezioni per tossinfezioni o avvelenamenti alimentari",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO5","Controlli per zoonosi, malattie alimentari, malattie infettive degli animali","ATT AO5_C","Campioni da effettuare su animali macellati  ad esclusione del PNR",True
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO6","ATTIVITA  DI SOCCORSO AGLI ANIMALI SENZA PADRONE","ATT AO6_a","N.INTERVENTI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO6","ATTIVITA  DI SOCCORSO AGLI ANIMALI SENZA PADRONE","att AO6_b","Management di cani ricoverati",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO6","ATTIVITA  DI SOCCORSO AGLI ANIMALI SENZA PADRONE","att AO6_c","N. di attività di diagnostica di II livello assistenziale svolte",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO6","ATTIVITA  DI SOCCORSO AGLI ANIMALI SENZA PADRONE","att AO6_d","N. di attività cliniche di II livello assistenziale svolte",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO6","ATTIVITA  DI SOCCORSO AGLI ANIMALI SENZA PADRONE","att AO6_e","N. di attività chirurgiche di II livello assistenziale svolte",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO7","Ispezioni per l effettuazione di collaudi degli stabilimenti da riconoscere/registrare ex  Reg. CE 852/04, 853/04, 1069/09, 183/06, 1255/97, D.L.vo 52/2018, DPR 290/01","ATT_AO7","N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO8","IDENTIFICAZIONE ELETTRONICA DEI BUFALINI, BOVINI NON EFFETTUATA IN CONCOMITANZA ALLE PROFILASSI","ATT AO8_ a","Ispezioni negli allevamenti tutte le specie",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO8","IDENTIFICAZIONE ELETTRONICA DEI BUFALINI, BOVINI NON EFFETTUATA IN CONCOMITANZA ALLE PROFILASSI","ATT AO8_ b","Ispezioni negli allevamenti bovini/bufalini",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO9","CONTROLLO RABBIA","att AO9_a","Effettuazione di N ispezioni per indagini epidemiologiche sulle persone/animali addentate",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO9","CONTROLLO RABBIA","aTT AO9_b","Effettuazione di N ispezioni per osservazioni sanitarie su animali di proprieta  presso il domicilio",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO9","CONTROLLO RABBIA","att AO9_c","Effettuazione di N ispezioni per osservazioni sanitarie su animali di proprieta  o randagi identificati ricoverati presso canili/strutture sanitari",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO10","ISPEZIONI EFFETTUATE PER RILASCIO CERTIFICATI PER ESPORTAZIONE O SCAMBI INTRACOMUNITARI DI MERCE","ATT AO10","N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO10","ISPEZIONI EFFETTUATE PER RILASCIO CERTIFICATI PER ESPORTAZIONE O SCAMBI INTRACOMUNITARI DI MERCE","ATT AO10_B","N. ispezioni effettuare sul 100% delle richieste per operatori SOA riconosciuti",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","Ao11","Attivita  di macellazione di animali a domicilio","ATT AO11","N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO12","ATTIVITA  DI MACELLAZIONE DURGENZA","ATT aO12","ATTIVITA  DI MACELLAZIONE DURGENZA",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO13","Ispezioni effettuate per spostamento e/o compravendite animali","ATT AO13_B","Attivita  in azienda con prelievo di sangue",True
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO13","Ispezioni effettuate per spostamento e/o compravendite animali","ATT_Ao13_A","Ispezioni in azienda ai fini dell’attestazione sanitaria su Modello IV (presenza al carico, piombatura camion, visita sanitaria)",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO14","ISPEZIONI EFFETTUATE PER DISSEQUESTRI/DISTRUZIONI","ATT AO14","N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","Ao15","ISPEZIONI EFFETTUATE PER SVINCOLI SANITARI","ATT ao15","N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO16","ISPEZIONI EFFETTUATE PER PRECEDENTI DIFFIDE","ATT AO16","N. ISPEZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","ATT AO17_A","N. cani vaganti catturati",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","ATT AO17_B","N. cani catturati reimmessi",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","ATT AO17_C","N. cani  catturati trasferiti ai canili",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","ATT AO17_D","N. cani catturati e adottati",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","ATT AO17_E","N. registrazioni in BDU (escluso prima iscrizione)",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","att AO17_f","n. restituzioni di animali catturati ai proprietari",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO17","Gestione randagismo","ATT AO17_G","Cani vaganti ricatturati",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO19","Attività di macellazione di ungulati domestici","att AO19_G","n.giornate macellazione",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO20","Attività di macellazione di avicoli e cunicoli","ATT AO20_G","N.GIORNATE MACELLAZIONE",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO22","ANAGRAFE FELINA","ATT AO22","N. ISCRIZIONI",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO23","Attività di contrasto agli avvelenamenti da funghi","att ao23_b","Ispezioni richieste da altre Autorità sull’edibilità dei funghi",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO23","Attività di contrasto agli avvelenamenti da funghi","att ao23_c","Consulenze in presunti casi di intossicazione",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","ao24","Ispezioni per attività a favore di imprese o privati (ad escusione dei certificati di esportazione di ATT AO10)","ATT_AO24_A","N.ispezioni",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","ao24","Ispezioni per attività a favore di imprese o privati (ad escusione dei certificati di esportazione di ATT AO10)","ATT AO24_B","N. ISPEZIONI PER CERTIFICAZIONE ATTIVITA' SOA",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO26","DIAGNOSTICA CADAVERICA DEI SINANTROPI, DEI CANI E DEI GATTI","ATT Ao26","N.NECROSCOPIE",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","aO27","Attività degli ispettorati micologici","ATT_AO27","Verifiche dell’edibilità di funghi freschi spontanei",False
+"SEZIONE AO (ATTIVITA' OBBLIGATORIE)","AO28","Valutazione dei requisiti igienico sanitari di alimenti oggetto di confisca","ATT AO28","N. ISPEZIONI",False
+"SEZIONE B","b19","Ispezioni effettuate su richiesta delle forze dell’ordine, di altre autorità e dei Centri di Referenza Regionali","ATT b19","N. ISPEZIONI",False
+"SEZIONE B","b20","ISPEZIONI EFFETTUATE A SEGUITO DI CAMPIONI/TAMPONI NON CONFORMI  ","ATT b20","N. ISPEZIONI ",False
+"SEZIONE B","b23","CONTROLLO SCIA                                                  ","ATT b23","N. ISPEZIONI ",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_A","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA SANITA' ANIMALE",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_B","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA IGIENE DEGLI ALIMENTI DI O.A. ",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_C","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA IGIENE DEGLI ALIMENTI NON DI O.A",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_D","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA MANGIMI",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_E","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA BENESSERE ANIMALE",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_F","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA FARMACI VETERINARI",False
+"SEZIONE B","b24","ISPEZIONI PER RECLAMI/SEGNALAZIONI","ATT b24_G","N. ISPEZIONI PER RECLAMI INERENTI LA MACROAREA ALTRO",False
+"SEZIONE B","b28","Attività di vaccinazioni per carbonchio ematico","att b28_a","N. equini da vaccinare",True
+"SEZIONE B","b28","Attività di vaccinazioni per carbonchio ematico","att b28_b","N. bovini-bufalini  da vaccinare",True
+"SEZIONE B","b28","Attività di vaccinazioni per carbonchio ematico","att b28_c","N. ovicaprini da vaccinare",True
+"SEZIONE B","b30","Audit negli stabilimenti riconosciuti ex  Reg. CE 183/04","att b30_b","Effettuazione di n. audit  negli Operatori del settore mangimi medicati",False
+"SEZIONE B","b30","Audit negli stabilimenti riconosciuti ex  Reg. CE 183/04","att b30_d","Effettuazione di n. audit  negli stabilimenti riconosciuti ai sensi dell ART. 10 COMMA 1 lettere A e B e Intermediari",False
+"SEZIONE B","b30","Audit negli stabilimenti riconosciuti ex  Reg. CE 183/04","att b30_e","Effettuazione di n. audit  negli stabilimenti riconosciuti ai sensi dell ART. 10 COMMA 1 lettera C",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_a","audit negli stabilimenti  di produzione di integratori (CATEGORIA I)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_b","Effettuazione di n. audit  negli stabilimenti di produzione di alimenti destinati alla prima infanzia  (CATEGORIA II)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_c","Effettuazione di n. audit  negli stabilimenti di produzione di alimenti destinati a fini medici speciali compresi quelli per la prima infanzia  (CATEGORIA III)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_d","Effettuazione di n. audit  negli stabilimenti di produzione di alimenti destinati ad una alimentazione particolare ad esclusione delle categorie II e III  (CATEGORIA IV - FSG)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_e","Effettuazione di n. audit  negli stabilimenti di produzione di alimenti addizionati di vitamine e minerali  (CATEGORIA V)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_f","Effettuazione di n. audit  negli stabilimenti di trattamento o trasformazione di semi e germogli",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_g","Effettuazione di n.audit  negli stabilimenti di trattamento o trasformazione di germogli",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_h","Effettuazione di n. audit  negli stabilimentidi trattamento o trasformazione di semi",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_i","Effettuazione di n.audit  negli stabilimenti di produzione di additivi alimentari (CATEGORIA I)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att B31_j","Effettuazione di n audit  negli stabilimenti di produzione di aromi alimentari (CATEGORIA II)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_k","Effettuazione di n. audit  negli stabilimenti di produzione di enzimi alimentari (CATEGORIA III)",False
+"SEZIONE B","b31","Audit negli stabilimenti riconosciuti ex  Reg. CE 852/04","att b31_l","n. audit  negli stabilimenti  di produzione di bibite analcoliche, delle acque minerali e di altre acque in bottiglia",False
+"SEZIONE B","b32","Audit negli stabilimenti riconosciuti EX D.L.VO 52/2018","att b32","n. audit  negli stabilimenti adibiti a scambi intracomunitari e Paesi Terzi di materiale riproduttivo",False
+"SEZIONE B","b33","Audit negli stabilimenti riconosciuti ex  Reg. CE 1255/97 ","att b33_a","Audit nei posti di controllo per animali (bovini-bufalini-ovini-caprini-equidi-suini)",False
+"SEZIONE B","b33","Audit negli stabilimenti riconosciuti ex  Reg. CE 1255/97 ","att b33_l","n. audit  negli allevamenti che scambiano pollame vivo o uova da cova",False
+"SEZIONE B","b33","Audit negli stabilimenti riconosciuti ex  Reg. CE 1255/97 ","att b33_m","n. audit  presso i commercianti di bestiame",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_a","n.audit  negli stabilimenti Sezione I",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_b","n. audit  negli stabilimenti Sezione II",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_c","n. audit  negli stabilimenti Sezione III",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_d","n. audit  negli stabilimenti Sezione IV",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_e","n. audit  negli stabilimenti Sezione VI",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_f","n. audit  negli stabilimenti Sezione VII",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_g","n. audit  negli stabilimenti Sezione VIII",False
+"SEZIONE B","b34","Audit negli stabilimenti riconosciuti ex  Reg. CE 1069/09","att b34_h","n. audit  negli stabilimenti Sezione XII",False
+"SEZIONE B","b39","Eventi esercitativi previsti dai piani di emergenza","att b39_a","n.  esercitazioni inerenti emergenze epidemiche",False
+"SEZIONE B","b39","Eventi esercitativi previsti dai piani di emergenza","att b39_b","Esercitazioni inerenti emergenze NON epidemiche",False
+"SEZIONE B","B40","Sorveglianze nutrizionali sui fruitori dei servizi di ristorazione collettiva","ATT_B40","Interventi di sorveglianza nutrizionale su OSA erogatori del servizio (5% degli OSA presenti per AASSLL)",False
+"SEZIONE B","B41","Tabelle dietetiche redatte e/o valutate","ATT_B41","CONTROLLI",False
+"SEZIONE B","b42","Ispezioni effettuate in base alla categoria di rischio","Att B42_a","N.ISPEZIONI in stabilimenti riconosciuti",False
+"SEZIONE B","b42","Ispezioni effettuate in base alla categoria di rischio","Att B42_B","Ispezioni negli stabilimenti/operatori registratii (esclusi 1069)",False
+"SEZIONE B","b42","Ispezioni effettuate in base alla categoria di rischio","Att B42_C","Ispezioni negli stabilimenti riconosciuti ex art. 24 reg 1069/2009",False
+"SEZIONE B","b42","Ispezioni effettuate in base alla categoria di rischio","ATT b42_D","Ispezioni negli stabilimenti/operatori registratii ex art. 23 reg 1069/2009",False
+"SEZIONE B","B44","AUDIT SU TUTTI I TIPI DI STABILIMENTI/AZIENDE","ATT_B44","AUDIT",False
+"SEZIONE B","B45","Controllo dei programmi di Interventi Assistiti dagli animali (I.A.A.)","ATT B45_a","ISPEZIONI",False
+"SEZIONE B","B45","Controllo dei programmi di Interventi Assistiti dagli animali (I.A.A.)","ATT B45_B","Erogazione Interventi Assistiti dagli animali ( I.A.A.)",False
+"SEZIONE B","B46","SOSPETTO DI PRESENZA N.C.","ATT B46_A","Ispezioni (per emergenze ambientali - numero presunto stabilito in base ai dati storici)",False
+"SEZIONE B","B46","SOSPETTO DI PRESENZA N.C.","ATT B46_B","Ispezioni (per altri motivi - numero presunto stabilito in base ai dati storici)",False
+"SEZIONE B","B47","allineamento anagrafiche","ATT_B47","ISPEZIONI",False
+"SEZIONE B","B48","Attività di valutazione dell impatto dei rischi idrogeologici sulle aziende zootecniche e sugli stabilimenti","ATT b48","ISPEZIONI",False
+"SEZIONE B","b49","Attività di valutazione dell impatto degli incendi sugli animali domestici e sulla fauna selvatica","ATT_b49","ISPEZIONI",False
+"SEZIONE B","b50","Attività inerenti gli aspetti sanitari degli spiaggiamenti di animali marini morti o in difficoltà","Att_b50","Ispezioni",False
+"SEZIONE B","b51","Attività di valutazione dell impatto dei rischi vulcanici sulle aziende zootecniche e sugli stabilimenti","ATT_b51","ISPEZIONI",False
+"SEZIONE B","B52","Valutazione comportamentale dei cani potenzialmente aggressivi","ATT_b52","ISPEZIONI",False
+"SEZIONE B","b53","Interventi per emergenze provocate da animali vaganti e/o invasivi","Att_b53","Ispezioni",False
+"SEZIONE B","B54","Eventi tesi alla sensibilizzazione della popolazione in materia di sicurezza alimentare e sanità pubblica veterinaria","ATT_b54","ISPEZIONI",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT_B55_A","Controlli da remoto per farmacosorveglianza",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT_B55_B","Controlli da remoto sulla autovalutazione rischio taglio coda suini",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT_B55_C","Rilascio certificati per esportazione o scambi intracomunitari di merce - 25% delle richieste evase da remoto",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT_B55_D","Verifica risoluzione non conformità significative - 50% delle non conformità significative",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT B55_E","Controlli da remoto documentale per la macellazione domiciliare",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT B55_F","Controlli da remoto documentale per allerte sanitarie",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT B55_G","Controlli da remoto per le SCIA - fra il 5% ed il 20%",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT B55_H","Controlli da remoto sulla piattaforma TRACES",False
+"SEZIONE B","b55","CONTROLLI DA REMOTO","ATT B55_I","ispezioni per la verifica della tracciabilità latte di bufala e prodotti a base di latte di bufala (ex L.R.3/05, ex D.M. 9/9/14)",False
+"SEZIONE B","B56","Docenze e attività formative","ATT_B56_A","In materia di sicurezza alimentare",False
+"SEZIONE B","B56","Docenze e attività formative","ATT_B56_B","In materia di nutrizione",False
+"SEZIONE B","B56","Docenze e attività formative","ATT_B56_C","In materia di sanità animale",False
+"SEZIONE B","B56","Docenze e attività formative","ATT_B56_D","In materia di benessere animale, alimentazione animale, farmaci per animali etc",False
+"SEZIONE B","B56","Docenze e attività formative","ATT_B56_E","In materia di Igiene urbana veterinaria e lotta al randagismo",False
+"SEZIONE B","B56","Docenze e attività formative","ATT_B56_F","In altre materie trasversali della sanità pubblica veterinaria e sicurezza alimentare",False
+"SEZIONE B","b57","Controllo sui requisiti igienici degli alimenti e delle attrezzature in corso di sagre,fiere e manifestazioni","att b57_a","ispezioni",False
+"SEZIONE B","B58","Controlli e verifiche in mare (requisiti zone di produzione, raccolta illecita molluschi, ricerca contaminazioni illecite, ecc.)","ATT_B48","ispezioni",True
+"SEZIONE B","B59","Controlli in stabilimenti in cui si allevano e si detengono animali NON DPA e NON autorizzati alla tenuta di scorte","Att_B59_a","Controlli in stabilimenti diversi da quelli previsti dal Piano A14 ad esempio: zoo,canili,rivendite, circhi,esposizioni etc etc)",False

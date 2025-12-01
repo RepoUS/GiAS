@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pytest test_actions.py -v)",
+      "Bash(source:*)",
+      "Bash(rasa data validate:*)",
+      "Bash(chmod:*)",
+      "Bash(yes)",
+      "Bash(rasa train:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(rasa run:*)",
+      "Bash(python:*)",
+      "Read(//opt/**)",
+      "Bash(rasa test nlu:*)",
+      "Bash(rasa shell:*)",
+      "Bash(kill:*)",
+      "Bash(netstat:*)",
+      "Bash(awk:*)",
+      "Bash(xargs kill:*)",
+      "Bash(./stop_rasa.sh:*)",
+      "Bash(./start_rasa.sh:*)",
+      "Bash(find:*)",
+      "Bash(rasa restart:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

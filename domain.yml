@@ -1,0 +1,202 @@
+version: "3.1"
+
+forms:
+  piano_analysis_form:
+    required_slots:
+      - piano_id
+      - tipo_analisi
+      - periodo_temporale
+      - filtro_categoria
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - ask_piano_attivita
+  - ask_piano_stabilimenti
+  - ask_piano_generic
+  - choose_semantica
+  - choose_statistica
+  - ask_help
+  - ask_more_details
+  - ask_comparison
+  - ask_trend
+  - ask_related
+  - refine_query
+  - export_data
+  - ask_specific_activity
+  - ask_related_regulations
+  - unclear_response
+  - correct_bot
+  - ask_piano_details
+  - ask_projections
+  - ask_regulatory_details
+
+entities:
+  - piano_id
+  - tipo_analisi
+  - periodo
+  - categoria_filtro
+  - malattie_patologie
+  - anno
+  - prodotti_alimentari
+  - animali_target
+  - tipo_attivita
+
+slots:
+  tipo_analisi:
+    type: categorical
+    values: [semantica, statistica, completa]
+    mappings:
+    - type: from_entity
+      entity: tipo_analisi
+
+  periodo_temporale:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: periodo
+
+  filtro_categoria:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: categoria_filtro
+
+  piano_id:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: piano_id
+
+  pending_disambiguation:
+    type: bool
+    initial_value: false
+    influence_conversation: true
+    mappings:
+    - type: custom
+
+  disambiguation_piano_id:
+    type: text
+    initial_value: null
+    influence_conversation: true
+    mappings:
+    - type: custom
+
+  ultimo_piano_analizzato:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: custom
+
+  ultimo_tipo_analisi:
+    type: categorical
+    values: [semantica, statistica]
+    influence_conversation: true
+    mappings:
+    - type: custom
+
+  risultati_precedenti:
+    type: any
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+  contesto_conversazione:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: custom
+actions:
+  - action_piano_attivita
+  - action_piano_generic
+  - action_choose_semantica
+  - action_choose_statistica
+  - action_help
+  - action_provide_details
+  - action_activity_details
+  - action_show_regulations
+  - action_specific_activity
+  - action_resolve_context
+  - action_compare_plans
+  - action_ask_clarification
+  - action_temporal_comparison
+  - action_piano_details
+  - action_projections
+  - action_export_data
+
+responses:
+  utter_ask_piano_id:
+  - text: "Quale piano vuoi analizzare? (es. A1, A32, B15)"
+
+  utter_ask_tipo_analisi:
+  - text: "Preferisci analisi semantica, statistica o completa?"
+
+  utter_ask_periodo_temporale:
+  - text: "Per quale periodo? (es. 2024, ultimo trimestre, anno corrente)"
+
+  utter_ask_filtro_categoria:
+  - text: "Vuoi filtrare per una categoria specifica? (es. bovini, macelli, tubercolosi)"
+
+  utter_greet:
+  - text: "Ciao! Come va?"
+  - text: "Salve! Come posso aiutarti?"
+  - text: "Buongiorno! Come stai?"
+
+  utter_cheer_up:
+  - text: "Ecco qualcosa per tirarti su di morale:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_did_that_help:
+  - text: "Ti è stato di aiuto?"
+  - text: "È stato utile?"
+
+  utter_happy:
+  - text: "Ottimo, continua così!"
+  - text: "Perfetto! Vai avanti!"
+
+  utter_goodbye:
+  - text: "Arrivederci!"
+  - text: "Ciao, a presto!"
+  - text: "Buona giornata!"
+
+  utter_iamabot:
+  - text: "Sono un bot per l'assistenza sui piani di monitoraggio veterinario, sviluppato con Rasa."
+  - text: "Sono un assistente virtuale specializzato nei controlli veterinari."
+
+  utter_default:
+  - text: "Mi dispiace, non ho capito. Puoi riformulare la domanda?"
+  - text: "Non sono sicuro di aver compreso. Puoi essere più specifico sui piani di monitoraggio?"
+  - text: "Scusa, non riesco a capire. Prova a chiedermi informazioni su un piano specifico (es. 'attività del piano A1')."
+
+  utter_help:
+  - text: |
+      Ecco cosa posso fare per aiutarti:
+
+      🔍 **Ricerche sui piani:**
+      - "attività del piano A1" - mostra le attività controllabili
+      - "stabilimenti del piano A32" - mostra dove si applica
+      - "dimmi del piano A2" - informazioni generali
+
+      📊 **Analisi avanzate:**
+      - "confronta piano A1 con A32" - comparazione tra piani
+      - "maggiori dettagli" - approfondimenti sui risultati
+      - "normative del piano A1" - riferimenti normativi
+
+      💡 **Esempi di domande:**
+      - "che domande posso fare?"
+      - "cosa sai fare?"
+      - "aiuto"
+      - "attività macellazione piano A1"
+      - "stabilimenti bovini piano A32"
+
+      Puoi sempre chiedermi aiuto scrivendo "aiuto" o "help"!
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

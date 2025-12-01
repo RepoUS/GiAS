@@ -1,0 +1,310 @@
+# stories.yml - VERSIONE MIGLIORATA
+
+version: "3.1"
+
+stories:
+
+# ========== STORIES BASE (mantieni come sono) ==========
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_great
+  - action: utter_happy
+
+- story: sad path 1
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_happy
+
+- story: sad path 2
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_goodbye
+
+- story: piano attivita query
+  steps:
+  - intent: ask_piano_attivita
+  - action: action_piano_attivita
+
+- story: greet and piano query
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_piano_attivita
+  - action: action_piano_attivita
+
+- story: piano stabilimenti query
+  steps:
+  - intent: ask_piano_stabilimenti
+  - action: action_piano_attivita
+
+- story: greet and stabilimenti query
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_piano_stabilimenti
+  - action: action_piano_attivita
+
+- story: piano generic query with disambiguation
+  steps:
+  - intent: ask_piano_generic
+  - action: action_piano_generic
+  - intent: choose_semantica
+  - action: action_choose_semantica
+
+- story: piano generic query with disambiguation statistica
+  steps:
+  - intent: ask_piano_generic
+  - action: action_piano_generic
+  - intent: choose_statistica
+  - action: action_choose_statistica
+
+- story: greet and piano generic with semantica
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_piano_generic
+  - action: action_piano_generic
+  - intent: choose_semantica
+  - action: action_choose_semantica
+
+- story: greet and piano generic with statistica
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_piano_generic
+  - action: action_piano_generic
+  - intent: choose_statistica
+  - action: action_choose_statistica
+
+- story: standalone semantic choice
+  steps:
+  - intent: choose_semantica
+  - action: action_choose_semantica
+
+- story: standalone statistical choice
+  steps:
+  - intent: choose_statistica
+  - action: action_choose_statistica
+
+- story: help request
+  steps:
+  - intent: ask_help
+  - action: utter_help
+
+- story: greet and help request
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_help
+  - action: utter_help
+
+# ========== STORIES MULTI-TURNO (corrette) ==========
+
+- story: conversazione approfondimento attivita
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_more_details
+  - action: action_provide_details
+  - intent: ask_comparison
+    entities:
+    - piano_id: A32
+  - action: action_compare_plans  # Va direttamente al confronto
+
+- story: cambio piano durante conversazione
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A32
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A32
+  - intent: ask_comparison
+  - action: action_compare_plans  # Confronta A1 (salvato) con A32 (corrente)
+
+- story: drill down progressivo
+  steps:
+  - intent: ask_piano_generic
+    entities:
+    - piano_id: A1
+  - action: action_piano_generic
+  - intent: choose_semantica
+  - action: action_choose_semantica
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_specific_activity
+  - action: action_activity_details
+  - intent: ask_related_regulations
+  - action: action_show_regulations
+
+- story: richiesta dettagli
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_more_details
+  - action: action_provide_details
+
+- story: richiesta normative
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A32
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A32
+  - intent: ask_related_regulations
+  - action: action_show_regulations
+
+- story: attivita specifica dopo query
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_specific_activity
+  - action: action_specific_activity
+
+- story: comparazione diretta con due piani espliciti
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_comparison
+    entities:
+    - piano_id: A32
+  - action: action_compare_plans
+
+- story: comparazione implicita senza secondo piano
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_comparison
+  - action: action_compare_plans  # Userà il piano salvato nello slot
+
+- story: chiarimento
+  steps:
+  - intent: unclear_response
+  - action: action_ask_clarification
+
+- story: correzione bot con piano esplicito
+  steps:
+  - intent: correct_bot
+    entities:
+    - piano_id: A32
+  - action: action_piano_attivita
+  - slot_was_set:
+    - piano_id: A32
+
+- story: trend temporale
+  steps:
+  - intent: ask_piano_stabilimenti
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_trend
+  - action: action_temporal_comparison
+
+- story: piani correlati
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_related
+  - action: action_compare_plans
+
+- story: richiesta esportazione
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: export_data
+  - action: action_export_data
+
+- story: dettagli piano specifico
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_piano_details
+  - action: action_piano_details
+
+- story: proiezioni future piano
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: ask_projections
+  - action: action_projections
+
+- story: export diretto
+  steps:
+  - intent: export_data
+  - action: action_export_data
+
+- story: dettagli diretti piano
+  steps:
+  - intent: ask_piano_details
+    entities:
+    - piano_id: A1
+  - action: action_piano_details
+
+- story: filtro query
+  steps:
+  - intent: ask_piano_attivita
+    entities:
+    - piano_id: A1
+  - action: action_piano_attivita
+  - slot_was_set:
+    - ultimo_piano_analizzato: A1
+  - intent: refine_query
+  - action: action_piano_attivita
