@@ -1,7 +1,5 @@
 version: "3.1"
-
 nlu:
-
 - intent: ask_specific_activity
   examples: |
     - attività macellazione
@@ -13,7 +11,6 @@ nlu:
     - attività laboratorio
     - macellazione piano [A1](piano_id)
     - stabilimenti bovini piano [A32](piano_id)
-
 - intent: ask_related_regulations
   examples: |
     - normative del piano [A1](piano_id)
@@ -21,7 +18,6 @@ nlu:
     - regolamenti correlati
     - riferimenti normativi
     - normativa per [A32](piano_id)
-
 - intent: greet
   examples: |
     - ciao
@@ -37,7 +33,6 @@ nlu:
     - salve, come sta?
     - buongiorno, come va?
     - ciao come stai?
-
 - intent: goodbye
   examples: |
     - arrivederci
@@ -52,7 +47,6 @@ nlu:
     - ci vediamo
     - alla prossima
     - buona serata
-
 - intent: affirm
   examples: |
     - sì
@@ -67,7 +61,6 @@ nlu:
     - va bene
     - ok
     - bene
-
 - intent: deny
   examples: |
     - no
@@ -82,7 +75,6 @@ nlu:
     - sbagliato
     - non sono d'accordo
     - niente affatto
-
 - intent: mood_great
   examples: |
     - perfetto
@@ -99,7 +91,6 @@ nlu:
     - magnifico
     - straordinario
     - mi sento benissimo
-
 - intent: mood_unhappy
   examples: |
     - la mia giornata è stata terribile
@@ -116,7 +107,6 @@ nlu:
     - estremamente triste
     - così triste
     - sto male
-
 - intent: bot_challenge
   examples: |
     - sei un bot?
@@ -127,7 +117,6 @@ nlu:
     - sei una persona vera?
     - cosa sei?
     - sei artificiale?
-
 - intent: ask_piano_attivita
   examples: |
     - trovami le attività controllabili in base al piano [A1](piano_id)
@@ -145,7 +134,6 @@ nlu:
     - controlli del piano [A1](piano_id)
     - cosa controlla il piano [A2](piano_id)?
     - attività semanticamente collegate al piano [A1](piano_id)
-
 - intent: ask_piano_stabilimenti
   examples: |
     - a quali stabilimenti si applica il piano [A32](piano_id)?
@@ -164,9 +152,18 @@ nlu:
     - strutture coinvolte nel controllo del piano [A1](piano_id)
     - settori produttivi del piano [A2](piano_id)
     - ambiti di controllo del piano [A3](piano_id)
-
+    - quali sono gli stabilimenti controllabili per il piano [A22](piano_id)?
+    - stabilimenti controllabili piano [A1](piano_id)
+    - stabilimenti controllabili per il piano [A32](piano_id)
 - intent: ask_piano_generic
   examples: |
+    - info piano [A1](piano_id)
+    - informazioni piano [A32](piano_id)
+    - dammi info sul piano [A2](piano_id)
+    - mostrami il piano [A3](piano_id)
+    - parlami del piano [A1](piano_id)
+    - dimmi del piano [A32](piano_id)
+    - info sul piano [A2](piano_id)
     - a chi si applica il piano [A32](piano_id)?
     - chi riguarda il piano [A1](piano_id)?
     - a cosa serve il piano [A2](piano_id)?
@@ -175,9 +172,7 @@ nlu:
     - che cosa controlla il piano [A32](piano_id)?
     - a chi è destinato il piano [A2](piano_id)?
     - cosa fa il piano [A1](piano_id)?
-    - dimmi del piano [A3](piano_id)
-    - informazioni sul piano [A32](piano_id)
-
+    - informazioni sul piano [A3](piano_id)
 - intent: choose_semantica
   examples: |
     - semantica
@@ -188,7 +183,6 @@ nlu:
     - semantica per favore
     - uso la semantica
     - corrispondenza semantica
-
 - intent: choose_statistica
   examples: |
     - statistica
@@ -198,7 +192,23 @@ nlu:
     - seconda opzione
     - statistica per favore
     - uso la statistica
-
+- intent: ask_priority_establishment
+  examples: |
+    - quale stabilimento dovrei controllare per primo?
+    - quale stabilimento controllare per primo secondo la programmazione?
+    - quale stabilimento è prioritario?
+    - quali sono gli stabilimenti prioritari da controllare?
+    - stabilimenti prioritari secondo programmazione
+    - priorità controlli stabilimenti
+    - quale stabilimento controllare con urgenza?
+    - stabilimenti da controllare per primi
+    - quali stabilimenti sono in ritardo nella programmazione?
+    - suggerisci stabilimenti da controllare prioritari
+    - dammi la lista prioritaria degli stabilimenti
+    - quali stabilimenti hanno più urgenza di controllo?
+    - stabilimenti prioritari per la mia struttura
+    - quale osa controllare per primo?
+    - osa prioritari da controllare
 - intent: ask_help
   examples: |
     - aiutami
@@ -223,10 +233,7 @@ nlu:
     - che servizi offri?
     - quali informazioni hai?
     - collegamento statistico
-
-
-# nlu.yml - nuovi intent essenziali
-
+    - cosa posso fare?
 - intent: ask_more_details
   examples: |
     - dimmi di più
@@ -237,7 +244,6 @@ nlu:
     - più informazioni
     - espandi questa parte
     - cosa significa esattamente?
-
 - intent: ask_comparison
   examples: |
     - confronta con il piano A32
@@ -250,7 +256,6 @@ nlu:
     - qual è il migliore?
     - sono simili?
     - cosa cambia rispetto a [A32](piano_id)?
-
 - intent: ask_trend
   examples: |
     - come sono i trend?
@@ -264,7 +269,6 @@ nlu:
     - confronto temporale
     - evoluzione nel tempo
     - trend annuali
-
 - intent: ask_related
   examples: |
     - ci sono piani correlati?
@@ -272,7 +276,6 @@ nlu:
     - altri piani simili?
     - mostrami piani affini
     - collegamenti con altri controlli
-
 - intent: refine_query
   examples: |
     - solo per bovini
@@ -281,7 +284,10 @@ nlu:
     - voglio vedere solo [2024](anno)
     - concentrati su [latte](prodotti_alimentari)
     - escludi gli allevamenti
-
+    - filtra [brucellosi](malattie_patologie)
+    - dati [2023](anno)
+    - solo [carne](prodotti_alimentari)
+    - concentrati su [ovini](animali_target)
 - intent: export_data
   examples: |
     - esporta questi dati
@@ -297,8 +303,6 @@ nlu:
     - esporta in excel
     - salva i risultati
     - report esportabile
-    
-    
 - intent: unclear_response
   examples: |
     - non ho capito
@@ -307,7 +311,6 @@ nlu:
     - non è chiaro
     - spiegami meglio
     - non capisco
-
 - intent: ask_piano_details
   examples: |
     - dettagli piano [A1](piano_id)
@@ -318,7 +321,6 @@ nlu:
     - approfondisci piano [A1](piano_id)
     - voglio saperne di più sul piano [A32](piano_id)
     - dammi dettagli completi piano [A1](piano_id)
-
 - intent: ask_projections
   examples: |
     - proiezioni piano [A1](piano_id)
@@ -331,7 +333,6 @@ nlu:
     - andamento futuro piano [A1](piano_id)
     - proiezioni [A32](piano_id)
     - come sarà il trend futuro
-
 - intent: ask_regulatory_details
   examples: |
     - dettagli normativi [A1](piano_id)
@@ -342,7 +343,6 @@ nlu:
     - normative dettagliate
     - legislazione completa piano [A32](piano_id)
     - riferimenti normativi approfonditi
-
 - intent: correct_bot
   examples: |
     - no, intendevo [A32](piano_id)
@@ -350,47 +350,137 @@ nlu:
     - non quello
     - hai frainteso
     - non è corretto
-    
+- intent: ask_suggest_controls
+  examples: |
+    - chi dovrei controllare?
+    - chi dovrei controllare per primo?
+    - quale stabilimento dovrei controllare?
+    - quali stabilimenti devo controllare?
+    - suggerimenti controlli
+    - suggeriscimi dei controlli
+    - dammi suggerimenti per i controlli
+    - quali stabilimenti non sono mai stati controllati?
+    - stabilimenti mai controllati
+    - chi non ho ancora controllato?
+    - chi manca da controllare?
+    - priorità controlli
+    - controlli prioritari
+    - quali sono le priorità?
+    - cosa dovrei controllare oggi?
+    - suggerimenti per controlli
+    - mostrami stabilimenti da controllare
+    - lista stabilimenti da ispezionare
+- intent: ask_risk_based_priority
+  examples: |
+    - sulla base del rischio storico chi dovrei controllare?
+    - sulla base del rischio chi dovrei controllare per primo?
+    - stabilimenti più rischiosi
+    - quali sono gli stabilimenti più a rischio?
+    - controlli basati sul rischio
+    - priorità in base al rischio
+    - stabilimenti con più non conformità
+    - dove ci sono state più non conformità?
+    - attività più rischiose
+    - quali attività hanno più problemi?
+    - suggerimenti basati sul rischio storico
+    - controlli prioritari per rischio
+    - rischio storico stabilimenti
+    - analisi rischio controlli
+    - stabilimenti critici da controllare
+- intent: ask_delayed_plans
+  examples: |
+    - quali sono i piani in ritardo?
+    - piani in ritardo
+    - siamo in ritardo con qualche piano?
+    - ci sono piani in ritardo?
+    - piani con ritardo
+    - controlli in ritardo
+    - programmazione in ritardo
+    - quali piani non abbiamo completato?
+    - piani non completati
+    - dove siamo in ritardo?
+    - quali piani dobbiamo recuperare?
+    - analisi ritardi
+    - ritardi nella programmazione
+    - piani da recuperare
+    - stato avanzamento piani
+    - programmati vs eseguiti
+    - differenza programmati eseguiti
+    - quanti controlli mancano?
+    - controlli mancanti
+    - gap programmazione
+- intent: ask_piano_description
+  examples: |
+    - di cosa tratta il piano [A11_F](piano_id)?
+    - cosa tratta il piano [A1](piano_id)?
+    - descrivi il piano [A32](piano_id)
+    - descrivimi il piano [A1_A](piano_id)
+    - che cosa riguarda il piano [A11_F](piano_id)?
+    - cosa fa il piano [A2](piano_id)?
+    - spiegami il piano [A1](piano_id)
+    - qual è l'oggetto del piano [A32](piano_id)?
+    - dammi la descrizione del piano [A11_F](piano_id)
+    - descrizione piano [A1](piano_id)
+    - descrizione completa piano [A2_A](piano_id)
+    - qual è lo scopo del piano [A32](piano_id)?
+    - a cosa serve il piano [A11_F](piano_id)?
+    - informazioni dettagliate piano [A1](piano_id)
+    - che cos'è il piano [A32](piano_id)?
+- intent: search_piani_by_topic
+  examples: |
+    - quali sono i piani che riguardano allevamenti?
+    - cerca piani su bovini
+    - piani relativi a tubercolosi
+    - mostrami i piani che trattano di brucellosi
+    - quali piani parlano di macelli?
+    - piani su residui
+    - trova piani relativi a fitosanitari
+    - piani che riguardano ovicaprini
+    - quali piani ci sono su salmonella?
+    - piani per controllo farmaci
+    - cerca piani monitoraggio latte
+    - piani eradicazione malattie
+    - quali piani trattano carne?
+    - piani su sicurezza alimentare
+    - cerca piani benessere animale
+    - piani controllo stabilimenti
+    - quali sono i piani su pesticidi?
+    - piani tracciabilità
+    - cerca piani igiene
+    - piani su contaminanti
 - synonym: tubercolosi
   examples: |
     - tbc
     - tb
     - tubercolosi bovina
-
 - synonym: brucellosi
   examples: |
     - brc
     - brucella
-
 - synonym: leucosi
   examples: |
     - leb
     - leucosi enzootica bovina
-
 - synonym: bovini
   examples: |
     - bovino
     - vacche
     - tori
     - vitelli
-
 - synonym: ovicaprini
   examples: |
     - ovini
     - caprini
     - pecore
     - capre
-
 - synonym: eradicazione
   examples: |
     - eliminazione
-    - controllo
     - profilassi
     - abbattimento
-
 - synonym: monitoraggio
   examples: |
-    - sorveglianza
     - controllo
+    - sorveglianza
     - verifica
     - vigilanza

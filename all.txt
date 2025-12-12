@@ -1,0 +1,24 @@
+
+
+
+
+Sviluppo prototipale sistema Gisa Assistant
+
+Attività eseguite:
+- Revisone concettuale dei dataset di training (per gestione impatto della nuova gestione della sorveglianza, del rischio, delle non conformità, ecc.)
+- Riorganizzazione delle estrazioni (Gisa, Digemon, Matrix, Reportistica Avanzata)
+- Data CLeaning (filtratura dei campi non immediatamente significativi, normalizzazione e standardizzazione dei dati)
+- Installazione e configurazione di Rasa, framework NLU per la lingua italiana
+- Sperimentazione su diversi modelli di comprensione (dominio, intents, entità, ecc.) attraverso vari clicli di training
+- Sviluppo delle action per i vari intents
+- Sviluppo front-end web (Rasaweb)
+- Integrazione via API tra Rasaweb e Rasa
+- Integrazione tra Gisa e Rasaweb
+- Progettazione e realizzazione della procedura di deploy (passaggio dell'intero sistema da ambiente di sviluppo a nodi Cred)
+
+Evoluzioni future:
+- allargamento del perimetro temporale (aggiunta di dati storici) e funzionale (aggiunta di norme gestite)
+- app mobile  
+- ricerca per prossimità geografica in base alle coordinate gps
+- integrazione RAD
+- pipeline devops near real time (aggiornamento dataset -> re-train -> deploy)

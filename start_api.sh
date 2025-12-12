@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /opt/chatbot-italiano
+cd /opt/GiAs
 source rasa-env/bin/activate
 
 echo "Avviando Rasa API server..."

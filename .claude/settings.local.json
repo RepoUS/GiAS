@@ -22,7 +22,14 @@
       "Bash(./stop_rasa.sh:*)",
       "Bash(./start_rasa.sh:*)",
       "Bash(find:*)",
-      "Bash(rasa restart:*)"
+      "Bash(rasa restart:*)",
+      "Bash(pgrep:*)",
+      "Bash(./stop.sh)",
+      "Bash(./build.sh)",
+      "Read(//tmp/**)",
+      "Bash(./run.sh)",
+      "Bash(timeout:*)",
+      "Bash(./restart.sh)"
     ],
     "deny": [],
     "ask": []

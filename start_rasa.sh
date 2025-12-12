@@ -10,7 +10,7 @@ YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
 # Directory di lavoro
-RASA_DIR="/opt/chatbot-italiano"
+RASA_DIR="/opt/GiAs"
 cd "$RASA_DIR" || exit 1
 
 # File per salvare i PID
@@ -67,9 +67,23 @@ start_service() {
 
     if ps -p $pid > /dev/null 2>&1; then
         echo -e "${GREEN}✅ $name avviato con successo (PID: $pid)${NC}"
+
+        # Verifica aggiuntiva: controlla gli ultimi log per errori critici
+        sleep 2
+        ERROR_COUNT=$(grep -iE "ModuleNotFoundError|ImportError|^[^D].*ERROR.*rasa|CRITICAL" "$RASA_DIR/logs/${name}.log" 2>/dev/null | grep -v "Warning" | wc -l)
+        if [ "$ERROR_COUNT" -gt 0 ]; then
+            echo -e "${RED}❌ Rilevato errore critico in $name (vedi log)${NC}"
+            tail -10 "$RASA_DIR/logs/${name}.log" | grep -iE "ERROR|CRITICAL" || true
+            kill -9 $pid 2>/dev/null || true
+            rm -f "$pid_file"
+            return 1
+        fi
+
         return 0
     else
-        echo -e "${RED}❌ Errore nell'avvio di $name${NC}"
+        echo -e "${RED}❌ Errore nell'avvio di $name (processo terminato)${NC}"
+        echo -e "${YELLOW}📋 Ultimi 15 righe del log:${NC}"
+        tail -15 "$RASA_DIR/logs/${name}.log" 2>/dev/null || echo "Nessun log disponibile"
         rm -f "$pid_file"
         return 1
     fi
@@ -80,7 +94,10 @@ mkdir -p "$RASA_DIR/logs"
 
 # 1. Avvia Action Server (porta 5055)
 echo -e "\n📦 Avvio Action Server..."
-start_service "rasa run actions --port 5055" "action-server" 5055 "$PIDS_DIR/action-server.pid"
+if ! start_service "rasa run actions --port 5055 --debug" "action-server" 5055 "$PIDS_DIR/action-server.pid"; then
+    echo -e "${RED}❌ ERRORE FATALE: Impossibile avviare Action Server${NC}"
+    exit 1
+fi
 
 # Attendi che l'action server sia completamente avviato
 echo -e "${YELLOW}Attesa che l'action server sia completamente caricato...${NC}"
@@ -96,7 +113,24 @@ fi
 
 # 2. Avvia Main Rasa Server (porta 5005)
 echo -e "\n🤖 Avvio Main Rasa Server..."
-start_service "rasa run --enable-api --cors '*' --model models/20251126-123320-buoyant-parody.tar.gz --endpoints data/endpoints.yml --port 5005" "main-server" 5005 "$PIDS_DIR/main-server.pid"
+
+# Trova il modello più recente
+LATEST_MODEL=$(ls -t "$RASA_DIR/models/"*.tar.gz 2>/dev/null | head -1)
+
+if [ -z "$LATEST_MODEL" ]; then
+    echo -e "${RED}❌ Nessun modello trovato in models/${NC}"
+    echo -e "${YELLOW}💡 Esegui: source rasa-env/bin/activate && rasa train${NC}"
+    exit 1
+fi
+
+echo -e "${GREEN}📦 Utilizzo modello: $(basename "$LATEST_MODEL")${NC}"
+
+if ! start_service "rasa run --enable-api --cors '*' --model '$LATEST_MODEL' --endpoints data/endpoints.yml --port 5005 --debug" "main-server" 5005 "$PIDS_DIR/main-server.pid"; then
+    echo -e "${RED}❌ ERRORE FATALE: Impossibile avviare Main Server${NC}"
+    echo -e "${YELLOW}🛑 Arresto Action Server...${NC}"
+    ./stop_rasa.sh
+    exit 1
+fi
 
 # Attendi che il main server sia completamente avviato
 echo -e "${YELLOW}Attesa che il main server carichi il modello...${NC}"

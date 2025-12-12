@@ -35,6 +35,12 @@ intents:
   - ask_piano_details
   - ask_projections
   - ask_regulatory_details
+  - ask_suggest_controls
+  - ask_risk_based_priority
+  - ask_priority_establishment
+  - ask_delayed_plans
+  - ask_piano_description
+  - search_piani_by_topic
 
 entities:
   - piano_id
@@ -112,7 +118,38 @@ slots:
     influence_conversation: true
     mappings:
     - type: custom
+
+  asl:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+  asl_id:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+  user_id:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+  codice_fiscale:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+  username:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
 actions:
+  - action_session_start
   - action_piano_attivita
   - action_piano_generic
   - action_choose_semantica
@@ -129,6 +166,12 @@ actions:
   - action_piano_details
   - action_projections
   - action_export_data
+  - action_priority_establishment
+  - action_suggest_controls
+  - action_risk_based_priority
+  - action_delayed_plans
+  - action_piano_description
+  - action_search_piani
 
 responses:
   utter_ask_piano_id:
@@ -181,19 +224,21 @@ responses:
       🔍 **Ricerche sui piani:**
       - "attività del piano A1" - mostra le attività controllabili
       - "stabilimenti del piano A32" - mostra dove si applica
-      - "dimmi del piano A2" - informazioni generali
+      - "info piano A22" - scegli tra analisi semantica o statistica
+      - "di cosa tratta il piano A11_F?" - descrizione completa del piano
+      - "quali piani riguardano allevamenti?" - cerca piani per argomento
 
-      📊 **Analisi avanzate:**
-      - "confronta piano A1 con A32" - comparazione tra piani
-      - "maggiori dettagli" - approfondimenti sui risultati
-      - "normative del piano A1" - riferimenti normativi
+      🎯 **Priorità controlli:**
+      - "quale stabilimento dovrei controllare per primo?" - basato su piani in ritardo (filtra per tua ASL e struttura)
+      - "chi dovrei controllare per primo?" - basato su rischio storico (filtra per tua ASL)
 
-      💡 **Esempi di domande:**
+      💡 **Esempi pratici:**
+      - "attività del piano A1"
+      - "stabilimenti del piano A32"
+      - "descrivi il piano A22"
+      - "piani su bovini"
       - "che domande posso fare?"
-      - "cosa sai fare?"
       - "aiuto"
-      - "attività macellazione piano A1"
-      - "stabilimenti bovini piano A32"
 
       Puoi sempre chiedermi aiuto scrivendo "aiuto" o "help"!
 

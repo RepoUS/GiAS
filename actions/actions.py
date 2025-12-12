@@ -29,15 +29,27 @@ try:
     attivita_df = pd.read_csv("dataset/Master list rev 11_filtered.csv")
 
     # Dataset controlli: dati statistici sui controlli effettivamente eseguiti nel 2025
-    controlli_df = pd.read_csv("/opt/chatbot.data/filter/vw_2025_eseguiti_filtered.csv")
+    controlli_df = pd.read_csv("dataset/vw_2025_eseguiti_filtered.csv")
 
-    print(f"✅ Datasets caricati: piani_df={len(piani_df)}, attivita_df={len(attivita_df)}, controlli_df={len(controlli_df)}")
+    # Dataset OSA: stabilimenti mai controllati (per suggerimenti prioritari)
+    osa_mai_controllati_df = pd.read_csv("dataset/osa_mai_controllati_con_linea_852-3_filtered.csv")
+
+    # Dataset OCSE: controlli con non conformità per analisi rischio
+    ocse_df = pd.read_csv("dataset/OCSE_ISP_SEMP_2025_filtered_v2.csv")
+
+    # Dataset programmati vs eseguiti: per identificare ritardi nella programmazione
+    diff_prog_eseg_df = pd.read_csv("dataset/vw_diff_programmmati_eseguiti.csv")
+
+    print(f"✅ Datasets caricati: piani_df={len(piani_df)}, attivita_df={len(attivita_df)}, controlli_df={len(controlli_df)}, osa_df={len(osa_mai_controllati_df)}, ocse_df={len(ocse_df)}, diff_prog_eseg_df={len(diff_prog_eseg_df)}")
 except Exception as e:
     print(f"❌ Errore caricamento datasets: {e}")
     # Crea dataframes vuoti come fallback per evitare crash del sistema
     piani_df = pd.DataFrame()
     attivita_df = pd.DataFrame()
     controlli_df = pd.DataFrame()
+    osa_mai_controllati_df = pd.DataFrame()
+    ocse_df = pd.DataFrame()
+    diff_prog_eseg_df = pd.DataFrame()
 
 # ========== CONFIGURAZIONE MAPPATURE SEMANTICHE ==========
 # Dizionario delle mappature semantiche per migliorare la ricerca per similarità.
@@ -188,6 +200,82 @@ def similarity(a, b):
         float: Valore di similarità tra 0.0 e 1.0
     """
     return enhanced_similarity(a, b)
+
+def get_user_context(tracker):
+    """
+    Estrae il contesto utente dai metadata della richiesta REST.
+
+    Il frontend Go (rasa2web) passa automaticamente questi metadata in ogni richiesta:
+    - asl: Nome/codice ASL (prioritario per filtering)
+    - asl_id: ID numerico ASL (fallback)
+    - user_id: Identificativo utente
+    - codice_fiscale: Codice fiscale utente
+    - username: Username utente
+
+    Args:
+        tracker: Rasa tracker object contenente la conversazione
+
+    Returns:
+        dict: Contesto utente con chiavi:
+            - 'asl': str | None
+            - 'asl_id': str | None
+            - 'user_id': str | None
+            - 'codice_fiscale': str | None
+            - 'username': str | None
+
+    Example:
+        >>> context = get_user_context(tracker)
+        >>> print(context)
+        {'asl': 'NAPOLI 1 CENTRO', 'asl_id': '1', 'user_id': '123', ...}
+    """
+    metadata = tracker.latest_message.get('metadata', {})
+
+    context = {
+        'asl': metadata.get('asl'),
+        'asl_id': metadata.get('asl_id'),
+        'user_id': metadata.get('user_id'),
+        'codice_fiscale': metadata.get('codice_fiscale'),
+        'username': metadata.get('username')
+    }
+
+    return context
+
+def filter_by_asl(df, asl_value, asl_column_name='asl'):
+    """
+    Filtra un DataFrame per ASL.
+
+    Gestisce case-insensitive matching e verifica esistenza colonna.
+
+    Args:
+        df: pandas DataFrame da filtrare
+        asl_value: Valore ASL da cercare (es. "NAPOLI 1 CENTRO")
+        asl_column_name: Nome colonna ASL nel DataFrame (default: 'asl')
+
+    Returns:
+        pandas DataFrame: DataFrame filtrato
+
+    Raises:
+        ValueError: Se colonna ASL non esiste nel DataFrame
+
+    Example:
+        >>> filtered = filter_by_asl(df, "NAPOLI 1 CENTRO", "asl")
+        >>> print(len(filtered))
+        450
+    """
+    if not asl_value or df.empty:
+        return df
+
+    if asl_column_name not in df.columns:
+        available_cols = ', '.join(df.columns[:10])
+        raise ValueError(
+            f"Colonna '{asl_column_name}' non trovata nel DataFrame. "
+            f"Colonne disponibili: {available_cols}"
+        )
+
+    mask = df[asl_column_name].astype(str).str.upper() == str(asl_value).upper()
+    filtered_df = df[mask].copy()
+
+    return filtered_df
 
 # ========== AZIONI RASA ==========
 
@@ -416,7 +504,7 @@ class ActionPianoAttivita(Action):
         return [
             {"event": "slot", "name": "ultimo_piano_analizzato", "value": piano_id},
             {"event": "slot", "name": "ultimo_tipo_analisi", "value": "semantica"},
-            {"event": "slot", "name": "risultati_precedenti", "value": attivita_simili[:5].to_dict('records') if not attivita_simili.empty else []}
+            {"event": "slot", "name": "risultati_precedenti", "value": [item['row'].to_dict() for item in attivita_simili[:5]] if attivita_simili else []}
         ]
 
 
@@ -451,7 +539,7 @@ def _handle_attivita_query(self, piano_id, dispatcher):
     return [
         {"event": "slot", "name": "ultimo_piano_analizzato", "value": piano_id},
         {"event": "slot", "name": "ultimo_tipo_analisi", "value": "semantica"},
-        {"event": "slot", "name": "risultati_precedenti", "value": attivita_simili[:5].to_dict('records') if not attivita_simili.empty else []}
+        {"event": "slot", "name": "risultati_precedenti", "value": [item['row'].to_dict() for item in attivita_simili[:5]] if attivita_simili else []}
     ]
 
 class ActionPianoGeneric(Action):
@@ -542,7 +630,7 @@ class ActionChooseSemantica(Action):
 
         # Esegui la logica per le attività
         try:
-            action_attivita._handle_attivita_query(piano_id, dispatcher)
+            action_attivita._handle_attivita_query(piano_id, dispatcher, tracker)
         except Exception as e:
             dispatcher.utter_message(text=f"Errore durante l'analisi semantica: {str(e)}")
 
@@ -608,7 +696,7 @@ class ActionChooseStatistica(Action):
 
         # Esegui la logica per gli stabilimenti
         try:
-            action_attivita._handle_stabilimenti_query(piano_id, dispatcher)
+            action_attivita._handle_stabilimenti_query(piano_id, dispatcher, tracker)
         except Exception as e:
             dispatcher.utter_message(text=f"❌ Errore durante l'analisi statistica: {str(e)}")
 
@@ -1389,6 +1477,922 @@ class ActionExportData(Action):
         return [
             {"event": "slot", "name": "ultimo_tipo_analisi", "value": "export"}
         ]
+
+
+class ActionSuggestControls(Action):
+    """
+    Suggerisce stabilimenti prioritari da controllare basandosi sul dataset OSA mai controllati.
+    Filtra automaticamente per ASL dell'utente se disponibile nei metadata.
+    """
+
+    def name(self) -> Text:
+        return "action_suggest_controls"
+
+    def run(self, dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        user_context = get_user_context(tracker)
+        asl = user_context['asl'] or user_context['asl_id']
+
+        print(f"[ActionSuggestControls] Context: ASL={asl}, user_id={user_context['user_id']}")
+
+        if osa_mai_controllati_df.empty:
+            dispatcher.utter_message(
+                text="⚠️ Dataset stabilimenti non disponibile al momento. "
+                     "Riprova più tardi."
+            )
+            return []
+
+        try:
+            filtered_df = osa_mai_controllati_df.copy()
+            original_count = len(filtered_df)
+
+            if asl:
+                try:
+                    filtered_df = filter_by_asl(filtered_df, asl, 'asl')
+                    print(f"[ActionSuggestControls] Filtering ASL '{asl}': {original_count} -> {len(filtered_df)} risultati")
+
+                    if filtered_df.empty:
+                        dispatcher.utter_message(
+                            text=f"✅ Ottima notizia! Non ci sono stabilimenti mai controllati "
+                                 f"nella tua ASL ({asl}).\n\n"
+                                 f"Tutti gli stabilimenti sono stati sottoposti a controllo."
+                        )
+                        return []
+                except ValueError as e:
+                    print(f"[ActionSuggestControls] ASL filtering non disponibile: {str(e)}")
+                    filtered_df = osa_mai_controllati_df.copy()
+
+            if filtered_df.empty:
+                dispatcher.utter_message(
+                    text="✅ Tutti gli stabilimenti risultano controllati!"
+                )
+                return []
+
+            limit = min(5, len(filtered_df))
+            sample_df = filtered_df.head(limit)
+
+            response = f"🎯 **Suggerimenti Controlli Prioritari**\n\n"
+
+            if asl:
+                response += f"📍 **ASL:** {asl}\n"
+
+            response += f"📊 **Stabilimenti mai controllati:** {len(filtered_df):,}\n"
+            response += f"🔍 **Mostrando i primi {limit}:**\n\n"
+
+            for idx, row in sample_df.iterrows():
+                num = sample_df.index.get_loc(idx) + 1
+
+                comune = str(row.get('comune', 'N/D')).upper()
+                indirizzo = str(row.get('indirizzo', 'N/D'))
+                info_complete = str(row.get('info_complete_attivita', 'N/D'))
+                num_ric = row.get('num_riconoscimento') if pd.notna(row.get('num_riconoscimento')) else row.get('n_reg')
+                if not num_ric or str(num_ric) == 'nan':
+                    num_ric = 'N/D'
+                else:
+                    num_ric = str(num_ric)
+
+                indirizzo_completo = f"{indirizzo}, {comune}" if indirizzo != 'N/D' and comune != 'N/D' else indirizzo
+
+                response += f"**{num}. {comune}**\n"
+                response += f"   📍 Indirizzo: {indirizzo_completo}\n"
+                response += f"   🏭 N. Riconoscimento: {num_ric}\n"
+                response += f"   📋 Info Attività: {info_complete[:100]}{'...' if len(info_complete) > 100 else ''}\n"
+                response += "\n" + "─" * 50 + "\n\n"
+
+            if len(filtered_df) > limit:
+                response += f"\n💡 **Nota:** Altri {len(filtered_df) - limit:,} stabilimenti disponibili"
+                if asl:
+                    response += f" nella tua ASL"
+                response += ".\n"
+
+            response += "\n📌 **Prossimi passi:**\n"
+            response += "• Pianifica ispezioni presso questi stabilimenti\n"
+            response += "• Verifica conformità normativa\n"
+            response += "• Aggiorna registro controlli\n"
+
+            dispatcher.utter_message(text=response)
+
+            return []
+
+        except Exception as e:
+            print(f"[ActionSuggestControls] Errore: {str(e)}")
+            import traceback
+            traceback.print_exc()
+
+            dispatcher.utter_message(
+                text="❌ Si è verificato un errore nel recupero dei suggerimenti. "
+                     "Contatta il supporto tecnico."
+            )
+            return []
+
+
+class ActionRiskBasedPriority(Action):
+    """
+    Action per suggerire stabilimenti MAI CONTROLLATI in base al rischio storico delle attività.
+
+    Logica corretta:
+    1. Dal dataset OCSE: calcola rischio per TIPO DI ATTIVITÀ (NC storiche)
+    2. Dal dataset osa_mai_controllati: prendi stabilimenti MAI controllati per ASL utente
+    3. Incrocia: assegna punteggio rischio agli OSA in base alla loro attività
+    4. Ordina OSA mai controllati per rischiosità dell'attività
+
+    Pesi:
+    - NC gravi: peso 3
+    - NC non gravi: peso 1
+    """
+
+    def name(self) -> Text:
+        return "action_risk_based_priority"
+
+    def run(self, dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        try:
+            if ocse_df.empty or osa_mai_controllati_df.empty:
+                dispatcher.utter_message(
+                    text="Dataset non disponibili al momento."
+                )
+                return []
+
+            context = get_user_context(tracker)
+            user_asl = context.get('asl')
+
+            if not user_asl:
+                dispatcher.utter_message(
+                    text="⚠️ Non riesco a identificare la tua ASL. "
+                         "L'analisi del rischio richiede il filtro per ASL."
+                )
+                return []
+
+            print(f"[ActionRiskBasedPriority] Analisi rischio per ASL: {user_asl}")
+
+            ocse_df['numero_nc_gravi'] = pd.to_numeric(
+                ocse_df['numero_nc_gravi'], errors='coerce'
+            ).fillna(0)
+            ocse_df['numero_nc_non_gravi'] = pd.to_numeric(
+                ocse_df['numero_nc_non_gravi'], errors='coerce'
+            ).fillna(0)
+
+            ocse_df['punteggio_rischio'] = (
+                ocse_df['numero_nc_gravi'] * 3 +
+                ocse_df['numero_nc_non_gravi'] * 1
+            )
+
+            rischio_per_attivita = ocse_df.groupby([
+                'macroarea_sottoposta_a_controllo',
+                'aggregazione_sottoposta_a_controllo',
+                'linea_attivita_sottoposta_a_controllo'
+            ]).agg({
+                'punteggio_rischio': 'sum',
+                'numero_nc_gravi': 'sum',
+                'numero_nc_non_gravi': 'sum',
+                'id_controllo_ufficiale': 'count'
+            }).reset_index()
+
+            rischio_per_attivita.columns = [
+                'macroarea', 'aggregazione', 'linea_attivita',
+                'punteggio_rischio_totale', 'tot_nc_gravi', 'tot_nc_non_gravi',
+                'numero_controlli_totali'
+            ]
+
+            rischio_per_attivita = rischio_per_attivita[
+                rischio_per_attivita['punteggio_rischio_totale'] > 0
+            ]
+
+            rischio_per_attivita = rischio_per_attivita.sort_values(
+                'punteggio_rischio_totale', ascending=False
+            )
+
+            print(f"[ActionRiskBasedPriority] Calcolato rischio per {len(rischio_per_attivita)} attività")
+
+            osa_filtered = filter_by_asl(
+                osa_mai_controllati_df,
+                user_asl,
+                asl_column_name='asl'
+            )
+
+            if osa_filtered.empty:
+                dispatcher.utter_message(
+                    text=f"Non ci sono stabilimenti mai controllati nella tua ASL ({user_asl})."
+                )
+                return []
+
+            print(f"[ActionRiskBasedPriority] Trovati {len(osa_filtered)} OSA mai controllati per ASL {user_asl}")
+
+            osa_con_rischio = osa_filtered.merge(
+                rischio_per_attivita,
+                left_on=['macroarea', 'aggregazione', 'attivita'],
+                right_on=['macroarea', 'aggregazione', 'linea_attivita'],
+                how='left'
+            )
+
+            osa_con_rischio['punteggio_rischio_totale'] = osa_con_rischio['punteggio_rischio_totale'].fillna(0)
+            osa_con_rischio['tot_nc_gravi'] = osa_con_rischio['tot_nc_gravi'].fillna(0)
+            osa_con_rischio['tot_nc_non_gravi'] = osa_con_rischio['tot_nc_non_gravi'].fillna(0)
+            osa_con_rischio['numero_controlli_totali'] = osa_con_rischio['numero_controlli_totali'].fillna(0)
+
+            osa_con_rischio = osa_con_rischio.sort_values(
+                'punteggio_rischio_totale', ascending=False
+            )
+
+            osa_rischiosi = osa_con_rischio[
+                osa_con_rischio['punteggio_rischio_totale'] > 0
+            ].head(20)
+
+            if osa_rischiosi.empty:
+                response = f"**📊 Analisi Rischio Stabilimenti Mai Controllati**\n\n"
+                response += f"**ASL:** {user_asl}\n"
+                response += f"**OSA mai controllati totali:** {len(osa_filtered)}\n\n"
+                response += "✅ Buone notizie! Gli stabilimenti mai controllati nella tua ASL "
+                response += "appartengono ad attività che storicamente non hanno mostrato criticità "
+                response += "significative (nessuna non conformità rilevata in passato per quelle attività).\n\n"
+                response += "💡 Puoi procedere con controlli standard seguendo altre priorità operative."
+            else:
+                response = f"**📊 Priorità Controlli Basate sul Rischio Storico delle Attività**\n\n"
+                response += f"**ASL:** {user_asl}\n"
+                response += f"**OSA mai controllati analizzati:** {len(osa_filtered)}\n"
+                response += f"**OSA in attività ad alto rischio:** {len(osa_rischiosi)}\n"
+                response += f"**Attività critiche identificate (nazionale):** {len(rischio_per_attivita)}\n\n"
+
+                response += "**🔴 Top 20 OSA Mai Controllati in Attività ad Alto Rischio:**\n\n"
+                response += "*(Ordinati per rischiosità storica dell'attività a livello nazionale)*\n\n"
+
+                for idx, (i, row) in enumerate(osa_rischiosi.iterrows(), 1):
+                    numero_id = row['num_riconoscimento'] if pd.notna(row['num_riconoscimento']) else row['n_reg']
+                    if not numero_id or str(numero_id) == 'nan':
+                        numero_id = row['codice_fiscale']
+
+                    comune = str(row['comune']).upper() if pd.notna(row['comune']) else 'N/D'
+
+                    response += f"{idx}. **{row['macroarea']}** - {row['aggregazione']}\n"
+                    response += f"   📍 Comune: {comune}\n"
+                    response += f"   🏢 Indirizzo: {row['indirizzo']}\n"
+                    response += f"   🆔 Identificativo: {numero_id}\n"
+                    response += f"   ⚠️ Punteggio rischio attività: **{int(row['punteggio_rischio_totale'])}**\n"
+                    response += f"   📉 NC storiche attività: {int(row['tot_nc_gravi'])} gravi | {int(row['tot_nc_non_gravi'])} non gravi\n"
+                    response += f"   🔍 Controlli nazionali su questa attività: {int(row['numero_controlli_totali'])}\n"
+
+                    if pd.notna(row['data_inizio_attivita']):
+                        response += f"   📅 Attivo dal: {row['data_inizio_attivita']}\n"
+
+                    response += "\n" + "─" * 50 + "\n\n"
+
+                response += "\n**📌 Legenda Punteggio Rischio:**\n"
+                response += "• Il punteggio è calcolato sull'attività, non sul singolo stabilimento\n"
+                response += "• NC grave = 3 punti | NC non grave = 1 punto\n"
+                response += "• Dati aggregati da tutti i controlli nazionali 2025\n\n"
+
+                response += "**💡 Raccomandazione:**\n"
+                response += "Questi stabilimenti NON sono mai stati controllati ma appartengono "
+                response += "ad attività che hanno mostrato criticità significative nei controlli "
+                response += "effettuati a livello nazionale. Dare priorità assoluta ai primi 5 della lista."
+
+            dispatcher.utter_message(text=response)
+
+            return [
+                {"event": "slot", "name": "contesto_conversazione", "value": "risk_based_priority"}
+            ]
+
+        except Exception as e:
+            print(f"[ActionRiskBasedPriority] Errore: {str(e)}")
+            import traceback
+            traceback.print_exc()
+
+            dispatcher.utter_message(
+                text="❌ Si è verificato un errore nell'analisi del rischio. "
+                     "Contatta il supporto tecnico."
+            )
+            return []
+
+
+class ActionPriorityEstablishment(Action):
+
+    def name(self) -> Text:
+        return "action_priority_establishment"
+
+    def run(self, dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        try:
+            metadata = tracker.latest_message.get('metadata', {})
+            user_asl = metadata.get('asl') or metadata.get('asl_id')
+            user_id = metadata.get('user_id')
+            username = metadata.get('username', 'Utente')
+
+            print(f"[ActionPriorityEstablishment] user_id={user_id}, user_asl={user_asl}, username={username}")
+
+            if not user_asl:
+                dispatcher.utter_message(
+                    text="❌ Non è possibile identificare la tua ASL di appartenenza. "
+                         "Per favore, accedi con le tue credenziali."
+                )
+                return []
+
+            personale_df = pd.read_csv("rasaweb/data/personale.csv")
+
+            user_record = None
+            if user_id:
+                user_record = personale_df[personale_df['user_id'] == int(user_id)]
+
+            if user_record is None or user_record.empty:
+                user_record = personale_df[personale_df['asl'].str.upper() == user_asl.upper()]
+
+            if user_record.empty:
+                dispatcher.utter_message(
+                    text=f"❌ Non è possibile identificare la tua struttura organizzativa per ASL {user_asl}."
+                )
+                return []
+
+            user_structure = user_record.iloc[0]['descrizione']
+            user_uoc = user_record.iloc[0]['descrizione_area_struttura_complessa']
+
+            structure_parts = user_structure.split('->')
+            uoc_name = structure_parts[1].strip() if len(structure_parts) > 1 else user_uoc
+
+            print(f"[ActionPriorityEstablishment] user_structure={user_structure}, uoc_name={uoc_name}")
+
+            diff_filtered = diff_prog_eseg_df[
+                (diff_prog_eseg_df['descrizione_uoc'].str.contains(uoc_name, case=False, na=False))
+            ].copy()
+
+            print(f"[ActionPriorityEstablishment] diff_filtered rows: {len(diff_filtered)}")
+
+            if diff_filtered.empty:
+                dispatcher.utter_message(
+                    text=f"✅ Non ci sono ritardi nella programmazione per la tua struttura ({uoc_name})."
+                )
+                return []
+
+            diff_filtered['diff'] = diff_filtered['programmati'] - diff_filtered['eseguiti']
+            delayed_piani = diff_filtered[diff_filtered['diff'] > 0].copy()
+            delayed_piani = delayed_piani.sort_values('diff', ascending=False)
+
+            print(f"[ActionPriorityEstablishment] delayed_piani: {len(delayed_piani)}")
+
+            if delayed_piani.empty:
+                dispatcher.utter_message(
+                    text=f"✅ Ottimo! Non ci sono ritardi nei piani per la tua struttura ({uoc_name})."
+                )
+                return []
+
+            piano_attivita_corr = controlli_df.groupby(['descrizione_piano', 'attivita_cu']).size().reset_index(name='count')
+            piano_attivita_corr = piano_attivita_corr.sort_values('count', ascending=False)
+
+            print(f"[ActionPriorityEstablishment] piano_attivita correlations: {len(piano_attivita_corr)}")
+
+            osa_filtered_by_asl = osa_mai_controllati_df[
+                osa_mai_controllati_df['asl'].str.upper() == user_asl.upper()
+            ].copy()
+
+            print(f"[ActionPriorityEstablishment] OSA filtered by ASL {user_asl}: {len(osa_filtered_by_asl)}")
+
+            if osa_filtered_by_asl.empty:
+                dispatcher.utter_message(
+                    text=f"✅ Non ci sono stabilimenti mai controllati nella tua ASL ({user_asl})."
+                )
+                return []
+
+            priority_osa = []
+
+            for _, delayed_row in delayed_piani.head(10).iterrows():
+                piano_id = delayed_row['piano']
+
+                related_activities = piano_attivita_corr[
+                    piano_attivita_corr['descrizione_piano'].str.contains(piano_id, case=False, na=False)
+                ].head(5)
+
+                for _, act_row in related_activities.iterrows():
+                    attivita = act_row['attivita_cu']
+
+                    osa_match = osa_filtered_by_asl[
+                        osa_filtered_by_asl['attivita'].str.contains(attivita, case=False, na=False, regex=False)
+                    ]
+
+                    for _, osa_row in osa_match.head(3).iterrows():
+                        priority_osa.append({
+                            'piano': delayed_row['piano'],
+                            'descrizione_piano': delayed_row.get('descrizione_indicatore', 'N/D'),
+                            'diff': delayed_row['diff'],
+                            'attivita': attivita,
+                            'comune': osa_row['comune'],
+                            'indirizzo': osa_row['indirizzo'],
+                            'num_riconoscimento': osa_row.get('num_riconoscimento', osa_row.get('n_reg', 'N/D')),
+                            'macroarea': osa_row['macroarea'],
+                            'aggregazione': osa_row['aggregazione']
+                        })
+
+            print(f"[ActionPriorityEstablishment] priority_osa candidates: {len(priority_osa)}")
+
+            if not priority_osa:
+                dispatcher.utter_message(
+                    text="❌ Non sono stati trovati stabilimenti mai controllati correlati ai piani in ritardo."
+                )
+                return []
+
+            priority_df = pd.DataFrame(priority_osa).drop_duplicates(subset=['num_riconoscimento'])
+            priority_df = priority_df.head(15)
+
+            response = f"**📋 Stabilimenti Prioritari da Controllare**\n\n"
+            response += f"**ASL:** {user_asl}\n"
+            response += f"**Struttura:** {uoc_name}\n"
+            response += f"**Piani in ritardo:** {len(delayed_piani)}\n\n"
+            response += "**🎯 Top 15 Stabilimenti Prioritari (mai controllati):**\n\n"
+            response += "*(Ordinati per urgenza programmazione e correlazione statistica)*\n\n"
+
+            for idx, row in priority_df.iterrows():
+                num_id = row['num_riconoscimento']
+                if pd.isna(num_id) or str(num_id) == 'nan':
+                    num_id = 'N/D'
+
+                comune = str(row['comune']).upper() if pd.notna(row['comune']) else 'N/D'
+
+                response += f"{idx + 1}. **{row['macroarea']}**\n"
+                response += f"   📍 Comune: {comune}\n"
+                response += f"   🏢 Indirizzo: {row['indirizzo']}\n"
+                response += f"   🆔 N. Riconoscimento: {num_id}\n"
+                response += f"   📊 Piano in ritardo: {row['piano']} (ritardo: {int(row['diff'])} controlli)\n"
+                response += f"   🔗 Attività correlata: {row['attivita'][:80]}...\n"
+                response += "\n" + "─" * 50 + "\n\n"
+
+            response += "\n**💡 Metodologia:**\n"
+            response += "1. Identificati piani in ritardo per la tua struttura\n"
+            response += "2. Correlazione statistica piano → attività (da controlli 2025)\n"
+            response += "3. Individuati stabilimenti mai controllati per quelle attività\n\n"
+            response += "**Raccomandazione:** Dare priorità ai primi 5 stabilimenti della lista."
+
+            dispatcher.utter_message(text=response)
+
+            return [
+                {"event": "slot", "name": "contesto_conversazione", "value": "priority_establishment"}
+            ]
+
+        except Exception as e:
+            print(f"[ActionPriorityEstablishment] Errore: {str(e)}")
+            import traceback
+            traceback.print_exc()
+
+            dispatcher.utter_message(
+                text="❌ Si è verificato un errore nell'analisi delle priorità. "
+                     "Contatta il supporto tecnico."
+            )
+            return []
+
+
+class ActionDelayedPlans(Action):
+    """
+    Analizza i piani in ritardo per la struttura dell'utente basandosi sul dataset
+    vw_diff_programmmati_eseguiti.csv che confronta programmati vs eseguiti.
+
+    Filtra per struttura utente (ASL/UOC/UOS) e identifica piani con ritardo
+    (programmati > eseguiti), ordinandoli per gravità del ritardo.
+    """
+
+    def name(self) -> Text:
+        return "action_delayed_plans"
+
+    def run(self, dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        user_context = get_user_context(tracker)
+        asl = user_context['asl'] or user_context['asl_id']
+
+        print(f"[ActionDelayedPlans] Context: ASL={asl}")
+
+        if diff_prog_eseg_df.empty:
+            dispatcher.utter_message(
+                text="⚠️ Dataset programmazione non disponibile al momento. "
+                     "Riprova più tardi."
+            )
+            return []
+
+        try:
+            filtered_df = diff_prog_eseg_df.copy()
+            original_count = len(filtered_df)
+
+            # Filtra per ASL se disponibile
+            if asl:
+                # Normalizza nome ASL per matching
+                asl_normalized = asl.upper().strip()
+
+                # Cerca match nei campi ASL
+                asl_mask = filtered_df['descrizione_asl'].str.upper().str.contains(
+                    asl_normalized, na=False, regex=False
+                )
+                filtered_df = filtered_df[asl_mask]
+
+                if filtered_df.empty:
+                    dispatcher.utter_message(
+                        text=f"⚠️ Nessun dato di programmazione trovato per ASL: {asl}\n\n"
+                             f"💡 Il sistema potrebbe non avere ancora dati per questa ASL."
+                    )
+                    return []
+
+            # Calcola il ritardo (programmati - eseguiti)
+            filtered_df['ritardo'] = filtered_df['programmati'] - filtered_df['eseguiti']
+
+            # Filtra solo i piani con ritardo (programmati > eseguiti)
+            delayed_df = filtered_df[filtered_df['ritardo'] > 0].copy()
+
+            if delayed_df.empty:
+                dispatcher.utter_message(
+                    text=f"✅ **Ottima Notizia!**\n\n"
+                         f"🎯 Non ci sono piani in ritardo per la tua struttura.\n\n"
+                         f"📊 Tutti i controlli programmati sono stati eseguiti o superati."
+                )
+                return []
+
+            # Ordina per ritardo decrescente
+            delayed_df = delayed_df.sort_values('ritardo', ascending=False)
+
+            # Raggruppa per piano per avere una vista aggregata
+            piano_summary = delayed_df.groupby('piano').agg({
+                'ritardo': 'sum',
+                'programmati': 'sum',
+                'eseguiti': 'sum',
+                'descrizione_indicatore': 'first'
+            }).reset_index()
+
+            piano_summary = piano_summary.sort_values('ritardo', ascending=False)
+
+            # Prepara risposta
+            total_plans_delayed = len(piano_summary)
+            total_delay = int(piano_summary['ritardo'].sum())
+
+            response = f"📊 **Analisi Piani in Ritardo**\n\n"
+
+            if asl:
+                response += f"🏥 **ASL:** {asl}\n"
+
+            response += f"⚠️ **Piani in ritardo:** {total_plans_delayed}\n"
+            response += f"📉 **Controlli mancanti totali:** {total_delay}\n\n"
+            response += "─────────────────────────────────────\n\n"
+
+            # Mostra top 10 piani in ritardo
+            top_delayed = piano_summary.head(10)
+
+            for idx, row in top_delayed.iterrows():
+                piano_id = row['piano']
+                ritardo = int(row['ritardo'])
+                programmati = int(row['programmati'])
+                eseguiti = int(row['eseguiti'])
+                descrizione = row['descrizione_indicatore'][:80] + "..." if len(row['descrizione_indicatore']) > 80 else row['descrizione_indicatore']
+
+                percentuale_eseguita = (eseguiti / programmati * 100) if programmati > 0 else 0
+
+                response += f"**{idx + 1}. Piano {piano_id}**\n"
+                response += f"   📝 {descrizione}\n"
+                response += f"   📊 Programmati: {programmati} | Eseguiti: {eseguiti} | Ritardo: {ritardo}\n"
+                response += f"   📈 Completamento: {percentuale_eseguita:.1f}%\n\n"
+
+            if total_plans_delayed > 10:
+                response += f"\n💡 **Nota:** Altri {total_plans_delayed - 10} piani in ritardo disponibili.\n"
+
+            response += "\n─────────────────────────────────────\n\n"
+            response += "🎯 **Raccomandazioni:**\n"
+            response += "• Prioritizza i piani con maggior ritardo\n"
+            response += "• Verifica risorse disponibili per recupero\n"
+            response += "• Pianifica interventi straordinari se necessario\n"
+
+            # Invia risposta
+            dispatcher.utter_message(text=response)
+
+            # Mostra dettaglio strutture per il piano con maggior ritardo
+            if not delayed_df.empty:
+                worst_plan = piano_summary.iloc[0]['piano']
+                worst_plan_details = delayed_df[delayed_df['piano'] == worst_plan].head(5)
+
+                if len(worst_plan_details) > 0:
+                    detail_response = f"\n📍 **Dettaglio strutture per Piano {worst_plan}:**\n\n"
+
+                    for _, detail in worst_plan_details.iterrows():
+                        uoc = detail['descrizione_uoc'][:50] + "..." if pd.notna(detail['descrizione_uoc']) and len(str(detail['descrizione_uoc'])) > 50 else detail['descrizione_uoc']
+                        uos = detail['descrizione_uos'][:50] + "..." if pd.notna(detail['descrizione_uos']) and len(str(detail['descrizione_uos'])) > 50 else detail['descrizione_uos']
+
+                        detail_response += f"• **UOC:** {uoc}\n"
+                        if pd.notna(uos) and str(uos).strip():
+                            detail_response += f"  **UOS:** {uos}\n"
+                        detail_response += f"  Programmati: {int(detail['programmati'])} | Eseguiti: {int(detail['eseguiti'])} | Ritardo: {int(detail['ritardo'])}\n\n"
+
+                    dispatcher.utter_message(text=detail_response)
+
+            print(f"[ActionDelayedPlans] Found {total_plans_delayed} delayed plans with total delay of {total_delay}")
+
+        except Exception as e:
+            print(f"[ActionDelayedPlans] Error: {e}")
+            dispatcher.utter_message(
+                text="❌ Si è verificato un errore durante l'analisi dei piani in ritardo. "
+                     "Riprova più tardi."
+            )
+
+        return []
+
+
+class ActionPianoDescription(Action):
+    """
+    Fornisce la descrizione completa di un piano basandosi su alias/alias_indicatore.
+    Mostra sia descrizione principale che descrizione-2 se disponibili.
+    """
+
+    def name(self) -> Text:
+        return "action_piano_description"
+
+    def run(self, dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        piano_id = tracker.get_slot("piano_id")
+
+        if not piano_id:
+            entities = tracker.latest_message.get('entities', [])
+            for entity in entities:
+                if entity.get('entity') == 'piano_id':
+                    piano_id = entity.get('value')
+                    break
+
+        if not piano_id:
+            dispatcher.utter_message(
+                text="Per favore specifica l'ID del piano (es. 'di cosa tratta il piano A11_F?')"
+            )
+            return []
+
+        try:
+            if piani_df.empty:
+                dispatcher.utter_message(text="Dataset piani non disponibile.")
+                return []
+
+            piano_rows = piani_df[
+                (piani_df["alias"].str.upper() == piano_id.upper()) |
+                (piani_df["alias_indicatore"].str.upper() == piano_id.upper())
+            ]
+
+            if piano_rows.empty:
+                dispatcher.utter_message(
+                    text=f"❌ Piano **{piano_id.upper()}** non trovato nel sistema.\n\n"
+                         f"💡 Assicurati di usare l'alias corretto (es. A1, A32, A11_F)."
+                )
+                return []
+
+            response = f"📋 **Descrizione Piano {piano_id.upper()}**\n\n"
+
+            unique_descriptions = {}
+            for _, row in piano_rows.iterrows():
+                sezione = row.get("sezione", "")
+                alias = row.get("alias", "")
+                alias_ind = row.get("alias_indicatore", "")
+                desc1 = row.get("descrizione", "")
+                desc2 = row.get("descrizione-2", "")
+
+                if pd.notna(desc1) and desc1 not in unique_descriptions:
+                    unique_descriptions[desc1] = {
+                        'sezione': sezione,
+                        'alias': alias,
+                        'descrizione-2': []
+                    }
+
+                if pd.notna(desc2) and desc1 in unique_descriptions:
+                    if desc2 not in unique_descriptions[desc1]['descrizione-2']:
+                        unique_descriptions[desc1]['descrizione-2'].append({
+                            'text': desc2,
+                            'alias_ind': alias_ind
+                        })
+
+            for desc_main, info in unique_descriptions.items():
+                response += f"**{info['sezione']}** - Piano **{info['alias']}**\n\n"
+                response += f"📌 **Descrizione principale:**\n{desc_main}\n\n"
+
+                if info['descrizione-2']:
+                    response += f"📝 **Dettagli specifici:**\n"
+                    for idx, desc_detail in enumerate(info['descrizione-2'], 1):
+                        response += f"{idx}. [{desc_detail['alias_ind']}] {desc_detail['text']}\n"
+                    response += "\n"
+
+            response += f"**Totale varianti:** {len(piano_rows)}\n\n"
+            response += "💡 **Cosa vuoi fare ora?**\n"
+            response += f"• Vedere le **attività** del piano {piano_id.upper()}?\n"
+            response += f"• Vedere gli **stabilimenti** controllati per questo piano?\n"
+            response += f"• Cercare **piani correlati**?"
+
+            dispatcher.utter_message(text=response)
+
+            return [
+                {"event": "slot", "name": "piano_id", "value": piano_id},
+                {"event": "slot", "name": "ultimo_piano_analizzato", "value": piano_id}
+            ]
+
+        except Exception as e:
+            print(f"[ActionPianoDescription] Error: {e}")
+            dispatcher.utter_message(
+                text=f"❌ Errore durante il recupero della descrizione del piano: {str(e)}"
+            )
+            return []
+
+
+class ActionSearchPiani(Action):
+    """
+    Cerca piani di monitoraggio basandosi su una parola chiave o argomento.
+    Utilizza similarità semantica sulle descrizioni dei piani.
+    """
+
+    def name(self) -> Text:
+        return "action_search_piani"
+
+    def run(self, dispatcher: CollectingDispatcher,
+            tracker: Tracker,
+            domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
+
+        latest_message = tracker.latest_message.get('text', '')
+
+        keywords = [
+            'allevamenti', 'bovini', 'ovicaprini', 'suini', 'avicoli',
+            'tubercolosi', 'brucellosi', 'salmonella', 'benessere',
+            'macelli', 'residui', 'fitosanitari', 'farmaci', 'contaminanti',
+            'latte', 'carne', 'uova', 'miele', 'pesce', 'molluschi',
+            'igiene', 'sicurezza', 'tracciabilità', 'eradicazione'
+        ]
+
+        search_term = None
+        for keyword in keywords:
+            if keyword in latest_message.lower():
+                search_term = keyword
+                break
+
+        if not search_term:
+            words = latest_message.lower().split()
+            common_words = {'quali', 'sono', 'piani', 'che', 'riguardano', 'su', 'i', 'il', 'la', 'le', 'di', 'da', 'per', 'con', 'a'}
+            potential_keywords = [w for w in words if w not in common_words and len(w) > 3]
+            if potential_keywords:
+                search_term = potential_keywords[0]
+
+        if not search_term:
+            dispatcher.utter_message(
+                text="Per favore specifica l'argomento di ricerca.\n\n"
+                     "**Esempi:**\n"
+                     "• Quali piani riguardano bovini?\n"
+                     "• Piani su residui\n"
+                     "• Cerca piani tubercolosi"
+            )
+            return []
+
+        try:
+            if piani_df.empty:
+                dispatcher.utter_message(text="Dataset piani non disponibile.")
+                return []
+
+            search_term_expanded = expand_terms(search_term)
+            print(f"[ActionSearchPiani] Searching for: {search_term} (expanded: {search_term_expanded})")
+
+            piani_matches = []
+            soglia_similarita = 0.4
+
+            for _, row in piani_df.iterrows():
+                desc_completa = ""
+                if pd.notna(row.get("descrizione")):
+                    desc_completa += str(row["descrizione"]) + " "
+                if pd.notna(row.get("descrizione-2")):
+                    desc_completa += str(row["descrizione-2"])
+
+                if not desc_completa.strip():
+                    continue
+
+                max_similarity = 0
+                for term in search_term_expanded:
+                    sim = enhanced_similarity(term, desc_completa)
+                    max_similarity = max(max_similarity, sim)
+
+                if max_similarity > soglia_similarita:
+                    piani_matches.append({
+                        'sezione': row.get('sezione', ''),
+                        'alias': row.get('alias', ''),
+                        'alias_indicatore': row.get('alias_indicatore', ''),
+                        'descrizione': row.get('descrizione', ''),
+                        'descrizione-2': row.get('descrizione-2', ''),
+                        'similarity': max_similarity
+                    })
+
+            piani_matches.sort(key=lambda x: x['similarity'], reverse=True)
+
+            if not piani_matches:
+                dispatcher.utter_message(
+                    text=f"❌ Nessun piano trovato per l'argomento **'{search_term}'**.\n\n"
+                         f"💡 Prova con termini diversi o più generici."
+                )
+                return []
+
+            unique_piani = {}
+            for match in piani_matches:
+                alias = match['alias']
+                if alias not in unique_piani or match['similarity'] > unique_piani[alias]['similarity']:
+                    unique_piani[alias] = match
+
+            response = f"🔍 **Piani trovati per: '{search_term}'**\n\n"
+            response += f"📊 **Trovati {len(unique_piani)} piani rilevanti:**\n\n"
+
+            max_display = min(10, len(unique_piani))
+            for idx, (alias, piano_info) in enumerate(list(unique_piani.items())[:max_display], 1):
+                response += f"{idx}. **{piano_info['sezione']}** - Piano **{piano_info['alias']}**\n"
+                response += f"   📌 {piano_info['descrizione'][:150]}"
+                if len(piano_info['descrizione']) > 150:
+                    response += "..."
+                response += f"\n   🎯 Rilevanza: {piano_info['similarity']:.0%}\n\n"
+
+            if len(unique_piani) > max_display:
+                response += f"... e altri {len(unique_piani) - max_display} piani.\n\n"
+
+            response += "💡 **Vuoi approfondire?**\n"
+            response += "Chiedi 'descrivi il piano [CODICE]' per maggiori dettagli su un piano specifico."
+
+            dispatcher.utter_message(text=response)
+
+            return []
+
+        except Exception as e:
+            print(f"[ActionSearchPiani] Error: {e}")
+            import traceback
+            traceback.print_exc()
+            dispatcher.utter_message(
+                text=f"❌ Errore durante la ricerca dei piani: {str(e)}"
+            )
+            return []
+
+
+class ActionSessionStart(Action):
+    """
+    Action eseguita all'inizio di ogni conversazione per popolare slot dai metadata.
+    Risolve il problema di slot popolati erroneamente dal testo in modalità shell/interactive.
+    """
+
+    def name(self) -> Text:
+        return "action_session_start"
+
+    def run(
+        self,
+        dispatcher: CollectingDispatcher,
+        tracker: Tracker,
+        domain: Dict[Text, Any],
+    ) -> List[Dict[Text, Any]]:
+        """
+        Avvia nuova sessione. I metadata verranno processati da action_extract_slots
+        quando arriva il primo messaggio utente.
+        """
+        from rasa_sdk.events import SlotSet, SessionStarted, ActionExecuted
+
+        # Eventi da restituire
+        events = [SessionStarted()]
+
+        # Esegui action_listen per continuare conversazione
+        events.append(ActionExecuted("action_listen"))
+
+        return events
+
+
+class ActionExtractSlots(Action):
+    """
+    Estrae slot dai metadata del messaggio utente.
+    Questa action viene eseguita dopo ogni messaggio per popolare slot da metadata.
+    """
+
+    def name(self) -> Text:
+        return "action_extract_slots"
+
+    def run(
+        self,
+        dispatcher: CollectingDispatcher,
+        tracker: Tracker,
+        domain: Dict[Text, Any],
+    ) -> List[Dict[Text, Any]]:
+        """
+        Estrae slot dai metadata se disponibili.
+        """
+        from rasa_sdk.events import SlotSet
+
+        # Recupera metadata dall'ultimo messaggio utente
+        metadata = tracker.latest_message.get("metadata", {})
+
+        events = []
+
+        # Popola slot da metadata se presenti
+        if metadata:
+            print(f"[ActionExtractSlots] Metadata ricevuti: {metadata}")
+            if "asl" in metadata and metadata["asl"]:
+                events.append(SlotSet("asl", metadata["asl"]))
+            if "asl_id" in metadata and metadata["asl_id"]:
+                events.append(SlotSet("asl_id", metadata["asl_id"]))
+            if "user_id" in metadata and metadata["user_id"]:
+                events.append(SlotSet("user_id", metadata["user_id"]))
+            if "codice_fiscale" in metadata and metadata["codice_fiscale"]:
+                events.append(SlotSet("codice_fiscale", metadata["codice_fiscale"]))
+            if "username" in metadata and metadata["username"]:
+                events.append(SlotSet("username", metadata["username"]))
+            print(f"[ActionExtractSlots] Popolati {len(events)} slot da metadata")
+        else:
+            print("[ActionExtractSlots] Nessun metadata ricevuto")
+
+        return events
 
 
 # ========== FINE MODULO ACTIONS ==========

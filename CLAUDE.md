@@ -5,9 +5,12 @@
 Questo è un **chatbot Rasa specializzato in piani di monitoraggio veterinario italiano**. Il sistema fornisce assistenza conversazionale per analisi di piani di controllo veterinari, gestendo dataset di grandi dimensioni con performance ottimizzate.
 
 ### 📊 Dataset Principali
-- **piani_monitoraggio.csv**: 736 piani veterinari ufficiali
-- **Master list rev 11_filtered.csv**: 538 attività controllabili
-- **vw_2025_eseguiti_filtered.csv**: 61,247 controlli eseguiti nel 2025
+- **dataset/piani_monitoraggio.csv**: 736 piani veterinari ufficiali
+- **dataset/Master list rev 11_filtered.csv**: 538 attività controllabili
+- **dataset/vw_2025_eseguiti_filtered.csv**: 61,247 controlli eseguiti nel 2025
+- **dataset/vw_diff_programmmati_eseguiti.csv**: 3,002 record programmati vs eseguiti per struttura
+- **dataset/osa_mai_controllati_con_linea_852-3_filtered.csv**: 154,406 stabilimenti mai controllati
+- **dataset/OCSE_ISP_SEMP_2025_filtered_v2.csv**: 101,343 controlli con non conformità
 
 ### 🏗️ Architettura Sistema
 - **Rasa Core**: Gestione dialogo e conversazione
@@ -31,13 +34,46 @@ source rasa-env/bin/activate
 # Stop tutti i servizi
 ./stop_rasa.sh
 
+# Verifica stato sistema
+./status_rasa.sh
+
 # Training nuovo modello
 source rasa-env/bin/activate && rasa train
-
-# Verifica stato servizi
-curl http://localhost:5005/webhooks/rest/webhook
-curl http://localhost:5055/health
 ```
+
+### Testing e Debug
+```bash
+# Test con metadata (RACCOMANDATO per test completi)
+./test_with_metadata.sh
+# oppure con parametri custom:
+ASL_ID=203 ASL_NAME="CASERTA" ./test_with_metadata.sh
+
+# Shell interattiva (senza metadata)
+./shell_rasa.sh
+
+# Interactive training (senza metadata)
+./interactive_train.sh
+
+# Test API REST diretto
+curl -X POST http://localhost:5005/webhooks/rest/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "sender": "test",
+    "message": "chi dovrei controllare per primo?",
+    "metadata": {
+      "asl": "BENEVENTO",
+      "asl_id": "202",
+      "user_id": "6448",
+      "codice_fiscale": "ZZIBRD65R11A783K"
+    }
+  }'
+```
+
+**⚠️ IMPORTANTE - Metadata e Modalità Shell:**
+- `rasa shell` e `rasa interactive` **NON supportano metadata** via CLI
+- Gli slot `asl_id`, `user_id`, etc. rimarranno vuoti in queste modalità
+- Per testare funzionalità che richiedono metadata, usa **`./test_with_metadata.sh`** o l'API REST diretta
+- Le variabili di ambiente negli script shell sono solo per riferimento visivo
 
 ### File di Log
 ```bash
@@ -83,10 +119,44 @@ tail -f logs/action-server.log
 - **Funzione**: Menu scelta tra analisi semantica/statistica
 - **Actions**: `action_piano_generic` → `action_choose_semantica/statistica`
 
-### 4. Sistema Help
+### 4. Priorità Controlli - Piani in Ritardo (NUOVO)
+- **Comando**: "quale stabilimento dovrei controllare per primo?"
+- **Funzione**: Identifica stabilimenti prioritari basandosi su:
+  - Piani in ritardo per la struttura utente (programmati > eseguiti)
+  - Correlazione statistica piano → attività (da controlli 2025)
+  - Stabilimenti mai controllati per quelle attività
+- **Action**: `action_priority_establishment`
+- **Dataset**: `vw_diff_programmmati_eseguiti.csv`, `vw_2025_eseguiti_filtered.csv`, `osa_mai_controllati_con_linea_852-3_filtered.csv`
+
+### 5. Priorità Controlli - Rischio Storico
+- **Comando**: "chi dovrei controllare per primo?"
+- **Funzione**: Suggerisce controlli prioritari basandosi su:
+  - Stabilimenti mai controllati nella ASL utente
+  - Punteggio rischio attività (da non conformità storiche nazionali)
+- **Action**: `action_risk_based_priority`
+- **Dataset**: `osa_mai_controllati_con_linea_852-3_filtered.csv`, `OCSE_ISP_SEMP_2025_filtered_v2.csv`
+
+### 6. Suggerimenti Controlli Base
+- **Comando**: "chi dovrei controllare?"
+- **Funzione**: Lista base stabilimenti mai controllati per ASL
+- **Action**: `action_suggest_controls`
+
+### 7. Descrizione Piano
+- **Comando**: "di cosa tratta il piano A11_F?"
+- **Funzione**: Mostra descrizione completa di un piano specifico
+- **Action**: `action_piano_description`
+- **Dataset**: `piani_monitoraggio.csv` (campi: descrizione, descrizione-2, alias, alias_indicatore)
+
+### 8. Ricerca Piani per Argomento
+- **Comando**: "quali piani riguardano allevamenti?"
+- **Funzione**: Ricerca semantica piani per keyword/topic
+- **Action**: `action_search_piani`
+- **Dataset**: `piani_monitoraggio.csv` (ricerca su descrizione e descrizione-2)
+
+### 9. Sistema Help
 - **Comando**: "che domande posso fare", "aiuto"
 - **Funzione**: Guida completa all'uso del sistema
-- **Action**: `action_help`
+- **Action**: `action_help` (utter_help)
 
 ## 🔄 Workflow Sviluppo
 
@@ -175,38 +245,54 @@ kill -9 [PID]
 
 ## 📋 Checklist Pre-Modifica
 
-Antes de fazer qualquer alteração:
+Prima di fare qualsiasi alterazione:
 
 - [ ] Ambiente virtuale attivato (`source rasa-env/bin/activate`)
 - [ ] Backup dataset critici se modifiche importanti
 - [ ] Servizi attivi e funzionanti
 - [ ] Test endpoint base funzionante
 - [ ] Log files accessibili per debugging
+- [ ] Attendere ~40s dopo avvio per caricamento completo modello
 
 ## 🎯 Intent Principali Supportati
 
+### Intent Base
 - **greet**: Saluti ("ciao", "buongiorno")
 - **goodbye**: Commiati ("arrivederci", "ciao")
 - **ask_help**: Richieste aiuto ("che domande posso fare", "aiuto")
+- **bot_challenge**: Domande sul bot ("sei un robot?")
+
+### Intent Piani di Monitoraggio
 - **ask_piano_attivita**: Richieste attività ("attività piano A1")
 - **ask_piano_stabilimenti**: Richieste stabilimenti ("stabilimenti piano A32")
 - **ask_piano_generic**: Richieste generiche ("info piano A1")
+- **ask_piano_description**: Descrizione piano ("di cosa tratta il piano A11_F?")
+- **search_piani_by_topic**: Ricerca piani per argomento ("quali piani riguardano allevamenti?")
 - **choose_semantica/statistica**: Scelta tipo analisi
-- **bot_challenge**: Domande sul bot ("sei un robot?")
+
+### Intent Priorità Controlli (NUOVO)
+- **ask_priority_establishment**: Stabilimenti prioritari da programmazione ("quale stabilimento dovrei controllare per primo?")
+- **ask_risk_based_priority**: Stabilimenti prioritari da rischio ("chi dovrei controllare per primo?")
+- **ask_suggest_controls**: Suggerimenti controlli base ("chi dovrei controllare?")
 
 ## 🔄 Stato Attuale Sistema
 
 ### ✅ Operativo
 - Tutti i servizi funzionanti (main-server:5005, action-server:5055)
-- Modello aggiornato: `20251201-123545-boxy-cabana.tar.gz`
-- Help system completamente funzionale
+- Modello aggiornato: `nlu-20251208-141249-quiet-ride.tar.gz`
+- Help system completamente funzionale e aggiornato
 - Performance ottimizzate <2s risposta media
+- Sistema priorità controlli integrato e funzionante
+- Librerie ML installate: pandas 2.3.3, numpy 1.23.5, scikit-learn 1.1.3, scipy 1.10.1, matplotlib 3.5.3, joblib 1.5.2
 
 ### 📊 Metriche
-- **Dataset**: 736 piani, 538 attività, 61k+ controlli
+- **Dataset**: 736 piani, 538 attività, 61k+ controlli, 154k+ stabilimenti mai controllati, 3k+ record programmazione
 - **Response Time**: <2 secondi (ottimizzato da 30s+)
 - **Success Rate**: 95.2%
 - **Memory**: ~2.1GB stabile
+- **Startup Time**: ~40s per caricamento completo modello
+- **Actions Implementate**: 19 (incluse funzionalità descrizione e ricerca piani)
+- **Documentazione**: Manuale trainer disponibile in `docs/MANUALE_TRAINER_INTENT_MAPPING.md`
 
 ---
 

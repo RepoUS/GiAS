@@ -45,6 +45,18 @@ stories:
   - intent: ask_piano_attivita
   - action: action_piano_attivita
 
+- story: priority establishment query
+  steps:
+  - intent: ask_priority_establishment
+  - action: action_priority_establishment
+
+- story: greet and priority establishment
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_priority_establishment
+  - action: action_priority_establishment
+
 - story: piano stabilimenti query
   steps:
   - intent: ask_piano_stabilimenti
@@ -308,3 +320,76 @@ stories:
     - ultimo_piano_analizzato: A1
   - intent: refine_query
   - action: action_piano_attivita
+
+- story: suggest controls simple
+  steps:
+  - intent: ask_suggest_controls
+  - action: action_suggest_controls
+
+- story: greet and suggest controls
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_suggest_controls
+  - action: action_suggest_controls
+
+- story: risk based priority simple
+  steps:
+  - intent: ask_risk_based_priority
+  - action: action_risk_based_priority
+
+- story: greet and risk based priority
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_risk_based_priority
+  - action: action_risk_based_priority
+
+- story: delayed plans simple
+  steps:
+  - intent: ask_delayed_plans
+  - action: action_delayed_plans
+
+- story: greet and delayed plans
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_delayed_plans
+  - action: action_delayed_plans
+
+- story: piano description simple
+  steps:
+  - intent: ask_piano_description
+    entities:
+    - piano_id: A11_F
+  - action: action_piano_description
+
+- story: greet and piano description
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_piano_description
+    entities:
+    - piano_id: A1
+  - action: action_piano_description
+
+- story: search piani by topic simple
+  steps:
+  - intent: search_piani_by_topic
+  - action: action_search_piani
+
+- story: greet and search piani
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: search_piani_by_topic
+  - action: action_search_piani
+
+- story: search then ask description
+  steps:
+  - intent: search_piani_by_topic
+  - action: action_search_piani
+  - intent: ask_piano_description
+    entities:
+    - piano_id: A1
+  - action: action_piano_description

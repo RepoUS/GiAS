@@ -37,7 +37,7 @@ Gias è un sistema di assistenza virtuale specializzato nei **piani di monitorag
 ## 📁 Struttura del Progetto
 
 ```
-/opt/chatbot-italiano/
+/opt/GiAs/
 ├── 📂 actions/                    # Custom actions
 │   └── actions.py                 # Logica principale del chatbot
 ├── 📂 data/                       # File configurazione Rasa

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.title}}</title>
+    <link rel="stylesheet" href="{{.basePath}}/static/css/style.css">
+    <style>
+        .debug-container {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            grid-template-rows: auto 1fr auto;
+            gap: 10px;
+            height: 100vh;
+            max-width: 1800px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        .debug-header {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .debug-info {
+            font-size: 0.9em;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .chat-area {
+            grid-column: 1;
+            grid-row: 2;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .debug-panel {
+            grid-column: 2;
+            grid-row: 2 / 4;
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            overflow-y: auto;
+        }
+
+        .debug-section {
+            background: white;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            border-left: 4px solid #667eea;
+        }
+
+        .debug-section h3 {
+            margin: 0 0 10px 0;
+            font-size: 0.95em;
+            color: #667eea;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .intent-display {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .confidence-bar {
+            height: 8px;
+            background: #e9ecef;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+
+        .confidence-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4CAF50, #81C784);
+            transition: width 0.3s ease;
+        }
+
+        .confidence-text {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .entity-item, .slot-item {
+            background: #f1f3f5;
+            padding: 8px;
+            margin: 6px 0;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .entity-name, .slot-name {
+            font-weight: 600;
+            color: #495057;
+        }
+
+        .entity-value, .slot-value {
+            color: #667eea;
+            font-family: 'Courier New', monospace;
+        }
+
+        .slot-source {
+            font-size: 0.75em;
+            color: #868e96;
+            font-style: italic;
+            margin-left: 8px;
+        }
+
+        .empty-state {
+            color: #adb5bd;
+            font-style: italic;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .chat-input {
+            grid-column: 1;
+            grid-row: 3;
+        }
+
+        @media (max-width: 1200px) {
+            .debug-container {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto 1fr 300px auto;
+            }
+
+            .debug-panel {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+            .chat-input {
+                grid-row: 4;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-container">
+        <div class="debug-header">
+            <h1 style="margin: 0;">🔍 {{.title}}</h1>
+            {{if .user}}
+            <div class="debug-info">
+                👤 <strong>{{.user.namefirst}} {{.user.namelast}}</strong> |
+                🏥 ASL {{.user.asl}} |
+                🆔 User ID: {{.user.user_id}}
+            </div>
+            {{else}}
+            <div class="debug-info">⚠️ Nessun contesto utente configurato</div>
+            {{end}}
+        </div>
+
+        <div class="chat-area">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">{{.welcomeMessage}}</div>
+                    <div class="message-time" id="welcomeTime"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="debug-panel">
+            <div class="debug-section">
+                <h3>🎯 Intent Predetto</h3>
+                <div id="intentDisplay" class="empty-state">In attesa di messaggio...</div>
+            </div>
+
+            <div class="debug-section">
+                <h3>🏷️ Entities Estratte</h3>
+                <div id="entitiesDisplay" class="empty-state">Nessuna entity</div>
+            </div>
+
+            <div class="debug-section">
+                <h3>💾 Contesto Utente</h3>
+                <div id="slotsDisplay" class="empty-state">Caricamento...</div>
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <div class="input-container">
+                <input type="text" id="messageInput" placeholder="Scrivi il tuo messaggio..." autocomplete="off">
+                <button id="sendButton">Invia</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="typing-indicator" id="typingIndicator">
+        <div class="typing-dots">
+            <div></div><div></div><div></div>
+        </div>
+        <span>Il bot sta scrivendo...</span>
+    </div>
+
+    <script>
+        window.basePath = "{{.basePath}}";
+        window.queryParams = {
+            asl_id: {{if .queryParams.asl_id}}"{{.queryParams.asl_id}}"{{else}}null{{end}},
+            asl_name: {{if .queryParams.asl_name}}"{{.queryParams.asl_name}}"{{else}}null{{end}},
+            user_id: {{if .queryParams.user_id}}"{{.queryParams.user_id}}"{{else}}null{{end}},
+            codice_fiscale: {{if .queryParams.codice_fiscale}}"{{.queryParams.codice_fiscale}}"{{else}}null{{end}},
+            username: {{if .queryParams.username}}"{{.queryParams.username}}"{{else}}null{{end}}
+        };
+    </script>
+    <script src="{{.basePath}}/static/js/debug.js"></script>
+</body>
+</html>

@@ -34,4 +34,9 @@ rules:
   - intent: ask_help
   - action: utter_help
 
+- rule: Gestisci richieste stabilimenti prioritari
+  steps:
+  - intent: ask_priority_establishment
+  - action: action_priority_establishment
+
 # ❌ NON aggiungere regole per ask_comparison - usa solo stories!

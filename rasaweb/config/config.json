@@ -1,0 +1,75 @@
+{
+  "server": {
+    "port": "8080",
+    "host": "localhost"
+  },
+  "rasa": {
+    "url": "http://localhost:5005",
+    "timeout": 30
+  },
+  "log": {
+    "level": "info",
+    "file": "log/app.log"
+  },
+  "predefined_questions": [
+   {
+      "id": "d1",
+      "text": "Che domande posso fare",
+      "title": "",
+      "question": "Cosa posso chiederti?",
+      "category": "help",
+      "order": 1
+    },
+    {
+      "id": "d2",
+      "text": "Stabilimenti piano A22  - Approccio Statistico",
+      "title": "La denominazione del piano (Es.: A22) viene messa in correlazione con le linee di attività dei Controlli eseguiti in passato",
+      "question": "stabilimenti del piano A22",
+      "category": "piani",
+      "order": 2
+    },
+    {
+      "id": "d3",
+      "text": "Attività Piano A32 - Approccio Semantico",
+      "title": "La descrizione del piano  (Es.: Piano di monitoraggio sulla carne fresca, preparazioni di carni e prodotti a base di carne negli stabilimenti di produzione) viene usata per ricercare le similarità di significato nelle attività della Master List)",
+      "question": "Quali attività sono semanticamente collegate al piano B2?",
+      "category": "piani",
+      "order": 3
+    },
+    {
+      "id": "d4",
+      "text": "Quali controlli dovrei fare, basandomi sul rischio storico?",
+      "title": "Stabilimenti mai controllati ordinati per rischiosità dell'attività (calcolata dalle non conformità storiche nazionali)",
+      "question": "Sulla base del rischio storico chi dovrei controllare per primo?",
+      "category": "priorita",
+      "order": 4
+    },
+    {
+      "id": "d5",
+      "text": "Quale stabilimento dovrei controllare per primo secondo la programmazione?",
+      "title": "Stabilimenti mai controllati collegati ai piani in ritardo per la tua struttura (basato su correlazione statistica piano-attività)",
+      "question": "quale stabilimento dovrei controllare per primo secondo la programmazione?",
+      "category": "priorita",
+      "order": 5
+    },
+    {
+      "id": "d6",
+      "text": "Di cosa tratta il piano A11_F?",
+      "title": "Mostra la descrizione completa di un piano specifico usando alias/alias_indicatore",
+      "question": "di cosa tratta il piano A11_F?",
+      "category": "piani",
+      "order": 6
+    },
+    {
+      "id": "d7",
+      "text": "Quali piani riguardano allevamenti?",
+      "title": "Cerca piani di monitoraggio per argomento usando ricerca semantica sulle descrizioni",
+      "question": "quali sono i piani che riguardano allevamenti?",
+      "category": "piani",
+      "order": 7
+    }
+  ],
+  "ui": {
+    "welcome_message": "Sono GiAs, il tuo assistente virtuale. Come posso aiutarti a utilizzare al meglio il sistema Gisa?"
+  }
+}

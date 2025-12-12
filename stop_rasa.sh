@@ -10,7 +10,7 @@ YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
 # Directory di lavoro
-RASA_DIR="/opt/chatbot-italiano"
+RASA_DIR="/opt/GiAs"
 cd "$RASA_DIR" || exit 1
 
 # Directory dei PID
